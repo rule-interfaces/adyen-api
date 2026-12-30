@@ -1,0 +1,68 @@
+{
+  "namespace": "Adyen.Transfers",
+  "module": "Adyen Transfers",
+  "paths": {
+    "/transfers/{id}": "/transfers/{transferId}"
+  },
+  "headers": {
+    "Idempotency-Key": null
+  },
+  "operations": {
+    "GET /grants": "list",
+    "GET /transactions": "list",
+    "GET /transfers": "list",
+    "POST /transfers/approve": "callAsFunction",
+    "POST /transfers/cancel": "callAsFunction",
+    "POST /transfers/{transferId}/returns": "returnFunds"
+  },
+  "steps": {
+    "/grants/{id}": "grant",
+    "/transactions/{id}": "transaction",
+    "/transfers/{transferId}": "transfer"
+  },
+  "corrections": {
+    "paths": {
+      "/grants": {
+        "get": {
+          "x-deprecated": "Use the `/grants` endpoint from the [Capital API](https://docs.adyen.com/api-explorer/capital/latest/get/grants) instead."
+        },
+        "post": {
+          "x-deprecated": "Use the `/grants` endpoint from the [Capital API](https://docs.adyen.com/api-explorer/capital/latest/post/grants) instead."
+        }
+      },
+      "/grants/{id}": {
+        "get": {
+          "x-deprecated": "Use the `/grants/{grantId}` endpoint from the [Capital API](https://docs.adyen.com/api-explorer/capital/latest/get/grants/(grantId)) instead."
+        }
+      },
+      "/transfers/{transferId}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "transferId",
+              "in": "path",
+              "description": "Unique identifier of the transfer.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "components": {
+      "schemas": {
+        "CardIdentification": {
+          "properties": {
+            "number": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

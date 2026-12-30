@@ -1,0 +1,40 @@
+{
+  "namespace": "Adyen.Terminal.Management",
+  "module": "Adyen Terminal Management",
+  "operations": {
+    "POST /assignTerminals": "callAsFunction",
+    "POST /findTerminal": "callAsFunction",
+    "POST /getStoresUnderAccount": "callAsFunction",
+    "POST /getTerminalDetails": "callAsFunction",
+    "POST /getTerminalsUnderAccount": "callAsFunction"
+  },
+  "corrections": {
+    "paths": {
+      "/assignTerminals": {
+        "post": {
+          "x-deprecated": "Use POST [/terminals/{terminalId}/reassign](https://docs.adyen.com/api-explorer/Management/latest/post/terminals/(terminalId)/reassign)."
+        }
+      },
+      "/findTerminal": {
+        "post": {
+          "x-deprecated": "Use GET [/terminals](https://docs.adyen.com/api-explorer/Management/latest/get/terminals), specifying the unique terminal ID as a query parameter."
+        }
+      },
+      "/getStoresUnderAccount": {
+        "post": {
+          "x-deprecated": "Use GET [/stores](https://docs.adyen.com/api-explorer/Management/latest/get/stores)."
+        }
+      },
+      "/getTerminalDetails": {
+        "post": {
+          "x-deprecated": "Use GET [/terminals](https://docs.adyen.com/api-explorer/Management/latest/get/terminals). For the details of a store, use GET [/stores/{storeId}](https://docs.adyen.com/api-explorer/Management/latest/get/stores/(storeId))."
+        }
+      },
+      "/getTerminalsUnderAccount": {
+        "post": {
+          "x-deprecated": "Use GET [/terminals](https://docs.adyen.com/api-explorer/Management/latest/get/terminals)."
+        }
+      }
+    }
+  }
+}

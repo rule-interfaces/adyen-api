@@ -1,0 +1,28 @@
+{
+  "calls": {},
+  "cases": {
+    "Adyen.Webhooks.Disputes.DisputeEventNotification.TypeValue": {
+      "cancelled": "cancelled",
+      "duplicate": "duplicate",
+      "fraud": "fraud",
+      "notAsDescribed": "notAsDescribed",
+      "notDelivered": "notDelivered",
+      "other": "other"
+    },
+    "Adyen.Webhooks.Disputes.DisputeNotificationRequest.TypeValue": {
+      "balancePlatform.dispute.created": "balancePlatformDisputeCreated",
+      "balancePlatform.dispute.updated": "balancePlatformDisputeUpdated"
+    }
+  },
+  "nested": [
+    "Adyen.Webhooks.Disputes.DisputeEventNotification.TypeValue",
+    "Adyen.Webhooks.Disputes.DisputeNotificationRequest.TypeValue"
+  ],
+  "operations": {},
+  "types": {
+    "Amount": "Amount",
+    "BalancePlatformNotificationResponse": "BalancePlatformNotificationResponse",
+    "DisputeEventNotification": "DisputeEventNotification",
+    "DisputeNotificationRequest": "DisputeNotificationRequest"
+  }
+}

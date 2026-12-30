@@ -1,0 +1,17 @@
+{
+  "namespace": "Adyen.Session.Authentication",
+  "module": "Adyen Session Authentication",
+  "corrections": {
+    "components": {
+      "schemas": {
+        "AuthenticationSessionResponse": {
+          "properties": {
+            "token": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "namespace": "Adyen.Webhooks.Reports",
+  "module": "Adyen Webhooks Reports",
+  "records": [
+    "ReportNotificationRequest",
+    "BalancePlatformNotificationResponse"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "namespace": "Adyen.A2A",
+  "module": "Adyen A2A",
+  "operations": {
+    "POST /ideal/profile/authenticate": "callAsFunction",
+    "POST /ideal/profile/register": "callAsFunction",
+    "POST /payments/cancel": "callAsFunction",
+    "POST /payments/confirm": "callAsFunction"
+  }
+}

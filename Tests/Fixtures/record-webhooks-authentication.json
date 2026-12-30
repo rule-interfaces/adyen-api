@@ -1,0 +1,141 @@
+{
+  "calls": {},
+  "cases": {
+    "Adyen.Webhooks.Authentication.AuthenticationDecision.Status": {
+      "proceed": "proceed",
+      "refused": "refused"
+    },
+    "Adyen.Webhooks.Authentication.AuthenticationInfo.ChallengeIndicator": {
+      "01": "_01",
+      "02": "_02",
+      "03": "_03",
+      "04": "_04",
+      "05": "_05",
+      "07": "_07",
+      "08": "_08",
+      "09": "_09",
+      "80": "_80",
+      "82": "_82"
+    },
+    "Adyen.Webhooks.Authentication.AuthenticationInfo.DeviceChannel": {
+      "ThreeDSRequestorInitiated": "threeDsRequestorInitiated",
+      "app": "app",
+      "browser": "browser"
+    },
+    "Adyen.Webhooks.Authentication.AuthenticationInfo.ExemptionIndicator": {
+      "acquirerExemption": "acquirerExemption",
+      "lowValue": "lowValue",
+      "noExemptionApplied": "noExemptionApplied",
+      "secureCorporate": "secureCorporate",
+      "transactionRiskAnalysis": "transactionRiskAnalysis",
+      "trustedBeneficiary": "trustedBeneficiary",
+      "visaDAFExemption": "visaDafExemption"
+    },
+    "Adyen.Webhooks.Authentication.AuthenticationInfo.MessageCategory": {
+      "nonPayment": "nonPayment",
+      "payment": "payment"
+    },
+    "Adyen.Webhooks.Authentication.AuthenticationInfo.TransStatus": {
+      "I": "i",
+      "N": "n",
+      "R": "r",
+      "U": "u",
+      "Y": "y"
+    },
+    "Adyen.Webhooks.Authentication.AuthenticationInfo.TransStatusReason": {
+      "01": "_01",
+      "02": "_02",
+      "03": "_03",
+      "04": "_04",
+      "05": "_05",
+      "06": "_06",
+      "07": "_07",
+      "08": "_08",
+      "09": "_09",
+      "10": "_10",
+      "11": "_11",
+      "12": "_12",
+      "13": "_13",
+      "14": "_14",
+      "15": "_15",
+      "16": "_16",
+      "17": "_17",
+      "18": "_18",
+      "19": "_19",
+      "20": "_20",
+      "21": "_21",
+      "22": "_22",
+      "23": "_23",
+      "24": "_24",
+      "25": "_25",
+      "26": "_26",
+      "80": "_80",
+      "81": "_81",
+      "82": "_82",
+      "83": "_83",
+      "84": "_84",
+      "85": "_85",
+      "86": "_86",
+      "87": "_87",
+      "88": "_88"
+    },
+    "Adyen.Webhooks.Authentication.AuthenticationInfo.TypeValue": {
+      "challenge": "challenge",
+      "frictionless": "frictionless"
+    },
+    "Adyen.Webhooks.Authentication.AuthenticationNotificationData.Status": {
+      "authenticated": "authenticated",
+      "error": "error",
+      "rejected": "rejected"
+    },
+    "Adyen.Webhooks.Authentication.AuthenticationNotificationRequest.TypeValue": {
+      "balancePlatform.authentication.created": "balancePlatformAuthenticationCreated"
+    },
+    "Adyen.Webhooks.Authentication.ChallengeInfo.ChallengeCancel": {
+      "00": "_00",
+      "01": "_01",
+      "02": "_02",
+      "03": "_03",
+      "04": "_04",
+      "05": "_05",
+      "06": "_06",
+      "07": "_07",
+      "08": "_08"
+    },
+    "Adyen.Webhooks.Authentication.ChallengeInfo.Flow": {
+      "OOB_TRIGGER_FL": "oobTriggerFl",
+      "OTP_PHONE_FL": "otpPhoneFl",
+      "PASSKEY_TRIGGER_FL": "passkeyTriggerFl",
+      "PWD_OTP_EMAIL_FL": "pwdOtpEmailFl",
+      "PWD_OTP_PHONE_FL": "pwdOtpPhoneFl"
+    }
+  },
+  "nested": [
+    "Adyen.Webhooks.Authentication.AuthenticationDecision.Status",
+    "Adyen.Webhooks.Authentication.AuthenticationInfo.ChallengeIndicator",
+    "Adyen.Webhooks.Authentication.AuthenticationInfo.DeviceChannel",
+    "Adyen.Webhooks.Authentication.AuthenticationInfo.ExemptionIndicator",
+    "Adyen.Webhooks.Authentication.AuthenticationInfo.MessageCategory",
+    "Adyen.Webhooks.Authentication.AuthenticationInfo.TransStatus",
+    "Adyen.Webhooks.Authentication.AuthenticationInfo.TransStatusReason",
+    "Adyen.Webhooks.Authentication.AuthenticationInfo.TypeValue",
+    "Adyen.Webhooks.Authentication.AuthenticationNotificationData.Status",
+    "Adyen.Webhooks.Authentication.AuthenticationNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Authentication.ChallengeInfo.ChallengeCancel",
+    "Adyen.Webhooks.Authentication.ChallengeInfo.Flow"
+  ],
+  "operations": {},
+  "types": {
+    "Amount": "Amount",
+    "AuthenticationDecision": "AuthenticationDecision",
+    "AuthenticationInfo": "AuthenticationInfo",
+    "AuthenticationNotificationData": "AuthenticationNotificationData",
+    "AuthenticationNotificationRequest": "AuthenticationNotificationRequest",
+    "BalancePlatformNotificationResponse": "BalancePlatformNotificationResponse",
+    "ChallengeInfo": "ChallengeInfo",
+    "Purchase": "Purchase",
+    "PurchaseInfo": "PurchaseInfo",
+    "RelayedAuthenticationRequest": "RelayedAuthenticationRequest",
+    "RelayedAuthenticationResponse": "RelayedAuthenticationResponse"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "namespace": "Adyen.Balance.Control",
+  "module": "Adyen Balance Control",
+  "operations": {
+    "GET /balanceOverview/companies/{companyAccountCode}/balances": "list",
+    "GET /balanceOverview/merchants/{merchantAccountCode}/balances": "list"
+  },
+  "steps": {
+    "/balanceOverview/companies/{companyAccountCode}": "company",
+    "/balanceOverview/merchants/{merchantAccountCode}": "merchant"
+  }
+}

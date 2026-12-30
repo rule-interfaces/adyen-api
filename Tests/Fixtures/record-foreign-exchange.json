@@ -1,0 +1,32 @@
+{
+  "calls": {
+    "POST /rates/calculate": "rates.calculate.callAsFunction"
+  },
+  "cases": {
+    "Adyen.Foreign.Exchange.CalculateRateRequestItem.ExchangeSide": {
+      "buy": "buy",
+      "sell": "sell"
+    },
+    "Adyen.Foreign.Exchange.CalculateRateRequestItem.TypeValue": {
+      "balanceConversion": "balanceConversion",
+      "mcpDirect": "mcpDirect",
+      "splitPayment": "splitPayment",
+      "splitRefund": "splitRefund",
+      "transfer": "transfer"
+    }
+  },
+  "nested": [
+    "Adyen.Foreign.Exchange.API.Rates.Calculate.RequestValues.CallAsFunction",
+    "Adyen.Foreign.Exchange.CalculateRateRequestItem.ExchangeSide",
+    "Adyen.Foreign.Exchange.CalculateRateRequestItem.TypeValue"
+  ],
+  "operations": {
+    "POST /rates/calculate": "rates.calculate.callAsFunction(_:)"
+  },
+  "types": {
+    "Amount": "Amount",
+    "CalculateRateRequestItem": "CalculateRateRequestItem",
+    "CalculateRateResponse": "CalculateRateResponse",
+    "CalculateRateResponseItem": "CalculateRateResponseItem"
+  }
+}

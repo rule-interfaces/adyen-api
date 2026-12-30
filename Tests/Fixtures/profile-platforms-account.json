@@ -1,0 +1,38 @@
+{
+  "namespace": "Adyen.Platforms.Account",
+  "module": "Adyen Platforms Account",
+  "types": {
+    "Account": "AccountModel"
+  },
+  "operations": {
+    "POST /checkAccountHolder": "callAsFunction",
+    "POST /closeAccount": "callAsFunction",
+    "POST /closeAccountHolder": "callAsFunction",
+    "POST /closeStores": "callAsFunction",
+    "POST /createAccount": "callAsFunction",
+    "POST /createAccountHolder": "callAsFunction",
+    "POST /deleteBankAccounts": "callAsFunction",
+    "POST /deleteLegalArrangements": "callAsFunction",
+    "POST /deletePayoutMethods": "callAsFunction",
+    "POST /deleteShareholders": "callAsFunction",
+    "POST /deleteSignatories": "callAsFunction",
+    "POST /getAccountHolder": "callAsFunction",
+    "POST /getTaxForm": "callAsFunction",
+    "POST /getUploadedDocuments": "callAsFunction",
+    "POST /suspendAccountHolder": "callAsFunction",
+    "POST /unSuspendAccountHolder": "callAsFunction",
+    "POST /updateAccount": "callAsFunction",
+    "POST /updateAccountHolder": "callAsFunction",
+    "POST /updateAccountHolderState": "callAsFunction",
+    "POST /uploadDocument": "callAsFunction"
+  },
+  "corrections": {
+    "components": {
+      "schemas": {
+        "AccountHolderDetails": {
+          "required": null
+        }
+      }
+    }
+  }
+}

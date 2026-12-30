@@ -1,0 +1,29 @@
+{
+  "namespace": "Adyen.Payments.App",
+  "module": "Adyen Payments App",
+  "operations": {
+    "POST /merchants/{merchantId}/generatePaymentsAppBoardingToken": "generatePaymentsAppBoardingToken",
+    "GET /merchants/{merchantId}/paymentsApps": "list",
+    "POST /merchants/{merchantId}/paymentsApps/{installationId}/revoke": "revoke",
+    "POST /merchants/{merchantId}/stores/{storeId}/generatePaymentsAppBoardingToken": "generatePaymentsAppBoardingToken",
+    "GET /merchants/{merchantId}/stores/{storeId}/paymentsApps": "list"
+  },
+  "steps": {
+    "/merchants/{merchantId}": "merchant",
+    "/merchants/{merchantId}/paymentsApps/{installationId}": "paymentsApp",
+    "/merchants/{merchantId}/stores/{storeId}": "store"
+  },
+  "corrections": {
+    "components": {
+      "schemas": {
+        "BoardingTokenResponse": {
+          "properties": {
+            "boardingToken": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

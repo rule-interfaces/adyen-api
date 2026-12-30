@@ -1,0 +1,18 @@
+{
+  "namespace": "Adyen.Capital",
+  "module": "Adyen Capital",
+  "operations": {
+    "GET /dynamicOffers": "list",
+    "POST /dynamicOffers/{id}/calculate": "calculate",
+    "GET /grantOffers": "list",
+    "GET /grants": "list",
+    "GET /grants/{grantId}/disbursements": "list"
+  },
+  "steps": {
+    "/dynamicOffers/{id}": "dynamicOffer",
+    "/grantAccounts/{id}": "grantAccount",
+    "/grantOffers/{id}": "grantOffer",
+    "/grants/{grantId}": "grant",
+    "/grants/{grantId}/disbursements/{disbursementId}": "disbursement"
+  }
+}

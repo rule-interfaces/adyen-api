@@ -1,0 +1,90 @@
+{
+  "calls": {},
+  "cases": {
+    "Adyen.Webhooks.Relayed.Authorisation.AmountAdjustment.AmountAdjustmentType": {
+      "atmMarkup": "atmMarkup",
+      "authHoldReserve": "authHoldReserve",
+      "exchange": "exchange",
+      "forexMarkup": "forexMarkup"
+    },
+    "Adyen.Webhooks.Relayed.Authorisation.AuthorisationDecisionResponse.Status": {
+      "Authorised": "authorised",
+      "Refused": "refused"
+    },
+    "Adyen.Webhooks.Relayed.Authorisation.Card.FormFactor": {
+      "physical": "physical",
+      "unknown": "unknown",
+      "virtual": "virtual"
+    },
+    "Adyen.Webhooks.Relayed.Authorisation.IbanAccountIdentification.TypeValue": {
+      "iban": "iban"
+    },
+    "Adyen.Webhooks.Relayed.Authorisation.PaymentInstrument.Status": {
+      "active": "active",
+      "closed": "closed",
+      "inactive": "inactive",
+      "suspended": "suspended"
+    },
+    "Adyen.Webhooks.Relayed.Authorisation.PaymentInstrument.StatusReason": {
+      "accountClosure": "accountClosure",
+      "damaged": "damaged",
+      "endOfLife": "endOfLife",
+      "expired": "expired",
+      "lost": "lost",
+      "other": "other",
+      "stolen": "stolen",
+      "suspectedFraud": "suspectedFraud",
+      "transactionRule": "transactionRule"
+    },
+    "Adyen.Webhooks.Relayed.Authorisation.PaymentInstrument.TypeValue": {
+      "bankAccount": "bankAccount",
+      "card": "card"
+    },
+    "Adyen.Webhooks.Relayed.Authorisation.Phone.TypeValue": {
+      "landline": "landline",
+      "mobile": "mobile"
+    }
+  },
+  "nested": [
+    "Adyen.Webhooks.Relayed.Authorisation.AmountAdjustment.AmountAdjustmentType",
+    "Adyen.Webhooks.Relayed.Authorisation.AuthorisationDecisionResponse.Status",
+    "Adyen.Webhooks.Relayed.Authorisation.Card.FormFactor",
+    "Adyen.Webhooks.Relayed.Authorisation.IbanAccountIdentification.TypeValue",
+    "Adyen.Webhooks.Relayed.Authorisation.PaymentInstrument.Status",
+    "Adyen.Webhooks.Relayed.Authorisation.PaymentInstrument.StatusReason",
+    "Adyen.Webhooks.Relayed.Authorisation.PaymentInstrument.TypeValue",
+    "Adyen.Webhooks.Relayed.Authorisation.Phone.TypeValue"
+  ],
+  "operations": {},
+  "types": {
+    "Amount": "Amount",
+    "AmountAdjustment": "AmountAdjustment",
+    "Authentication": "Authentication",
+    "AuthorisationDecisionRequest": "AuthorisationDecisionRequest",
+    "AuthorisationDecisionResponse": "AuthorisationDecisionResponse",
+    "BalanceMutation": "BalanceMutation",
+    "BankAccountDetails": "BankAccountDetails",
+    "BulkAddress": "BulkAddress",
+    "Card": "Card",
+    "CardConfiguration": "CardConfiguration",
+    "DeliveryAddress": "DeliveryAddress",
+    "DeliveryContact": "DeliveryContact",
+    "Expiry": "Expiry",
+    "IbanAccountIdentification": "IbanAccountIdentification",
+    "MerchantData": "MerchantData",
+    "Name": "Name",
+    "NameLocation": "NameLocation",
+    "PaymentInstrument": "PaymentInstrument",
+    "Phone": "Phone",
+    "RelayedAuthorisationRequest": "RelayedAuthorisationRequest",
+    "RelayedAuthorisationResponse": "RelayedAuthorisationResponse",
+    "ResourceReference": "ResourceReference",
+    "ThreeDSecure": "ThreeDSecure",
+    "TransactionEventViolation": "TransactionEventViolation",
+    "TransactionRuleReference": "TransactionRuleReference",
+    "TransactionRuleSource": "TransactionRuleSource",
+    "TransactionRulesResult": "TransactionRulesResult",
+    "TransactionScoring": "TransactionScoring",
+    "ValidationResult": "ValidationResult"
+  }
+}

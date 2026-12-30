@@ -1,0 +1,174 @@
+{
+  "namespace": "Adyen.Cloud.Device",
+  "module": "Adyen Cloud Device",
+  "also": [
+    "Tests/Fixtures/TerminalAPI-v1.json"
+  ],
+  "fileCorrections": {
+    "Tests/Fixtures/TerminalAPI-v1.json": {
+      "paths": {
+        "/login": null,
+        "/logout": null,
+        "/enableservice": null,
+        "/admin": null,
+        "/payment": null,
+        "/cardacquisition": null,
+        "/storedvalue": null,
+        "/reversal": null,
+        "/reconciliation": null,
+        "/gettotals": null,
+        "/balanceinquiry": null,
+        "/transactionstatus": null,
+        "/abort": null,
+        "/diagnosis": null,
+        "/display": null,
+        "/input": null,
+        "/print": null
+      },
+      "components": {
+        "schemas": {
+          "TrackData": {
+            "properties": {
+              "TrackValue": {
+                "x-sensitive": true
+              }
+            }
+          },
+          "SensitiveCardData": {
+            "properties": {
+              "PAN": {
+                "x-sensitive": true
+              }
+            }
+          },
+          "PaymentToken": {
+            "properties": {
+              "TokenValue": {
+                "x-sensitive": true
+              }
+            }
+          },
+          "CheckData": {
+            "properties": {
+              "TrackData": {
+                "x-sensitive": true
+              },
+              "CheckCardNumber": {
+                "x-sensitive": true
+              }
+            }
+          },
+          "Input": {
+            "properties": {
+              "Password": {
+                "x-sensitive": true
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "records": [
+    "TerminalAPIRequest",
+    "TerminalAPIResponse"
+  ],
+  "decimals": [
+    "/components/schemas/Instalment/properties/CumulativeAmount",
+    "/components/schemas/Instalment/properties/FirstAmount",
+    "/components/schemas/Instalment/properties/Charges",
+    "/components/schemas/OriginalPOITransaction/properties/AmountValue",
+    "/components/schemas/AmountsReq/properties/RequestedAmount",
+    "/components/schemas/AmountsReq/properties/CashBackAmount",
+    "/components/schemas/AmountsReq/properties/TipAmount",
+    "/components/schemas/AmountsReq/properties/PaidAmount",
+    "/components/schemas/AmountsReq/properties/MinimumAmountToDeliver",
+    "/components/schemas/AmountsReq/properties/MaximumCashBackAmount",
+    "/components/schemas/AmountsReq/properties/MinimumSplitAmount",
+    "/components/schemas/ConvertedAmount/properties/AmountValue",
+    "/components/schemas/CurrencyConversion/properties/Rate",
+    "/components/schemas/CurrencyConversion/properties/Markup",
+    "/components/schemas/CurrencyConversion/properties/Commission",
+    "/components/schemas/LoyaltyResult/properties/CurrentBalance",
+    "/components/schemas/AmountsResp/properties/AuthorizedAmount",
+    "/components/schemas/AmountsResp/properties/TotalRebatesAmount",
+    "/components/schemas/AmountsResp/properties/TotalFeesAmount",
+    "/components/schemas/AmountsResp/properties/CashBackAmount",
+    "/components/schemas/AmountsResp/properties/TipAmount",
+    "/components/schemas/CardAcquisitionTransaction/properties/TotalAmount",
+    "/components/schemas/StoredValueData/properties/ItemAmount",
+    "/components/schemas/StoredValueAccountStatus/properties/CurrentBalance",
+    "/components/schemas/StoredValueResult/properties/ItemAmount",
+    "/components/schemas/PaymentTotals/properties/TransactionAmount",
+    "/components/schemas/PaymentAccountStatus/properties/CurrentBalance",
+    "/components/schemas/ReversalRequest/properties/ReversedAmount",
+    "/components/schemas/ReversalResponse/properties/ReversedAmount"
+  ],
+  "operations": {
+    "GET /merchants/{merchantAccount}/connectedDevices": "list",
+    "POST /merchants/{merchantAccount}/devices/{deviceId}/sync": "sync",
+    "POST /merchants/{merchantAccount}/devices/{deviceId}/async": "async"
+  },
+  "steps": {
+    "/merchants/{merchantAccount}": "merchant",
+    "/merchants/{merchantAccount}/devices/{deviceId}": "device"
+  },
+  "corrections": {
+    "paths": {
+      "/merchants/{merchantAccount}/devices/{deviceId}/async": {
+        "post": {
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": null,
+                  "$ref": "#/components/schemas/TerminalAPIRequest"
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "content": {
+                "application/json": null,
+                "text/plain": {
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/merchants/{merchantAccount}/devices/{deviceId}/sync": {
+        "post": {
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": null,
+                  "$ref": "#/components/schemas/TerminalAPIRequest"
+                }
+              }
+            }
+          },
+          "responses": {
+            "200": {
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": null,
+                    "$ref": "#/components/schemas/TerminalAPIResponse"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

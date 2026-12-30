@@ -1,0 +1,10 @@
+{
+  "namespace": "Adyen.Foreign.Exchange",
+  "module": "Adyen Foreign Exchange",
+  "decimals": [
+    "/components/schemas/CalculateRateResponseItem/properties/appliedExchangeRate"
+  ],
+  "operations": {
+    "POST /rates/calculate": "callAsFunction"
+  }
+}

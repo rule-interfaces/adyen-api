@@ -1,0 +1,15 @@
+{
+  "calls": {
+    "POST /auth/certificate": "auth.certificate.create"
+  },
+  "nested": [
+    "Adyen.Soft.POS.API.Auth.Certificate.Request.Create"
+  ],
+  "operations": {
+    "POST /auth/certificate": "auth.certificate.create(_:)"
+  },
+  "types": {
+    "CertificateLoadingResponse": "CertificateLoadingResponse",
+    "SubMerchantData": "SubMerchantData"
+  }
+}

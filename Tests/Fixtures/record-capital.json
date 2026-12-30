@@ -1,0 +1,166 @@
+{
+  "calls": {
+    "GET /dynamicOffers": "dynamicOffers.list",
+    "GET /grantAccounts/{id}": "grantAccount(_:).get",
+    "GET /grantOffers": "grantOffers.list",
+    "GET /grantOffers/{id}": "grantOffer(_:).get",
+    "GET /grants": "grants.list",
+    "GET /grants/{grantId}": "grant(_:).get",
+    "GET /grants/{grantId}/disbursements": "grant(_:).disbursements.list",
+    "GET /grants/{grantId}/disbursements/{disbursementId}": "grant(_:).disbursement(_:).get",
+    "PATCH /grants/{grantId}/disbursements/{disbursementId}": "grant(_:).disbursement(_:).update",
+    "POST /dynamicOffers/{id}/calculate": "dynamicOffer(_:).calculate",
+    "POST /dynamicOffers/{id}/grantOffer": "dynamicOffer(_:).grantOffer",
+    "POST /grants": "grants.create"
+  },
+  "cases": {
+    "Adyen.Capital.API.DynamicOffers.Request.ListQuery.FinancingType": {
+      "businessFinancing": "businessFinancing",
+      "hardwareFinancing": "hardwareFinancing"
+    },
+    "Adyen.Capital.AdditionalBankIdentification.TypeValue": {
+      "auBsbCode": "auBsbCode",
+      "caRoutingNumber": "caRoutingNumber",
+      "gbSortCode": "gbSortCode",
+      "usRoutingNumber": "usRoutingNumber"
+    },
+    "Adyen.Capital.BankAccountIdentification": {
+      "AULocalAccountIdentification": "auLocalAccountIdentification",
+      "BRLocalAccountIdentification": "brLocalAccountIdentification",
+      "CALocalAccountIdentification": "caLocalAccountIdentification",
+      "CZLocalAccountIdentification": "czLocalAccountIdentification",
+      "DKLocalAccountIdentification": "dkLocalAccountIdentification",
+      "HKLocalAccountIdentification": "hkLocalAccountIdentification",
+      "HULocalAccountIdentification": "huLocalAccountIdentification",
+      "IbanAccountIdentification": "ibanAccountIdentification",
+      "NOLocalAccountIdentification": "noLocalAccountIdentification",
+      "NZLocalAccountIdentification": "nzLocalAccountIdentification",
+      "NumberAndBicAccountIdentification": "numberAndBicAccountIdentification",
+      "PLLocalAccountIdentification": "plLocalAccountIdentification",
+      "SELocalAccountIdentification": "seLocalAccountIdentification",
+      "SGLocalAccountIdentification": "sgLocalAccountIdentification",
+      "UKLocalAccountIdentification": "ukLocalAccountIdentification",
+      "USLocalAccountIdentification": "usLocalAccountIdentification"
+    },
+    "Adyen.Capital.CALocalAccountIdentification.AccountType": {
+      "checking": "checking",
+      "savings": "savings"
+    },
+    "Adyen.Capital.CalculatedGrantOffer.ContractType": {
+      "cashAdvance": "cashAdvance",
+      "loan": "loan"
+    },
+    "Adyen.Capital.DynamicOffer.ContractType": {
+      "cashAdvance": "cashAdvance",
+      "loan": "loan"
+    },
+    "Adyen.Capital.DynamicOffer.FinancingType": {
+      "businessFinancing": "businessFinancing",
+      "hardwareFinancing": "hardwareFinancing"
+    },
+    "Adyen.Capital.FundsCollection.FundsCollectionType": {
+      "Revocation": "revocation",
+      "UnscheduledRepayment": "unscheduledRepayment"
+    },
+    "Adyen.Capital.GrantOffer.ContractType": {
+      "cashAdvance": "cashAdvance",
+      "loan": "loan"
+    },
+    "Adyen.Capital.Status.Code": {
+      "Active": "active",
+      "Approved": "approved",
+      "Cancelled": "cancelled",
+      "Failed": "failed",
+      "Pending": "pending",
+      "Rejected": "rejected",
+      "Repaid": "repaid",
+      "Requested": "requested",
+      "Reviewing": "reviewing",
+      "Revoked": "revoked",
+      "WrittenOff": "writtenOff"
+    },
+    "Adyen.Capital.USLocalAccountIdentification.AccountType": {
+      "checking": "checking",
+      "savings": "savings"
+    }
+  },
+  "nested": [
+    "Adyen.Capital.API.DynamicOffers.Request.Calculate",
+    "Adyen.Capital.API.DynamicOffers.Request.GrantOffer",
+    "Adyen.Capital.API.DynamicOffers.Request.ListQuery",
+    "Adyen.Capital.API.DynamicOffers.Request.ListQuery.FinancingType",
+    "Adyen.Capital.API.GrantOffers.Request.ListQuery",
+    "Adyen.Capital.API.Grants.Disbursements.Request.Update",
+    "Adyen.Capital.API.Grants.Request.Create",
+    "Adyen.Capital.API.Grants.Request.ListQuery",
+    "Adyen.Capital.AdditionalBankIdentification.TypeValue",
+    "Adyen.Capital.CALocalAccountIdentification.AccountType",
+    "Adyen.Capital.CalculatedGrantOffer.ContractType",
+    "Adyen.Capital.DynamicOffer.ContractType",
+    "Adyen.Capital.DynamicOffer.FinancingType",
+    "Adyen.Capital.FundsCollection.FundsCollectionType",
+    "Adyen.Capital.GrantOffer.ContractType",
+    "Adyen.Capital.Status.Code",
+    "Adyen.Capital.USLocalAccountIdentification.AccountType"
+  ],
+  "operations": {
+    "GET /dynamicOffers": "dynamicOffers.list(_:)",
+    "GET /grantAccounts/{id}": "grantAccounts.get(id:)",
+    "GET /grantOffers": "grantOffers.list(_:)",
+    "GET /grantOffers/{id}": "grantOffers.get(id:)",
+    "GET /grants": "grants.list(_:)",
+    "GET /grants/{grantId}": "grants.get(grantId:)",
+    "GET /grants/{grantId}/disbursements": "grants.disbursements.list(grantId:)",
+    "GET /grants/{grantId}/disbursements/{disbursementId}": "grants.disbursements.get(grantId:disbursementId:)",
+    "PATCH /grants/{grantId}/disbursements/{disbursementId}": "grants.disbursements.update(grantId:disbursementId:_:)",
+    "POST /dynamicOffers/{id}/calculate": "dynamicOffers.calculate(id:_:)",
+    "POST /dynamicOffers/{id}/grantOffer": "dynamicOffers.grantOffer(id:_:)",
+    "POST /grants": "grants.create(_:)"
+  },
+  "types": {
+    "AULocalAccountIdentification": "AULocalAccountIdentification",
+    "Action": "Action",
+    "AdditionalBankIdentification": "AdditionalBankIdentification",
+    "Amount": "Amount",
+    "BRLocalAccountIdentification": "BRLocalAccountIdentification",
+    "Balance": "Balance",
+    "BankAccountIdentification": "BankAccountIdentification",
+    "CALocalAccountIdentification": "CALocalAccountIdentification",
+    "CZLocalAccountIdentification": "CZLocalAccountIdentification",
+    "CalculatedGrantOffer": "CalculatedGrantOffer",
+    "DKLocalAccountIdentification": "DKLocalAccountIdentification",
+    "Disbursement": "Disbursement",
+    "DisbursementRepayment": "DisbursementRepayment",
+    "DisbursementRepaymentInfoUpdate": "DisbursementRepaymentInfoUpdate",
+    "Disbursements": "Disbursements",
+    "DynamicOffer": "DynamicOffer",
+    "DynamicOfferRepayment": "DynamicOfferRepayment",
+    "Fee": "Fee",
+    "FundsCollection": "FundsCollection",
+    "GetDynamicOffersResponse": "GetDynamicOffersResponse",
+    "Grant": "Grant",
+    "GrantAccount": "GrantAccount",
+    "GrantCounterparty": "GrantCounterparty",
+    "GrantInfoCounterparty": "GrantInfoCounterparty",
+    "GrantLimit": "GrantLimit",
+    "GrantOffer": "GrantOffer",
+    "GrantOfferFee": "GrantOfferFee",
+    "GrantOffers": "GrantOffers",
+    "Grants": "Grants",
+    "HKLocalAccountIdentification": "HKLocalAccountIdentification",
+    "HULocalAccountIdentification": "HULocalAccountIdentification",
+    "IbanAccountIdentification": "IbanAccountIdentification",
+    "NOLocalAccountIdentification": "NOLocalAccountIdentification",
+    "NZLocalAccountIdentification": "NZLocalAccountIdentification",
+    "NumberAndBicAccountIdentification": "NumberAndBicAccountIdentification",
+    "PLLocalAccountIdentification": "PLLocalAccountIdentification",
+    "Repayment": "Repayment",
+    "RepaymentTerm": "RepaymentTerm",
+    "SELocalAccountIdentification": "SELocalAccountIdentification",
+    "SGLocalAccountIdentification": "SGLocalAccountIdentification",
+    "Status": "Status",
+    "ThresholdRepayment": "ThresholdRepayment",
+    "UKLocalAccountIdentification": "UKLocalAccountIdentification",
+    "USLocalAccountIdentification": "USLocalAccountIdentification"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "calls": {},
+  "cases": {
+    "Adyen.Webhooks.Reports.ReportNotificationRequest.TypeValue": {
+      "balancePlatform.report.created": "balancePlatformReportCreated"
+    }
+  },
+  "nested": [
+    "Adyen.Webhooks.Reports.ReportNotificationRequest.TypeValue"
+  ],
+  "operations": {},
+  "types": {
+    "BalancePlatformNotificationResponse": "BalancePlatformNotificationResponse",
+    "ReportNotificationData": "ReportNotificationData",
+    "ReportNotificationRequest": "ReportNotificationRequest",
+    "ResourceReference": "ResourceReference"
+  }
+}

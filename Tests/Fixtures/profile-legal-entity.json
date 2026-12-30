@@ -1,0 +1,41 @@
+{
+  "namespace": "Adyen.Legal.Entity",
+  "module": "Adyen Legal Entity",
+  "operations": {
+    "GET /legalEntities/{id}/businessLines": "list",
+    "POST /legalEntities/{id}/checkTaxElectronicDeliveryConsent": "checkTaxElectronicDeliveryConsent",
+    "POST /legalEntities/{id}/checkVerificationErrors": "checkVerificationErrors",
+    "POST /legalEntities/{id}/confirmDataReview": "confirmDataReview",
+    "GET /legalEntities/{id}/pciQuestionnaires": "list",
+    "POST /legalEntities/{id}/pciQuestionnaires/generatePciTemplates": "callAsFunction",
+    "POST /legalEntities/{id}/pciQuestionnaires/signPciTemplates": "callAsFunction",
+    "POST /legalEntities/{id}/setTaxElectronicDeliveryConsent": "setTaxElectronicDeliveryConsent",
+    "GET /legalEntities/{id}/termsOfServiceAcceptanceInfos": "list",
+    "GET /themes": "list",
+    "POST /legalEntities/{id}/requestPeriodicReview": "requestPeriodicReview",
+    "POST /legalEntities/{id}/onboardingLinks": "createOnboardingLink"
+  },
+  "steps": {
+    "/businessLines/{id}": "businessLine",
+    "/documents/{id}": "document",
+    "/legalEntities/{id}": "legalEntity",
+    "/legalEntities/{id}/pciQuestionnaires/{pciid}": "pciQuestionnaire",
+    "/themes/{id}": "theme",
+    "/transferInstruments/{id}": "transferInstrument",
+    "/legalEntities/{id}/termsOfService/{termsofservicedocumentid}": "termsOfServiceDocument",
+    "/legalEntities/{id}/acceptedTermsOfServiceDocument/{termsofserviceacceptancereference}": "acceptedTermsOfServiceDocument"
+  },
+  "corrections": {
+    "components": {
+      "schemas": {
+        "IdentificationData": {
+          "properties": {
+            "cardNumber": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

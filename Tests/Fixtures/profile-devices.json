@@ -1,0 +1,7 @@
+{
+  "namespace": "Adyen.Devices",
+  "module": "Adyen Devices",
+  "operations": {
+    "GET /devices": "list"
+  }
+}

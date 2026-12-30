@@ -1,0 +1,124 @@
+{
+  "calls": {
+    "POST /changeStatus": "changeStatus.callAsFunction",
+    "POST /checkBalance": "checkBalance.callAsFunction",
+    "POST /issue": "issue.callAsFunction",
+    "POST /load": "load.callAsFunction",
+    "POST /mergeBalance": "mergeBalance.callAsFunction",
+    "POST /voidTransaction": "voidTransaction.callAsFunction"
+  },
+  "cases": {
+    "Adyen.Stored.Value.API.ChangeStatus.RequestValues.CallAsFunction.ShopperInteraction": {
+      "ContAuth": "contAuth",
+      "Ecommerce": "ecommerce",
+      "Moto": "moto",
+      "POS": "pos"
+    },
+    "Adyen.Stored.Value.API.ChangeStatus.RequestValues.CallAsFunction.Status": {
+      "active": "active",
+      "inactive": "inactive"
+    },
+    "Adyen.Stored.Value.API.CheckBalance.RequestValues.CallAsFunction.ShopperInteraction": {
+      "ContAuth": "contAuth",
+      "Ecommerce": "ecommerce",
+      "Moto": "moto",
+      "POS": "pos"
+    },
+    "Adyen.Stored.Value.API.Issue.RequestValues.CallAsFunction.ShopperInteraction": {
+      "ContAuth": "contAuth",
+      "Ecommerce": "ecommerce",
+      "Moto": "moto",
+      "POS": "pos"
+    },
+    "Adyen.Stored.Value.API.Load.RequestValues.CallAsFunction.LoadType": {
+      "load": "load",
+      "merchandiseReturn": "merchandiseReturn"
+    },
+    "Adyen.Stored.Value.API.Load.RequestValues.CallAsFunction.ShopperInteraction": {
+      "ContAuth": "contAuth",
+      "Ecommerce": "ecommerce",
+      "Moto": "moto",
+      "POS": "pos"
+    },
+    "Adyen.Stored.Value.API.MergeBalance.RequestValues.CallAsFunction.ShopperInteraction": {
+      "ContAuth": "contAuth",
+      "Ecommerce": "ecommerce",
+      "Moto": "moto",
+      "POS": "pos"
+    },
+    "Adyen.Stored.Value.StoredValueBalanceCheckResponse.ResultCode": {
+      "Error": "error",
+      "NotEnoughBalance": "notEnoughBalance",
+      "Refused": "refused",
+      "Success": "success"
+    },
+    "Adyen.Stored.Value.StoredValueBalanceMergeResponse.ResultCode": {
+      "Error": "error",
+      "NotEnoughBalance": "notEnoughBalance",
+      "Refused": "refused",
+      "Success": "success"
+    },
+    "Adyen.Stored.Value.StoredValueIssueResponse.ResultCode": {
+      "Error": "error",
+      "NotEnoughBalance": "notEnoughBalance",
+      "Refused": "refused",
+      "Success": "success"
+    },
+    "Adyen.Stored.Value.StoredValueLoadResponse.ResultCode": {
+      "Error": "error",
+      "NotEnoughBalance": "notEnoughBalance",
+      "Refused": "refused",
+      "Success": "success"
+    },
+    "Adyen.Stored.Value.StoredValueStatusChangeResponse.ResultCode": {
+      "Error": "error",
+      "NotEnoughBalance": "notEnoughBalance",
+      "Refused": "refused",
+      "Success": "success"
+    },
+    "Adyen.Stored.Value.StoredValueVoidResponse.ResultCode": {
+      "Error": "error",
+      "NotEnoughBalance": "notEnoughBalance",
+      "Refused": "refused",
+      "Success": "success"
+    }
+  },
+  "nested": [
+    "Adyen.Stored.Value.API.ChangeStatus.RequestValues.CallAsFunction",
+    "Adyen.Stored.Value.API.ChangeStatus.RequestValues.CallAsFunction.ShopperInteraction",
+    "Adyen.Stored.Value.API.ChangeStatus.RequestValues.CallAsFunction.Status",
+    "Adyen.Stored.Value.API.CheckBalance.RequestValues.CallAsFunction",
+    "Adyen.Stored.Value.API.CheckBalance.RequestValues.CallAsFunction.ShopperInteraction",
+    "Adyen.Stored.Value.API.Issue.RequestValues.CallAsFunction",
+    "Adyen.Stored.Value.API.Issue.RequestValues.CallAsFunction.ShopperInteraction",
+    "Adyen.Stored.Value.API.Load.RequestValues.CallAsFunction",
+    "Adyen.Stored.Value.API.Load.RequestValues.CallAsFunction.LoadType",
+    "Adyen.Stored.Value.API.Load.RequestValues.CallAsFunction.ShopperInteraction",
+    "Adyen.Stored.Value.API.MergeBalance.RequestValues.CallAsFunction",
+    "Adyen.Stored.Value.API.MergeBalance.RequestValues.CallAsFunction.ShopperInteraction",
+    "Adyen.Stored.Value.API.VoidTransaction.RequestValues.CallAsFunction",
+    "Adyen.Stored.Value.StoredValueBalanceCheckResponse.ResultCode",
+    "Adyen.Stored.Value.StoredValueBalanceMergeResponse.ResultCode",
+    "Adyen.Stored.Value.StoredValueIssueResponse.ResultCode",
+    "Adyen.Stored.Value.StoredValueLoadResponse.ResultCode",
+    "Adyen.Stored.Value.StoredValueStatusChangeResponse.ResultCode",
+    "Adyen.Stored.Value.StoredValueVoidResponse.ResultCode"
+  ],
+  "operations": {
+    "POST /changeStatus": "changeStatus.callAsFunction(_:)",
+    "POST /checkBalance": "checkBalance.callAsFunction(_:)",
+    "POST /issue": "issue.callAsFunction(_:)",
+    "POST /load": "load.callAsFunction(_:)",
+    "POST /mergeBalance": "mergeBalance.callAsFunction(_:)",
+    "POST /voidTransaction": "voidTransaction.callAsFunction(_:)"
+  },
+  "types": {
+    "Amount": "Amount",
+    "StoredValueBalanceCheckResponse": "StoredValueBalanceCheckResponse",
+    "StoredValueBalanceMergeResponse": "StoredValueBalanceMergeResponse",
+    "StoredValueIssueResponse": "StoredValueIssueResponse",
+    "StoredValueLoadResponse": "StoredValueLoadResponse",
+    "StoredValueStatusChangeResponse": "StoredValueStatusChangeResponse",
+    "StoredValueVoidResponse": "StoredValueVoidResponse"
+  }
+}

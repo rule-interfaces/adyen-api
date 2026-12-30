@@ -1,0 +1,31 @@
+{
+  "namespace": "Adyen.Webhooks.Relayed.Authorisation",
+  "module": "Adyen Webhooks Relayed Authorisation",
+  "records": [
+    "RelayedAuthorisationRequest",
+    "RelayedAuthorisationResponse"
+  ],
+  "corrections": {
+    "components": {
+      "schemas": {
+        "Authentication": {
+          "properties": {
+            "password": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "Card": {
+          "properties": {
+            "cvc": {
+              "x-sensitive": true
+            },
+            "number": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

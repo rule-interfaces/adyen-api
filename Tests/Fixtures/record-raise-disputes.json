@@ -1,0 +1,273 @@
+{
+  "calls": {
+    "DELETE /disputes/{disputeId}/attachments/{attachmentId}": "dispute(_:).attachment(_:).delete",
+    "GET /disputes": "disputes.list",
+    "GET /disputes/{disputeId}": "dispute(_:).get",
+    "GET /disputes/{disputeId}/attachments": "dispute(_:).attachments.list",
+    "GET /disputes/{disputeId}/attachments/{attachmentId}": "dispute(_:).attachment(_:).get",
+    "PATCH /disputes/{disputeId}": "dispute(_:).update",
+    "POST /disputes": "disputes.create",
+    "POST /disputes/{disputeId}/attachments": "dispute(_:).attachments.create"
+  },
+  "cases": {
+    "Adyen.Raise.Disputes.API.Disputes.Attachments.Request.Create.AttachmentType": {
+      "correspondence": "correspondence",
+      "other": "other",
+      "receipt": "receipt"
+    },
+    "Adyen.Raise.Disputes.API.Disputes.Request.Create.Status": {
+      "chargeback": "chargeback",
+      "closed": "closed",
+      "draft": "draft",
+      "secondPresentment": "secondPresentment",
+      "submitted": "submitted",
+      "won": "won"
+    },
+    "Adyen.Raise.Disputes.API.Disputes.Request.Update.Status": {
+      "chargeback": "chargeback",
+      "closed": "closed",
+      "draft": "draft",
+      "secondPresentment": "secondPresentment",
+      "submitted": "submitted",
+      "won": "won"
+    },
+    "Adyen.Raise.Disputes.CancelledInfo.CertificationGuaranteedReservation": {
+      "AR": "ar",
+      "GR": "gr",
+      "RC": "rc"
+    },
+    "Adyen.Raise.Disputes.CancelledInfo.GoodsOrServices": {
+      "goods": "goods",
+      "services": "services"
+    },
+    "Adyen.Raise.Disputes.CancelledInfo.MerchantRefuseAdvise": {
+      "MICNRM": "micnrm",
+      "MRRA": "mrra",
+      "MRRM": "mrrm"
+    },
+    "Adyen.Raise.Disputes.CancelledInfo.ReturnMethod": {
+      "dhl": "dhl",
+      "faceToFace": "faceToFace",
+      "fedEx": "fedEx",
+      "other": "other",
+      "postalService": "postalService",
+      "ups": "ups"
+    },
+    "Adyen.Raise.Disputes.CancelledInfo.ServiceType": {
+      "guaranteedReservation": "guaranteedReservation",
+      "other": "other",
+      "timeshare": "timeshare"
+    },
+    "Adyen.Raise.Disputes.CancelledInfo.WhoCancelled": {
+      "cardholder": "cardholder",
+      "merchant": "merchant"
+    },
+    "Adyen.Raise.Disputes.CancelledInfoUpdate.CertificationGuaranteedReservation": {
+      "AR": "ar",
+      "GR": "gr",
+      "RC": "rc"
+    },
+    "Adyen.Raise.Disputes.CancelledInfoUpdate.GoodsOrServices": {
+      "goods": "goods",
+      "services": "services"
+    },
+    "Adyen.Raise.Disputes.CancelledInfoUpdate.MerchantRefuseAdvise": {
+      "MICNRM": "micnrm",
+      "MRRA": "mrra",
+      "MRRM": "mrrm"
+    },
+    "Adyen.Raise.Disputes.CancelledInfoUpdate.ReturnMethod": {
+      "dhl": "dhl",
+      "faceToFace": "faceToFace",
+      "fedEx": "fedEx",
+      "other": "other",
+      "postalService": "postalService",
+      "ups": "ups"
+    },
+    "Adyen.Raise.Disputes.CancelledInfoUpdate.ServiceType": {
+      "guaranteedReservation": "guaranteedReservation",
+      "other": "other",
+      "timeshare": "timeshare"
+    },
+    "Adyen.Raise.Disputes.CancelledInfoUpdate.WhoCancelled": {
+      "cardholder": "cardholder",
+      "merchant": "merchant"
+    },
+    "Adyen.Raise.Disputes.DisputeAttachment.AttachmentType": {
+      "correspondence": "correspondence",
+      "other": "other",
+      "receipt": "receipt"
+    },
+    "Adyen.Raise.Disputes.DisputeResponse.Status": {
+      "chargeback": "chargeback",
+      "closed": "closed",
+      "draft": "draft",
+      "secondPresentment": "secondPresentment",
+      "submitted": "submitted",
+      "won": "won"
+    },
+    "Adyen.Raise.Disputes.NotAsDescribedInfo.DisputeDueTo": {
+      "defectiveMerchandise": "defectiveMerchandise",
+      "notAsDescribed": "notAsDescribed"
+    },
+    "Adyen.Raise.Disputes.NotAsDescribedInfo.GoodsOrServices": {
+      "goods": "goods",
+      "services": "services"
+    },
+    "Adyen.Raise.Disputes.NotAsDescribedInfo.ReasonMerchantRefused": {
+      "MICNRM": "micnrm",
+      "MNLER": "mnler",
+      "MNPCIR": "mnpcir",
+      "MRRA": "mrra",
+      "MRRM": "mrrm"
+    },
+    "Adyen.Raise.Disputes.NotAsDescribedInfo.ReturnMethod": {
+      "dhl": "dhl",
+      "faceToFace": "faceToFace",
+      "fedEx": "fedEx",
+      "other": "other",
+      "postalService": "postalService",
+      "ups": "ups"
+    },
+    "Adyen.Raise.Disputes.NotAsDescribedInfo.WhoCancelled": {
+      "cardholder": "cardholder",
+      "merchant": "merchant"
+    },
+    "Adyen.Raise.Disputes.NotAsDescribedInfoUpdate.DisputeDueTo": {
+      "defectiveMerchandise": "defectiveMerchandise",
+      "notAsDescribed": "notAsDescribed"
+    },
+    "Adyen.Raise.Disputes.NotAsDescribedInfoUpdate.GoodsOrServices": {
+      "goods": "goods",
+      "services": "services"
+    },
+    "Adyen.Raise.Disputes.NotAsDescribedInfoUpdate.ReasonMerchantRefused": {
+      "MICNRM": "micnrm",
+      "MNLER": "mnler",
+      "MNPCIR": "mnpcir",
+      "MRRA": "mrra",
+      "MRRM": "mrrm"
+    },
+    "Adyen.Raise.Disputes.NotAsDescribedInfoUpdate.ReturnMethod": {
+      "dhl": "dhl",
+      "faceToFace": "faceToFace",
+      "fedEx": "fedEx",
+      "other": "other",
+      "postalService": "postalService",
+      "ups": "ups"
+    },
+    "Adyen.Raise.Disputes.NotAsDescribedInfoUpdate.WhoCancelled": {
+      "cardholder": "cardholder",
+      "merchant": "merchant"
+    },
+    "Adyen.Raise.Disputes.NotDeliveredInfo.WhatWasNotDelivered": {
+      "goods": "goods",
+      "services": "services"
+    },
+    "Adyen.Raise.Disputes.NotDeliveredInfo.WhoCancelled": {
+      "cardholder": "cardholder",
+      "merchant": "merchant"
+    },
+    "Adyen.Raise.Disputes.OtherInfo.SubType": {
+      "atmDispute": "atmDispute",
+      "cancelledGoodsServices": "cancelledGoodsServices",
+      "cancelledRecurring": "cancelledRecurring",
+      "counterfeit": "counterfeit",
+      "creditNotProcessed": "creditNotProcessed",
+      "notAsDescribed": "notAsDescribed"
+    },
+    "Adyen.Raise.Disputes.OtherInfo.WhatWasPurchased": {
+      "goods": "goods",
+      "services": "services"
+    },
+    "Adyen.Raise.Disputes.PatchableNotDeliveredInfo.WhatWasNotDelivered": {
+      "goods": "goods",
+      "services": "services"
+    },
+    "Adyen.Raise.Disputes.PatchableNotDeliveredInfo.WhoCancelled": {
+      "cardholder": "cardholder",
+      "merchant": "merchant"
+    },
+    "Adyen.Raise.Disputes.PatchableOtherInfo.SubType": {
+      "atmDispute": "atmDispute",
+      "cancelledGoodsServices": "cancelledGoodsServices",
+      "cancelledRecurring": "cancelledRecurring",
+      "counterfeit": "counterfeit",
+      "creditNotProcessed": "creditNotProcessed",
+      "notAsDescribed": "notAsDescribed"
+    },
+    "Adyen.Raise.Disputes.PatchableOtherInfo.WhatWasPurchased": {
+      "goods": "goods",
+      "services": "services"
+    }
+  },
+  "nested": [
+    "Adyen.Raise.Disputes.API.Disputes.Attachments.Request.Create",
+    "Adyen.Raise.Disputes.API.Disputes.Attachments.Request.Create.AttachmentType",
+    "Adyen.Raise.Disputes.API.Disputes.Request.Create",
+    "Adyen.Raise.Disputes.API.Disputes.Request.Create.Status",
+    "Adyen.Raise.Disputes.API.Disputes.Request.ListQuery",
+    "Adyen.Raise.Disputes.API.Disputes.Request.Update",
+    "Adyen.Raise.Disputes.API.Disputes.Request.Update.Status",
+    "Adyen.Raise.Disputes.CancelledInfo.CertificationGuaranteedReservation",
+    "Adyen.Raise.Disputes.CancelledInfo.GoodsOrServices",
+    "Adyen.Raise.Disputes.CancelledInfo.MerchantRefuseAdvise",
+    "Adyen.Raise.Disputes.CancelledInfo.ReturnMethod",
+    "Adyen.Raise.Disputes.CancelledInfo.ServiceType",
+    "Adyen.Raise.Disputes.CancelledInfo.WhoCancelled",
+    "Adyen.Raise.Disputes.CancelledInfoUpdate.CertificationGuaranteedReservation",
+    "Adyen.Raise.Disputes.CancelledInfoUpdate.GoodsOrServices",
+    "Adyen.Raise.Disputes.CancelledInfoUpdate.MerchantRefuseAdvise",
+    "Adyen.Raise.Disputes.CancelledInfoUpdate.ReturnMethod",
+    "Adyen.Raise.Disputes.CancelledInfoUpdate.ServiceType",
+    "Adyen.Raise.Disputes.CancelledInfoUpdate.WhoCancelled",
+    "Adyen.Raise.Disputes.DisputeAttachment.AttachmentType",
+    "Adyen.Raise.Disputes.DisputeResponse.Status",
+    "Adyen.Raise.Disputes.NotAsDescribedInfo.DisputeDueTo",
+    "Adyen.Raise.Disputes.NotAsDescribedInfo.GoodsOrServices",
+    "Adyen.Raise.Disputes.NotAsDescribedInfo.ReasonMerchantRefused",
+    "Adyen.Raise.Disputes.NotAsDescribedInfo.ReturnMethod",
+    "Adyen.Raise.Disputes.NotAsDescribedInfo.WhoCancelled",
+    "Adyen.Raise.Disputes.NotAsDescribedInfoUpdate.DisputeDueTo",
+    "Adyen.Raise.Disputes.NotAsDescribedInfoUpdate.GoodsOrServices",
+    "Adyen.Raise.Disputes.NotAsDescribedInfoUpdate.ReasonMerchantRefused",
+    "Adyen.Raise.Disputes.NotAsDescribedInfoUpdate.ReturnMethod",
+    "Adyen.Raise.Disputes.NotAsDescribedInfoUpdate.WhoCancelled",
+    "Adyen.Raise.Disputes.NotDeliveredInfo.WhatWasNotDelivered",
+    "Adyen.Raise.Disputes.NotDeliveredInfo.WhoCancelled",
+    "Adyen.Raise.Disputes.OtherInfo.SubType",
+    "Adyen.Raise.Disputes.OtherInfo.WhatWasPurchased",
+    "Adyen.Raise.Disputes.PatchableNotDeliveredInfo.WhatWasNotDelivered",
+    "Adyen.Raise.Disputes.PatchableNotDeliveredInfo.WhoCancelled",
+    "Adyen.Raise.Disputes.PatchableOtherInfo.SubType",
+    "Adyen.Raise.Disputes.PatchableOtherInfo.WhatWasPurchased"
+  ],
+  "operations": {
+    "DELETE /disputes/{disputeId}/attachments/{attachmentId}": "disputes.attachments.delete(disputeId:attachmentId:)",
+    "GET /disputes": "disputes.list(_:)",
+    "GET /disputes/{disputeId}": "disputes.get(disputeId:)",
+    "GET /disputes/{disputeId}/attachments": "disputes.attachments.list(disputeId:)",
+    "GET /disputes/{disputeId}/attachments/{attachmentId}": "disputes.attachments.get(disputeId:attachmentId:)",
+    "PATCH /disputes/{disputeId}": "disputes.update(disputeId:_:)",
+    "POST /disputes": "disputes.create(_:)",
+    "POST /disputes/{disputeId}/attachments": "disputes.attachments.create(disputeId:_:)"
+  },
+  "types": {
+    "Amount": "Amount",
+    "AttachDocumentResponse": "AttachDocumentResponse",
+    "CancelledInfo": "CancelledInfo",
+    "CancelledInfoUpdate": "CancelledInfoUpdate",
+    "DisputeAttachment": "DisputeAttachment",
+    "DisputeResponse": "DisputeResponse",
+    "DuplicateInfo": "DuplicateInfo",
+    "FraudInfo": "FraudInfo",
+    "NotAsDescribedInfo": "NotAsDescribedInfo",
+    "NotAsDescribedInfoUpdate": "NotAsDescribedInfoUpdate",
+    "NotDeliveredInfo": "NotDeliveredInfo",
+    "OtherInfo": "OtherInfo",
+    "PatchableDuplicateInfo": "PatchableDuplicateInfo",
+    "PatchableFraudInfo": "PatchableFraudInfo",
+    "PatchableNotDeliveredInfo": "PatchableNotDeliveredInfo",
+    "PatchableOtherInfo": "PatchableOtherInfo"
+  }
+}

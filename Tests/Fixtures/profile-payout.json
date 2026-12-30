@@ -1,0 +1,42 @@
+{
+  "namespace": "Adyen.Payout",
+  "module": "Adyen Payout",
+  "operations": {
+    "POST /confirmThirdParty": "callAsFunction",
+    "POST /declineThirdParty": "callAsFunction",
+    "POST /payout": "callAsFunction",
+    "POST /storeDetail": "callAsFunction",
+    "POST /storeDetailAndSubmitThirdParty": "callAsFunction",
+    "POST /submitThirdParty": "callAsFunction"
+  },
+  "corrections": {
+    "components": {
+      "schemas": {
+        "Card": {
+          "properties": {
+            "cvc": {
+              "x-sensitive": true
+            },
+            "number": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "ResponseAdditionalData3DSecure": {
+          "properties": {
+            "cavv": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "ResponseAdditionalDataOpi": {
+          "properties": {
+            "opi.transToken": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "namespace": "Adyen.Webhooks.Disputes",
+  "module": "Adyen Webhooks Disputes",
+  "records": [
+    "DisputeNotificationRequest",
+    "BalancePlatformNotificationResponse"
+  ]
+}

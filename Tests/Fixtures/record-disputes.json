@@ -1,0 +1,34 @@
+{
+  "calls": {
+    "POST /acceptDispute": "acceptDispute.callAsFunction",
+    "POST /defendDispute": "defendDispute.callAsFunction",
+    "POST /deleteDisputeDefenseDocument": "deleteDisputeDefenseDocument.callAsFunction",
+    "POST /retrieveApplicableDefenseReasons": "retrieveApplicableDefenseReasons.callAsFunction",
+    "POST /supplyDefenseDocument": "supplyDefenseDocument.callAsFunction"
+  },
+  "nested": [
+    "Adyen.Disputes.API.AcceptDispute.RequestValues.CallAsFunction",
+    "Adyen.Disputes.API.DefendDispute.RequestValues.CallAsFunction",
+    "Adyen.Disputes.API.DeleteDisputeDefenseDocument.RequestValues.CallAsFunction",
+    "Adyen.Disputes.API.RetrieveApplicableDefenseReasons.RequestValues.CallAsFunction",
+    "Adyen.Disputes.API.SupplyDefenseDocument.RequestValues.CallAsFunction"
+  ],
+  "operations": {
+    "POST /acceptDispute": "acceptDispute.callAsFunction(_:)",
+    "POST /defendDispute": "defendDispute.callAsFunction(_:)",
+    "POST /deleteDisputeDefenseDocument": "deleteDisputeDefenseDocument.callAsFunction(_:)",
+    "POST /retrieveApplicableDefenseReasons": "retrieveApplicableDefenseReasons.callAsFunction(_:)",
+    "POST /supplyDefenseDocument": "supplyDefenseDocument.callAsFunction(_:)"
+  },
+  "types": {
+    "AcceptDisputeResponse": "AcceptDisputeResponse",
+    "DefendDisputeResponse": "DefendDisputeResponse",
+    "DefenseDocument": "DefenseDocument",
+    "DefenseDocumentType": "DefenseDocumentType",
+    "DefenseReason": "DefenseReason",
+    "DefenseReasonsResponse": "DefenseReasonsResponse",
+    "DeleteDefenseDocumentResponse": "DeleteDefenseDocumentResponse",
+    "DisputeServiceResult": "DisputeServiceResult",
+    "SupplyDefenseDocumentResponse": "SupplyDefenseDocumentResponse"
+  }
+}

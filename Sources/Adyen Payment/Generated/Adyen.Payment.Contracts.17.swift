@@ -1,0 +1,133 @@
+public import Adyen_Payment_Types
+public import Coder
+public import IETF_RFC_3339
+
+extension Adyen.Payment.Path {
+    public struct Authorise: Sendable {
+        package let contract: AdyenPaymentContracts.API
+    }
+}
+
+extension Adyen.Payment.Path {
+    public var authorise: Adyen.Payment.Path.Authorise { .init(contract: contract) }
+}
+
+extension Adyen.Payment.Path.Authorise {
+    public func callAsFunction(
+        amount: Adyen.Payment.Amount,
+        merchantAccount: String,
+        reference: String,
+        accountInfo: Adyen.Payment.AccountInfo? = nil,
+        additionalAmount: Adyen.Payment.Amount? = nil,
+        additionalData: [String: String]? = nil,
+        applicationInfo: Adyen.Payment.ApplicationInfo? = nil,
+        bankAccount: Adyen.Payment.BankAccount? = nil,
+        billingAddress: Adyen.Payment.Address? = nil,
+        browserInfo: Adyen.Payment.BrowserInfo? = nil,
+        captureDelayHours: Int32? = nil,
+        card: Adyen.Payment.Card? = nil,
+        dateOfBirth: Coder::Coder.Text<IETF.RFC.`3339`.FullDate>? = nil,
+        dccQuote: Adyen.Payment.ForexQuote? = nil,
+        deliveryAddress: Adyen.Payment.Address? = nil,
+        deliveryDate: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil,
+        deviceFingerprint: String? = nil,
+        entityType: AdyenPaymentContracts.API.Authorise.RequestValues.CallAsFunction.EntityType? = nil,
+        fraudOffset: Int32? = nil,
+        fundDestination: Adyen.Payment.FundDestination? = nil,
+        fundSource: Adyen.Payment.FundSource? = nil,
+        fundingSource: AdyenPaymentContracts.API.Authorise.RequestValues.CallAsFunction.FundingSource? = nil,
+        installments: Adyen.Payment.Installments? = nil,
+        localizedShopperStatement: [String: String]? = nil,
+        mandate: Adyen.Payment.Mandate? = nil,
+        mcc: String? = nil,
+        merchantOrderReference: String? = nil,
+        merchantRiskIndicator: Adyen.Payment.MerchantRiskIndicator? = nil,
+        metadata: [String: String]? = nil,
+        mpiData: Adyen.Payment.ThreeDSecureData? = nil,
+        nationality: String? = nil,
+        orderReference: String? = nil,
+        platformChargebackLogic: Adyen.Payment.PlatformChargebackLogic? = nil,
+        recurring: Adyen.Payment.Recurring? = nil,
+        recurringProcessingModel: AdyenPaymentContracts.API.Authorise.RequestValues.CallAsFunction.RecurringProcessingModel? = nil,
+        secureRemoteCommerceCheckoutData: Adyen.Payment.SecureRemoteCommerceCheckoutData? = nil,
+        selectedBrand: String? = nil,
+        selectedRecurringDetailReference: String? = nil,
+        sessionId: String? = nil,
+        shopperEmail: String? = nil,
+        shopperIp: String? = nil,
+        shopperInteraction: AdyenPaymentContracts.API.Authorise.RequestValues.CallAsFunction.ShopperInteraction? = nil,
+        shopperLocale: String? = nil,
+        shopperName: Adyen.Payment.Name? = nil,
+        shopperReference: String? = nil,
+        shopperStatement: String? = nil,
+        socialSecurityNumber: String? = nil,
+        splits: [Adyen.Payment.Split]? = nil,
+        store: String? = nil,
+        storeClickToPayProfile: Bool? = nil,
+        telephoneNumber: String? = nil,
+        threeDs2RequestData: Adyen.Payment.ThreeDS2RequestData? = nil,
+        threeDsAuthenticationOnly: Bool? = nil,
+        totalsGroup: String? = nil,
+        trustedShopper: Bool? = nil
+    ) async throws(Adyen.Payment.Failure) -> Adyen.Payment.PaymentResult {
+        try await self.contract.authorise(
+            AdyenPaymentContracts.API.Authorise.RequestValues.CallAsFunction(
+                amount: amount,
+                merchantAccount: merchantAccount,
+                reference: reference,
+                accountInfo: accountInfo,
+                additionalAmount: additionalAmount,
+                additionalData: additionalData,
+                applicationInfo: applicationInfo,
+                bankAccount: bankAccount,
+                billingAddress: billingAddress,
+                browserInfo: browserInfo,
+                captureDelayHours: captureDelayHours,
+                card: card,
+                dateOfBirth: dateOfBirth,
+                dccQuote: dccQuote,
+                deliveryAddress: deliveryAddress,
+                deliveryDate: deliveryDate,
+                deviceFingerprint: deviceFingerprint,
+                entityType: entityType,
+                fraudOffset: fraudOffset,
+                fundDestination: fundDestination,
+                fundSource: fundSource,
+                fundingSource: fundingSource,
+                installments: installments,
+                localizedShopperStatement: localizedShopperStatement,
+                mandate: mandate,
+                mcc: mcc,
+                merchantOrderReference: merchantOrderReference,
+                merchantRiskIndicator: merchantRiskIndicator,
+                metadata: metadata,
+                mpiData: mpiData,
+                nationality: nationality,
+                orderReference: orderReference,
+                platformChargebackLogic: platformChargebackLogic,
+                recurring: recurring,
+                recurringProcessingModel: recurringProcessingModel,
+                secureRemoteCommerceCheckoutData: secureRemoteCommerceCheckoutData,
+                selectedBrand: selectedBrand,
+                selectedRecurringDetailReference: selectedRecurringDetailReference,
+                sessionId: sessionId,
+                shopperEmail: shopperEmail,
+                shopperIp: shopperIp,
+                shopperInteraction: shopperInteraction,
+                shopperLocale: shopperLocale,
+                shopperName: shopperName,
+                shopperReference: shopperReference,
+                shopperStatement: shopperStatement,
+                socialSecurityNumber: socialSecurityNumber,
+                splits: splits,
+                store: store,
+                storeClickToPayProfile: storeClickToPayProfile,
+                telephoneNumber: telephoneNumber,
+                threeDs2RequestData: threeDs2RequestData,
+                threeDsAuthenticationOnly: threeDsAuthenticationOnly,
+                totalsGroup: totalsGroup,
+                trustedShopper: trustedShopper
+            )
+        )
+    }
+}

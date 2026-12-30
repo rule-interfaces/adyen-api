@@ -1,0 +1,33 @@
+{
+  "calls": {
+    "GET /devices": "devices.list"
+  },
+  "cases": {
+    "Adyen.Devices.API.Devices.Request.ListQuery.TypeValue": {
+      "softpos": "softpos",
+      "terminal": "terminal"
+    },
+    "Adyen.Devices.DeviceIntegration.TypeValue": {
+      "adyenPaymentsApp": "adyenPaymentsApp",
+      "merchantApp": "merchantApp"
+    }
+  },
+  "nested": [
+    "Adyen.Devices.API.Devices.Request.ListQuery",
+    "Adyen.Devices.API.Devices.Request.ListQuery.TypeValue",
+    "Adyen.Devices.DeviceIntegration.TypeValue"
+  ],
+  "operations": {
+    "GET /devices": "devices.list(_:)"
+  },
+  "types": {
+    "DeviceAssignment": "DeviceAssignment",
+    "DeviceConnectivity": "DeviceConnectivity",
+    "DeviceConnectivityEntry": "DeviceConnectivityEntry",
+    "DeviceIntegration": "DeviceIntegration",
+    "DeviceResponse": "DeviceResponse",
+    "ListDevicesLinks": "ListDevicesLinks",
+    "ListDevicesLinksElement": "ListDevicesLinksElement",
+    "ListDevicesResponse": "ListDevicesResponse"
+  }
+}

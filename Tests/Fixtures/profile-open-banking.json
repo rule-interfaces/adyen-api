@@ -1,0 +1,7 @@
+{
+  "namespace": "Adyen.Open.Banking",
+  "module": "Adyen Open Banking",
+  "steps": {
+    "/accountVerification/reports/{code}": "report"
+  }
+}

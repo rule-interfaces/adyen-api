@@ -1,0 +1,8 @@
+{
+  "namespace": "Adyen.Webhooks.Forward",
+  "module": "Adyen Webhooks Forward",
+  "records": [
+    "ForwardApiNotificationRequest",
+    "ForwardApiNotificationResponse"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "namespace": "Adyen.Platforms.Notification",
+  "module": "Adyen Platforms Notification",
+  "operations": {
+    "POST /createNotificationConfiguration": "callAsFunction",
+    "POST /deleteNotificationConfigurations": "callAsFunction",
+    "POST /getNotificationConfiguration": "callAsFunction",
+    "POST /getNotificationConfigurationList": "callAsFunction",
+    "POST /testNotificationConfiguration": "callAsFunction",
+    "POST /updateNotificationConfiguration": "callAsFunction"
+  },
+  "corrections": {
+    "components": {
+      "schemas": {
+        "NotificationConfigurationDetails": {
+          "properties": {
+            "hmacSignatureKey": {
+              "x-sensitive": true
+            },
+            "notifyPassword": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

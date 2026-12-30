@@ -1,0 +1,28 @@
+{
+  "calls": {
+    "GET /merchants/{merchantId}/paymentsApps": "merchant(_:).paymentsApps.list",
+    "GET /merchants/{merchantId}/stores/{storeId}/paymentsApps": "merchant(_:).store(_:).paymentsApps.list",
+    "POST /merchants/{merchantId}/generatePaymentsAppBoardingToken": "merchant(_:).generatePaymentsAppBoardingToken",
+    "POST /merchants/{merchantId}/paymentsApps/{installationId}/revoke": "merchant(_:).paymentsApp(_:).revoke",
+    "POST /merchants/{merchantId}/stores/{storeId}/generatePaymentsAppBoardingToken": "merchant(_:).store(_:).generatePaymentsAppBoardingToken"
+  },
+  "nested": [
+    "Adyen.Payments.App.API.Merchants.PaymentsApps.Request.ListQuery",
+    "Adyen.Payments.App.API.Merchants.Request.GeneratePaymentsAppBoardingToken",
+    "Adyen.Payments.App.API.Merchants.Stores.PaymentsApps.Request.ListQuery",
+    "Adyen.Payments.App.API.Merchants.Stores.Request.GeneratePaymentsAppBoardingToken"
+  ],
+  "operations": {
+    "GET /merchants/{merchantId}/paymentsApps": "merchants.paymentsApps.list(merchantId:_:)",
+    "GET /merchants/{merchantId}/stores/{storeId}/paymentsApps": "merchants.stores.paymentsApps.list(merchantId:storeId:_:)",
+    "POST /merchants/{merchantId}/generatePaymentsAppBoardingToken": "merchants.generatePaymentsAppBoardingToken(merchantId:_:)",
+    "POST /merchants/{merchantId}/paymentsApps/{installationId}/revoke": "merchants.paymentsApps.revoke(merchantId:installationId:)",
+    "POST /merchants/{merchantId}/stores/{storeId}/generatePaymentsAppBoardingToken": "merchants.stores.generatePaymentsAppBoardingToken(merchantId:storeId:_:)"
+  },
+  "types": {
+    "BoardingTokenResponse": "BoardingTokenResponse",
+    "PaymentsAppDto": "PaymentsAppDto",
+    "PaymentsAppResponse": "PaymentsAppResponse",
+    "SubMerchantData": "SubMerchantData"
+  }
+}

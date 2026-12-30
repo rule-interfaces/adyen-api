@@ -1,0 +1,97 @@
+{
+  "calls": {
+    "GET /accountVerification/reports/{code}": "accountVerification.report(_:).get",
+    "POST /accountVerification/routes": "accountVerification.routes.create"
+  },
+  "cases": {
+    "Adyen.Open.Banking.API.AccountVerification.Routes.Request.Create.Country": {
+      "AT": "at",
+      "AU": "au",
+      "BE": "be",
+      "CA": "ca",
+      "DE": "de",
+      "DK": "dk",
+      "EE": "ee",
+      "ES": "es",
+      "FI": "fi",
+      "FR": "fr",
+      "GB": "gb",
+      "IE": "ie",
+      "IT": "it",
+      "LT": "lt",
+      "LV": "lv",
+      "NL": "nl",
+      "NO": "no",
+      "PL": "pl",
+      "PT": "pt",
+      "SE": "se",
+      "US": "us"
+    },
+    "Adyen.Open.Banking.AccountParty.Role": {
+      "AUTHORIZED_USER": "authorizedUser",
+      "HOLDER": "holder",
+      "OTHER": "other",
+      "UNKNOWN": "unknown"
+    },
+    "Adyen.Open.Banking.AccountVerificationReportResponse.Country": {
+      "AT": "at",
+      "AU": "au",
+      "BE": "be",
+      "CA": "ca",
+      "DE": "de",
+      "DK": "dk",
+      "EE": "ee",
+      "ES": "es",
+      "FI": "fi",
+      "FR": "fr",
+      "GB": "gb",
+      "IE": "ie",
+      "IT": "it",
+      "LT": "lt",
+      "LV": "lv",
+      "NL": "nl",
+      "NO": "no",
+      "PL": "pl",
+      "PT": "pt",
+      "SE": "se",
+      "US": "us"
+    },
+    "Adyen.Open.Banking.VerifiedAccount.AccountType": {
+      "BUSINESS": "business",
+      "CREDIT_CARD": "creditCard",
+      "CURRENT": "current",
+      "LOAN": "loan",
+      "SAVINGS": "savings",
+      "UNKNOWN": "unknown"
+    }
+  },
+  "nested": [
+    "Adyen.Open.Banking.API.AccountVerification.Reports.Reply.GetHeaders",
+    "Adyen.Open.Banking.API.AccountVerification.Reports.Reply.GetHeaders.Values",
+    "Adyen.Open.Banking.API.AccountVerification.Routes.Request.Create",
+    "Adyen.Open.Banking.API.AccountVerification.Routes.Request.Create.Country",
+    "Adyen.Open.Banking.AccountParty.Role",
+    "Adyen.Open.Banking.AccountVerificationReportResponse.Country",
+    "Adyen.Open.Banking.VerifiedAccount.AccountType"
+  ],
+  "operations": {
+    "GET /accountVerification/reports/{code}": "accountVerification.reports.get(code:)",
+    "POST /accountVerification/routes": "accountVerification.routes.create(_:)"
+  },
+  "types": {
+    "ACHAccountIdentifier": "ACHAccountIdentifier",
+    "AccountIdentifiers": "AccountIdentifiers",
+    "AccountParty": "AccountParty",
+    "AccountVerificationReportResponse": "AccountVerificationReportResponse",
+    "AccountVerificationRoutesResponse": "AccountVerificationRoutesResponse",
+    "BACSAccountIdentifier": "BACSAccountIdentifier",
+    "BSBAccountIdentifier": "BSBAccountIdentifier",
+    "EFTAccountIdentifier": "EFTAccountIdentifier",
+    "IBANAccountIdentifier": "IBANAccountIdentifier",
+    "Identity": "Identity",
+    "Provider": "Provider",
+    "RIXAccountIdentifier": "RIXAccountIdentifier",
+    "Route": "Route",
+    "VerifiedAccount": "VerifiedAccount"
+  }
+}

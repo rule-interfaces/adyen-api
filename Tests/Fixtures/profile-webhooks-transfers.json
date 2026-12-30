@@ -1,0 +1,21 @@
+{
+  "namespace": "Adyen.Webhooks.Transfers",
+  "module": "Adyen Webhooks Transfers",
+  "records": [
+    "TransferNotificationRequest",
+    "BalancePlatformNotificationResponse"
+  ],
+  "corrections": {
+    "components": {
+      "schemas": {
+        "CardIdentification": {
+          "properties": {
+            "number": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

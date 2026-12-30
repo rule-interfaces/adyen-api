@@ -1,0 +1,31 @@
+{
+  "namespace": "Adyen.Bin.Lookup",
+  "module": "Adyen Bin Lookup",
+  "operations": {
+    "POST /get3dsAvailability": "callAsFunction",
+    "POST /getCostEstimate": "callAsFunction"
+  },
+  "corrections": {
+    "components": {
+      "schemas": {
+        "CostEstimateRequest": {
+          "properties": {
+            "cardNumber": {
+              "x-sensitive": true
+            },
+            "encryptedCardNumber": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "ThreeDSAvailabilityRequest": {
+          "properties": {
+            "cardNumber": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

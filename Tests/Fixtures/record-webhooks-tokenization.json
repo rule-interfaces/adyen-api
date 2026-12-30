@@ -1,0 +1,53 @@
+{
+  "calls": {},
+  "cases": {
+    "Adyen.Webhooks.Tokenization.TokenizationAlreadyExistingDetailsNotificationRequest.Environment": {
+      "live": "live",
+      "test": "test"
+    },
+    "Adyen.Webhooks.Tokenization.TokenizationAlreadyExistingDetailsNotificationRequest.TypeValue": {
+      "recurring.token.alreadyExisting": "recurringTokenAlreadyExisting"
+    },
+    "Adyen.Webhooks.Tokenization.TokenizationCreatedDetailsNotificationRequest.Environment": {
+      "live": "live",
+      "test": "test"
+    },
+    "Adyen.Webhooks.Tokenization.TokenizationCreatedDetailsNotificationRequest.TypeValue": {
+      "recurring.token.created": "recurringTokenCreated"
+    },
+    "Adyen.Webhooks.Tokenization.TokenizationDisabledDetailsNotificationRequest.Environment": {
+      "live": "live",
+      "test": "test"
+    },
+    "Adyen.Webhooks.Tokenization.TokenizationDisabledDetailsNotificationRequest.TypeValue": {
+      "recurring.token.disabled": "recurringTokenDisabled"
+    },
+    "Adyen.Webhooks.Tokenization.TokenizationUpdatedDetailsNotificationRequest.Environment": {
+      "live": "live",
+      "test": "test"
+    },
+    "Adyen.Webhooks.Tokenization.TokenizationUpdatedDetailsNotificationRequest.TypeValue": {
+      "recurring.token.updated": "recurringTokenUpdated"
+    }
+  },
+  "nested": [
+    "Adyen.Webhooks.Tokenization.TokenizationAlreadyExistingDetailsNotificationRequest.Environment",
+    "Adyen.Webhooks.Tokenization.TokenizationAlreadyExistingDetailsNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Tokenization.TokenizationCreatedDetailsNotificationRequest.Environment",
+    "Adyen.Webhooks.Tokenization.TokenizationCreatedDetailsNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Tokenization.TokenizationDisabledDetailsNotificationRequest.Environment",
+    "Adyen.Webhooks.Tokenization.TokenizationDisabledDetailsNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Tokenization.TokenizationUpdatedDetailsNotificationRequest.Environment",
+    "Adyen.Webhooks.Tokenization.TokenizationUpdatedDetailsNotificationRequest.TypeValue"
+  ],
+  "operations": {},
+  "types": {
+    "RecurringToken": "RecurringToken",
+    "RecurringTokenStoreOperation": "RecurringTokenStoreOperation",
+    "TokenizationAlreadyExistingDetailsNotificationRequest": "TokenizationAlreadyExistingDetailsNotificationRequest",
+    "TokenizationCreatedDetailsNotificationRequest": "TokenizationCreatedDetailsNotificationRequest",
+    "TokenizationDisabledDetailsNotificationRequest": "TokenizationDisabledDetailsNotificationRequest",
+    "TokenizationNotificationResponse": "TokenizationNotificationResponse",
+    "TokenizationUpdatedDetailsNotificationRequest": "TokenizationUpdatedDetailsNotificationRequest"
+  }
+}

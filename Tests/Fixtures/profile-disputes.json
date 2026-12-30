@@ -1,0 +1,11 @@
+{
+  "namespace": "Adyen.Disputes",
+  "module": "Adyen Disputes",
+  "operations": {
+    "POST /acceptDispute": "callAsFunction",
+    "POST /defendDispute": "callAsFunction",
+    "POST /deleteDisputeDefenseDocument": "callAsFunction",
+    "POST /retrieveApplicableDefenseReasons": "callAsFunction",
+    "POST /supplyDefenseDocument": "callAsFunction"
+  }
+}

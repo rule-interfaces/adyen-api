@@ -1,0 +1,109 @@
+{
+  "calls": {},
+  "cases": {
+    "Adyen.Webhooks.Transactions.BankCategoryData.Priority": {
+      "crossBorder": "crossBorder",
+      "fast": "fast",
+      "instant": "instant",
+      "internal": "internal",
+      "regular": "regular",
+      "wire": "wire"
+    },
+    "Adyen.Webhooks.Transactions.BankCategoryData.TypeValue": {
+      "bank": "bank"
+    },
+    "Adyen.Webhooks.Transactions.InternalCategoryData.TypeValue": {
+      "internal": "internal"
+    },
+    "Adyen.Webhooks.Transactions.IssuedCard.NetworkVariant": {
+      "maestro_us": "maestroUs",
+      "mastercard": "mastercard",
+      "visa": "visa"
+    },
+    "Adyen.Webhooks.Transactions.IssuedCard.PanEntryMode": {
+      "chip": "chip",
+      "cof": "cof",
+      "contactless": "contactless",
+      "ecommerce": "ecommerce",
+      "magstripe": "magstripe",
+      "manual": "manual",
+      "token": "token"
+    },
+    "Adyen.Webhooks.Transactions.IssuedCard.ProcessingType": {
+      "atmWithdraw": "atmWithdraw",
+      "balanceInquiry": "balanceInquiry",
+      "ecommerce": "ecommerce",
+      "moto": "moto",
+      "pos": "pos",
+      "purchaseWithCashback": "purchaseWithCashback",
+      "recurring": "recurring",
+      "token": "token"
+    },
+    "Adyen.Webhooks.Transactions.IssuedCard.TypeValue": {
+      "issuedCard": "issuedCard"
+    },
+    "Adyen.Webhooks.Transactions.PlatformPayment.PlatformPaymentType": {
+      "AcquiringFees": "acquiringFees",
+      "AdyenCommission": "adyenCommission",
+      "AdyenFees": "adyenFees",
+      "AdyenMarkup": "adyenMarkup",
+      "BalanceAccount": "balanceAccount",
+      "ChargebackRemainder": "chargebackRemainder",
+      "Commission": "commission",
+      "DCCMarkup": "dccMarkup",
+      "DCCPlatformCommission": "dccPlatformCommission",
+      "Default": "default",
+      "Interchange": "interchange",
+      "PaymentFee": "paymentFee",
+      "Remainder": "remainder",
+      "SchemeFee": "schemeFee",
+      "Surcharge": "surcharge",
+      "Tip": "tip",
+      "TopUp": "topUp",
+      "VAT": "vat"
+    },
+    "Adyen.Webhooks.Transactions.PlatformPayment.TypeValue": {
+      "platformPayment": "platformPayment"
+    },
+    "Adyen.Webhooks.Transactions.Transaction.Status": {
+      "booked": "booked",
+      "pending": "pending"
+    },
+    "Adyen.Webhooks.Transactions.TransferView.CategoryData": {
+      "BankCategoryData": "bankCategoryData",
+      "InternalCategoryData": "internalCategoryData",
+      "IssuedCard": "issuedCard",
+      "PlatformPayment": "platformPayment"
+    }
+  },
+  "nested": [
+    "Adyen.Webhooks.Transactions.BankCategoryData.Priority",
+    "Adyen.Webhooks.Transactions.BankCategoryData.TypeValue",
+    "Adyen.Webhooks.Transactions.InternalCategoryData.TypeValue",
+    "Adyen.Webhooks.Transactions.IssuedCard.NetworkVariant",
+    "Adyen.Webhooks.Transactions.IssuedCard.PanEntryMode",
+    "Adyen.Webhooks.Transactions.IssuedCard.ProcessingType",
+    "Adyen.Webhooks.Transactions.IssuedCard.TypeValue",
+    "Adyen.Webhooks.Transactions.PlatformPayment.PlatformPaymentType",
+    "Adyen.Webhooks.Transactions.PlatformPayment.TypeValue",
+    "Adyen.Webhooks.Transactions.Transaction.Status",
+    "Adyen.Webhooks.Transactions.TransferView.CategoryData"
+  ],
+  "operations": {},
+  "types": {
+    "Amount": "Amount",
+    "BalancePlatformNotificationResponse": "BalancePlatformNotificationResponse",
+    "BankCategoryData": "BankCategoryData",
+    "InternalCategoryData": "InternalCategoryData",
+    "IssuedCard": "IssuedCard",
+    "PaymentInstrument": "PaymentInstrument",
+    "PlatformPayment": "PlatformPayment",
+    "RelayedAuthorisationData": "RelayedAuthorisationData",
+    "ResourceReference": "ResourceReference",
+    "ThreeDSecure": "ThreeDSecure",
+    "Transaction": "Transaction",
+    "TransactionNotificationRequestV4": "TransactionNotificationRequestV4",
+    "TransferNotificationValidationFact": "TransferNotificationValidationFact",
+    "TransferView": "TransferView"
+  }
+}

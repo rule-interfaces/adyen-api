@@ -1,0 +1,50 @@
+{
+  "calls": {
+    "POST /assignTerminals": "assignTerminals.callAsFunction",
+    "POST /findTerminal": "findTerminal.callAsFunction",
+    "POST /getStoresUnderAccount": "getStoresUnderAccount.callAsFunction",
+    "POST /getTerminalDetails": "getTerminalDetails.callAsFunction",
+    "POST /getTerminalsUnderAccount": "getTerminalsUnderAccount.callAsFunction"
+  },
+  "cases": {
+    "Adyen.Terminal.Management.GetTerminalDetailsResponse.TerminalStatus": {
+      "OnlineLast1Day": "onlineLast1Day",
+      "OnlineLast2Days": "onlineLast2Days",
+      "OnlineLast3Days": "onlineLast3Days",
+      "OnlineLast4Days": "onlineLast4Days",
+      "OnlineLast5Days": "onlineLast5Days",
+      "OnlineLast6Days": "onlineLast6Days",
+      "OnlineLast7Days": "onlineLast7Days",
+      "OnlineToday": "onlineToday",
+      "ReAssignToInventoryPending": "reAssignToInventoryPending",
+      "ReAssignToMerchantInventoryPending": "reAssignToMerchantInventoryPending",
+      "ReAssignToStorePending": "reAssignToStorePending",
+      "SwitchedOff": "switchedOff"
+    }
+  },
+  "nested": [
+    "Adyen.Terminal.Management.API.AssignTerminals.RequestValues.CallAsFunction",
+    "Adyen.Terminal.Management.API.FindTerminal.RequestValues.CallAsFunction",
+    "Adyen.Terminal.Management.API.GetStoresUnderAccount.RequestValues.CallAsFunction",
+    "Adyen.Terminal.Management.API.GetTerminalDetails.RequestValues.CallAsFunction",
+    "Adyen.Terminal.Management.API.GetTerminalsUnderAccount.RequestValues.CallAsFunction",
+    "Adyen.Terminal.Management.GetTerminalDetailsResponse.TerminalStatus"
+  ],
+  "operations": {
+    "POST /assignTerminals": "assignTerminals.callAsFunction(_:)",
+    "POST /findTerminal": "findTerminal.callAsFunction(_:)",
+    "POST /getStoresUnderAccount": "getStoresUnderAccount.callAsFunction(_:)",
+    "POST /getTerminalDetails": "getTerminalDetails.callAsFunction(_:)",
+    "POST /getTerminalsUnderAccount": "getTerminalsUnderAccount.callAsFunction(_:)"
+  },
+  "types": {
+    "Address": "Address",
+    "AssignTerminalsResponse": "AssignTerminalsResponse",
+    "FindTerminalResponse": "FindTerminalResponse",
+    "GetStoresUnderAccountResponse": "GetStoresUnderAccountResponse",
+    "GetTerminalDetailsResponse": "GetTerminalDetailsResponse",
+    "GetTerminalsUnderAccountResponse": "GetTerminalsUnderAccountResponse",
+    "MerchantAccount": "MerchantAccount",
+    "Store": "Store"
+  }
+}

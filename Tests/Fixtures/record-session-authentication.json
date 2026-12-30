@@ -1,0 +1,50 @@
+{
+  "calls": {
+    "POST /sessions": "sessions.create"
+  },
+  "cases": {
+    "Adyen.Session.Authentication.API.Sessions.Request.Create.Product": {
+      "bank": "bank",
+      "onboarding": "onboarding",
+      "platform": "platform"
+    },
+    "Adyen.Session.Authentication.AccountHolderResource.TypeValue": {
+      "accountHolder": "accountHolder",
+      "legalEntity": "legalEntity",
+      "paymentInstrument": "paymentInstrument"
+    },
+    "Adyen.Session.Authentication.LegalEntityResource.TypeValue": {
+      "accountHolder": "accountHolder",
+      "legalEntity": "legalEntity",
+      "paymentInstrument": "paymentInstrument"
+    },
+    "Adyen.Session.Authentication.PaymentInstrumentResource.TypeValue": {
+      "accountHolder": "accountHolder",
+      "legalEntity": "legalEntity",
+      "paymentInstrument": "paymentInstrument"
+    },
+    "Adyen.Session.Authentication.Resource": {
+      "AccountHolderResource": "accountHolderResource",
+      "LegalEntityResource": "legalEntityResource",
+      "PaymentInstrumentResource": "paymentInstrumentResource"
+    }
+  },
+  "nested": [
+    "Adyen.Session.Authentication.API.Sessions.Request.Create",
+    "Adyen.Session.Authentication.API.Sessions.Request.Create.Product",
+    "Adyen.Session.Authentication.AccountHolderResource.TypeValue",
+    "Adyen.Session.Authentication.LegalEntityResource.TypeValue",
+    "Adyen.Session.Authentication.PaymentInstrumentResource.TypeValue"
+  ],
+  "operations": {
+    "POST /sessions": "sessions.create(_:)"
+  },
+  "types": {
+    "AccountHolderResource": "AccountHolderResource",
+    "AuthenticationSessionResponse": "AuthenticationSessionResponse",
+    "LegalEntityResource": "LegalEntityResource",
+    "PaymentInstrumentResource": "PaymentInstrumentResource",
+    "Policy": "Policy",
+    "Resource": "Resource"
+  }
+}

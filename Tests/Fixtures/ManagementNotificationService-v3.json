@@ -1,0 +1,1040 @@
+{
+  "openapi" : "3.1.0",
+  "info" : {
+    "title" : "Management Webhooks",
+    "description" : "Adyen uses webhooks to inform your system about events that happen with your Adyen company and merchant accounts, stores, payment terminals, and payment methods when using [Management API](https://docs.adyen.com/api-explorer/#/ManagementService/latest/overview).\n\nWhen an event occurs, Adyen makes an HTTP POST request to a URL on your server and includes the details of the event in the request body.\n\nSee [Webhooks](https://docs.adyen.com/development-resources/webhooks) for more information.",
+    "termsOfService" : "https://www.adyen.com/legal/terms-and-conditions",
+    "contact" : {
+      "name" : "Adyen Developer Experience team",
+      "url" : "https://github.com/Adyen/adyen-openapi"
+    },
+    "version" : "3",
+    "x-publicVersion" : true
+  },
+  "tags" : [ {
+    "name" : "Merchant account"
+  }, {
+    "name" : "Payment method"
+  }, {
+    "name" : "Terminal management"
+  } ],
+  "components" : {
+    "schemas" : {
+      "AccountCapabilityData" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "allowed" : {
+            "type" : "boolean",
+            "description" : "Indicates whether the capability is allowed. Adyen sets this to **true** if the verification is successful."
+          },
+          "allowedLevel" : {
+            "type" : "string",
+            "description" : "The allowed level of the capability. Some capabilities have different levels which correspond to thresholds. Higher levels may require additional checks and increased monitoring.Possible values: **notApplicable**, **low**, **medium**, **high**."
+          },
+          "capability" : {
+            "type" : "string",
+            "description" : "The name of the capability. For example, **sendToTransferInstrument**."
+          },
+          "problems" : {
+            "type" : "array",
+            "description" : "List of entities that have problems with verification. The information includes the details of the errors and the actions that you can take to resolve them.",
+            "items" : {
+              "$ref" : "#/components/schemas/CapabilityProblem"
+            }
+          },
+          "requested" : {
+            "type" : "boolean",
+            "description" : "Indicates whether you requested the capability."
+          },
+          "requestedLevel" : {
+            "type" : "string",
+            "description" : "The level that you requested for the capability. Some capabilities have different levels which correspond to thresholds. Higher levels may require additional checks and increased monitoring.Possible values: **notApplicable**, **low**, **medium**, **high**."
+          },
+          "verificationDeadline" : {
+            "type" : "string",
+            "format" : "date-time",
+            "description" : "The verification deadline for the capability that will be disallowed if verification errors are not resolved."
+          },
+          "verificationStatus" : {
+            "type" : "string",
+            "description" : "The status of the verification checks for the capability.\n\nPossible values:\n\n* **pending**: Adyen is running the verification.\n\n* **invalid**: The verification failed. Check if the `errors` array contains more information.\n\n* **valid**: The verification was successful.\n\n* **rejected**: Adyen checked the information and found reasons to not allow the capability.\n"
+          }
+        },
+        "required" : [ "requested", "requestedLevel" ]
+      },
+      "AccountCreateNotificationData" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "capabilities" : {
+            "type" : "object",
+            "additionalProperties" : {
+              "$ref" : "#/components/schemas/AccountCapabilityData"
+            },
+            "description" : "Key-value pairs that specify the actions that the merchant account can do and its settings. The key is a capability. For example, the **sendToTransferInstrument** is the capability required before you can pay out funds to the bank account. The value is an object containing the settings for the capability."
+          },
+          "companyId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the company account."
+          },
+          "legalEntityId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the [legal entity](https://docs.adyen.com/api-explorer/legalentity/latest/post/legalEntities#responses-200-id)."
+          },
+          "merchantId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the merchant account."
+          },
+          "status" : {
+            "type" : "string",
+            "description" : "The status of the merchant account.\n\nPossible values:\n\n* **PreActive**: The merchant account has been created. Users cannot access the merchant account in the Customer Area. The account cannot process payments.\n* **Active**: Users can access the merchant account in the Customer Area. If the company account is also **Active**, then payment processing and payouts are enabled.\n* **InactiveWithModifications**: Users can access the merchant account in the Customer Area. The account cannot process new payments but can still modify payments, for example issue refunds. The account can still receive payouts.\n* **Inactive**: Users can access the merchant account in the Customer Area. Payment processing and payouts are disabled.\n* **Closed**: The account is closed and this cannot be reversed. Users cannot log in. Payment processing and payouts are disabled."
+          }
+        },
+        "required" : [ "capabilities", "companyId", "merchantId", "status" ]
+      },
+      "AccountNotificationResponse" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "notificationResponse" : {
+            "type" : "string",
+            "description" : "Respond with any **2xx** HTTP status code to [accept the webhook](https://docs.adyen.com/development-resources/webhooks/#accept-webhooks)."
+          }
+        }
+      },
+      "AccountUpdateNotificationData" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "capabilities" : {
+            "type" : "object",
+            "additionalProperties" : {
+              "$ref" : "#/components/schemas/AccountCapabilityData"
+            },
+            "description" : "Key-value pairs that specify what you can do with the merchant account and its settings. The key is a capability. For example, the **sendToTransferInstrument** is the capability required before you can pay out the funds of a merchant account to a [bank account](https://docs.adyen.com/api-explorer/legalentity/latest/post/transferInstruments). The value is an object containing the settings for the capability."
+          },
+          "legalEntityId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the [legal entity](https://docs.adyen.com/api-explorer/legalentity/latest/post/legalEntities#responses-200-id)."
+          },
+          "merchantId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the merchant account."
+          },
+          "status" : {
+            "type" : "string",
+            "description" : "The status of the merchant account.\n\nPossible values:\n\n* **PreActive**: The merchant account has been created. Users cannot access the merchant account in the Customer Area. The account cannot process payments.\n* **Active**: Users can access the merchant account in the Customer Area. If the company account is also **Active**, then payment processing and payouts are enabled.\n* **InactiveWithModifications**: Users can access the merchant account in the Customer Area. The account cannot process new payments but can still modify payments, for example issue refunds. The account can still receive payouts.\n* **Inactive**: Users can access the merchant account in the Customer Area. Payment processing and payouts are disabled.\n* **Closed**: The account is closed and this cannot be reversed. Users cannot log in. Payment processing and payouts are disabled."
+          }
+        },
+        "required" : [ "capabilities", "merchantId", "status" ]
+      },
+      "CapabilityProblem" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "entity" : {
+            "$ref" : "#/components/schemas/CapabilityProblemEntity",
+            "description" : "The ID and the type of entity that has verification errors."
+          },
+          "verificationErrors" : {
+            "type" : "array",
+            "description" : "List of verification errors.",
+            "items" : {
+              "$ref" : "#/components/schemas/VerificationError"
+            }
+          }
+        }
+      },
+      "CapabilityProblemEntity" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "documents" : {
+            "type" : "array",
+            "description" : "List of document IDs to which the verification errors related to the capabilities correspond to.",
+            "items" : {
+              "type" : "string"
+            }
+          },
+          "id" : {
+            "type" : "string",
+            "description" : "The ID of the entity."
+          },
+          "owner" : {
+            "$ref" : "#/components/schemas/CapabilityProblemEntity-recursive",
+            "description" : "The owner of the entity that has an error. For example, if the `entity.type` is **BankAccount**, then the `owner` contains the details of the legal entity that owns the bank account."
+          },
+          "type" : {
+            "type" : "string",
+            "description" : "The type of entity.\n\nPossible values: **LegalEntity**, **BankAccount**, or **Document**.",
+            "enum" : [ "BankAccount", "Document", "LegalEntity" ]
+          }
+        }
+      },
+      "CapabilityProblemEntity-recursive" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "documents" : {
+            "type" : "array",
+            "description" : "List of document IDs to which the verification errors related to the capabilities correspond to.",
+            "items" : {
+              "type" : "string"
+            }
+          },
+          "id" : {
+            "type" : "string",
+            "description" : "The ID of the entity."
+          },
+          "type" : {
+            "type" : "string",
+            "description" : "The type of entity.\n\nPossible values: **LegalEntity**, **BankAccount**, or **Document**.",
+            "enum" : [ "BankAccount", "Document", "LegalEntity" ]
+          }
+        }
+      },
+      "MerchantCreatedNotificationRequest" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time",
+            "description" : "Timestamp for when the webhook was created."
+          },
+          "data" : {
+            "$ref" : "#/components/schemas/AccountCreateNotificationData",
+            "description" : "Contains event details."
+          },
+          "environment" : {
+            "type" : "string",
+            "description" : "The environment from which the webhook originated.\n\nPossible values: **test**, **live**."
+          },
+          "type" : {
+            "type" : "string",
+            "description" : "Type of notification.",
+            "enum" : [ "merchant.created" ]
+          }
+        },
+        "required" : [ "createdAt", "data", "environment", "type" ]
+      },
+      "MerchantUpdatedNotificationRequest" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time",
+            "description" : "Timestamp for when the webhook was created."
+          },
+          "data" : {
+            "$ref" : "#/components/schemas/AccountUpdateNotificationData",
+            "description" : "Contains event details."
+          },
+          "environment" : {
+            "type" : "string",
+            "description" : "The environment from which the webhook originated.\n\nPossible values: **test**, **live**."
+          },
+          "type" : {
+            "type" : "string",
+            "description" : "Type of notification.",
+            "enum" : [ "merchant.updated" ]
+          }
+        },
+        "required" : [ "createdAt", "data", "environment", "type" ]
+      },
+      "MidServiceNotificationData" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "allowed" : {
+            "type" : "boolean",
+            "description" : "Indicates whether receiving payments is allowed. This value is set to **true** by Adyen after screening your merchant account.\n\nOnly returned in webhooks that include the screening results for your merchant account."
+          },
+          "enabled" : {
+            "type" : "boolean",
+            "description" : "Indicates whether the payment method is enabled (**true**) or disabled (**false**).\n\nOnly reliable in webhooks that include the screening results for your merchant account."
+          },
+          "id" : {
+            "type" : "string",
+            "description" : "The unique identifier of the resource."
+          },
+          "merchantId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the merchant account."
+          },
+          "reference" : {
+            "type" : "string",
+            "description" : "Your reference for the payment method."
+          },
+          "status" : {
+            "type" : "string",
+            "description" : "The status of the request to add a payment method. Possible values:\n\n* **success**: the payment method was added.\n* **failure**: the request failed.\n* **capabilityPending**: the **receivePayments** capability is not allowed.\n\nA webhook with `status` **success** is the last webhook for that payment method.",
+            "enum" : [ "success", "failure", "capabilityPending", "dataRequired", "updatesExpected" ],
+            "x-addedInVersion" : "2"
+          },
+          "storeId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the [store](https://docs.adyen.com/api-explorer/#/ManagementService/latest/post/merchants/{id}/paymentMethodSettings__reqParam_storeId), if any."
+          },
+          "type" : {
+            "type" : "string",
+            "description" : "Payment method [variant](https://docs.adyen.com/development-resources/paymentmethodvariant#management-api).\n\nFor payment method variant **cartebancaire**, method-specific details are returned in the [`cartesBancaires`](https://docs.adyen.com/api-explorer/Management/latest/post/merchants/(merchantId)/paymentMethodSettings#responses-200-cartesBancaires) object of the response."
+          },
+          "verificationStatus" : {
+            "type" : "string",
+            "description" : "Payment method status. Possible values:\n* **valid**\n* **pending**\n* **invalid**\n* **rejected**\n\nOnly returned in webhooks that include the screening results for your merchant account.",
+            "enum" : [ "valid", "pending", "invalid", "rejected" ]
+          }
+        },
+        "required" : [ "id", "merchantId", "status", "type" ]
+      },
+      "PaymentMethodCreatedNotificationRequest" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time",
+            "description" : "Timestamp for when the webhook was created."
+          },
+          "data" : {
+            "$ref" : "#/components/schemas/MidServiceNotificationData",
+            "description" : "Contains event details."
+          },
+          "environment" : {
+            "type" : "string",
+            "description" : "The environment from which the webhook originated.\n\nPossible values: **test**, **live**."
+          },
+          "type" : {
+            "type" : "string",
+            "description" : "Type of notification.",
+            "enum" : [ "paymentMethod.created" ]
+          }
+        },
+        "required" : [ "createdAt", "data", "environment", "type" ]
+      },
+      "PaymentMethodNotificationResponse" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "notificationResponse" : {
+            "type" : "string",
+            "description" : "Respond with any **2xx** HTTP status code to [accept the webhook](https://docs.adyen.com/development-resources/webhooks/#accept-webhooks)."
+          }
+        }
+      },
+      "PaymentMethodRequestRemovedNotificationRequest" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time",
+            "description" : "Timestamp for when the webhook was created."
+          },
+          "data" : {
+            "$ref" : "#/components/schemas/MidServiceNotificationData",
+            "description" : "Contains event details."
+          },
+          "environment" : {
+            "type" : "string",
+            "description" : "The environment from which the webhook originated.\n\nPossible values: **test**, **live**."
+          },
+          "type" : {
+            "type" : "string",
+            "description" : "Type of notification.",
+            "enum" : [ "paymentMethodRequest.removed" ]
+          }
+        },
+        "required" : [ "createdAt", "data", "environment", "type" ]
+      },
+      "PaymentMethodScheduledForRemovalNotificationRequest" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time",
+            "description" : "Timestamp for when the webhook was created."
+          },
+          "data" : {
+            "$ref" : "#/components/schemas/MidServiceNotificationData",
+            "description" : "Contains event details."
+          },
+          "environment" : {
+            "type" : "string",
+            "description" : "The environment from which the webhook originated.\n\nPossible values: **test**, **live**."
+          },
+          "type" : {
+            "type" : "string",
+            "description" : "Type of notification.",
+            "enum" : [ "paymentMethodRequest.scheduledForRemoval" ]
+          }
+        },
+        "required" : [ "createdAt", "data", "environment", "type" ]
+      },
+      "RemediatingAction" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "code" : {
+            "type" : "string",
+            "description" : "The remediating action code."
+          },
+          "message" : {
+            "type" : "string",
+            "description" : "A description of how you can resolve the verification error."
+          }
+        }
+      },
+      "TerminalAssignmentNotificationRequest" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "assignedToAccount" : {
+            "type" : "string",
+            "description" : "The unique identifier of the merchant/company account to which the terminal is assigned."
+          },
+          "assignedToStore" : {
+            "type" : "string",
+            "description" : "The store that the terminal is assigned to, identified by the store reference (also known as store code)."
+          },
+          "assignedToStoreId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the store to which the terminal is assigned."
+          },
+          "eventDate" : {
+            "type" : "string",
+            "description" : "The date and time when an event has been completed."
+          },
+          "pspReference" : {
+            "type" : "string",
+            "description" : "The PSP reference of the request from which the notification originates."
+          },
+          "uniqueTerminalId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the terminal."
+          }
+        },
+        "required" : [ "assignedToAccount", "eventDate", "pspReference", "uniqueTerminalId" ]
+      },
+      "TerminalAssignmentNotificationResponse" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "notificationResponse" : {
+            "type" : "string",
+            "description" : "Respond with any **2xx** HTTP status code to [accept the webhook](https://docs.adyen.com/development-resources/webhooks/#accept-webhooks)."
+          }
+        }
+      },
+      "TerminalBoardingData" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "companyId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the company account."
+          },
+          "merchantId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the merchant account."
+          },
+          "storeId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the store."
+          },
+          "uniqueTerminalId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the terminal."
+          }
+        },
+        "required" : [ "companyId", "uniqueTerminalId" ]
+      },
+      "TerminalBoardingNotificationRequest" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time",
+            "description" : "Timestamp for when the webhook was created."
+          },
+          "data" : {
+            "$ref" : "#/components/schemas/TerminalBoardingData",
+            "description" : "Contains event details."
+          },
+          "environment" : {
+            "type" : "string",
+            "description" : "The environment from which the webhook originated.\n\nPossible values: **test**, **live**."
+          },
+          "type" : {
+            "type" : "string",
+            "description" : "Type of notification.",
+            "enum" : [ "terminalBoarding.triggered" ]
+          }
+        },
+        "required" : [ "createdAt", "data", "environment", "type" ]
+      },
+      "TerminalBoardingNotificationResponse" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "notificationResponse" : {
+            "type" : "string",
+            "description" : "Respond with any **2xx** HTTP status code to [accept the webhook](https://docs.adyen.com/development-resources/webhooks/#accept-webhooks)."
+          }
+        }
+      },
+      "TerminalSettingsData" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "companyId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the company account."
+          },
+          "merchantId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the merchant account."
+          },
+          "storeId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the store."
+          },
+          "terminalId" : {
+            "type" : "string",
+            "description" : "The unique identifier of the terminal."
+          },
+          "updateSource" : {
+            "type" : "string",
+            "description" : "Indicates whether the terminal settings were updated using the Customer Area or the Management API.",
+            "enum" : [ "Customer Area", "Management Api" ]
+          },
+          "user" : {
+            "type" : "string",
+            "description" : "The user that updated the terminal settings. Can be Adyen or your API credential username."
+          }
+        },
+        "required" : [ "updateSource", "user" ]
+      },
+      "TerminalSettingsNotificationRequest" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time",
+            "description" : "Timestamp for when the webhook was created."
+          },
+          "data" : {
+            "$ref" : "#/components/schemas/TerminalSettingsData",
+            "description" : "Contains event details."
+          },
+          "environment" : {
+            "type" : "string",
+            "description" : "The environment from which the webhook originated.\n\nPossible values: **test**, **live**."
+          },
+          "type" : {
+            "type" : "string",
+            "description" : "Type of notification.",
+            "enum" : [ "terminalSettings.modified" ]
+          }
+        },
+        "required" : [ "createdAt", "data", "environment", "type" ]
+      },
+      "TerminalSettingsNotificationResponse" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "notificationResponse" : {
+            "type" : "string",
+            "description" : "Respond with any **2xx** HTTP status code to [accept the webhook](https://docs.adyen.com/development-resources/webhooks/#accept-webhooks)."
+          }
+        }
+      },
+      "VerificationError" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "code" : {
+            "type" : "string",
+            "description" : "The verification error code."
+          },
+          "message" : {
+            "type" : "string",
+            "description" : "The verification error message."
+          },
+          "remediatingActions" : {
+            "type" : "array",
+            "description" : "The actions that you can take to resolve the verification error.",
+            "items" : {
+              "$ref" : "#/components/schemas/RemediatingAction"
+            }
+          },
+          "subErrors" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/VerificationError-recursive"
+            }
+          },
+          "type" : {
+            "type" : "string",
+            "description" : "The type of verification error.\n\nPossible values: **invalidInput**, **dataMissing**, and **pendingStatus**.",
+            "enum" : [ "dataMissing", "dataReview", "invalidInput", "pendingStatus" ]
+          }
+        }
+      },
+      "VerificationError-recursive" : {
+        "type" : "object",
+        "additionalProperties" : false,
+        "properties" : {
+          "code" : {
+            "type" : "string",
+            "description" : "The verification error code."
+          },
+          "message" : {
+            "type" : "string",
+            "description" : "The verification error message."
+          },
+          "type" : {
+            "type" : "string",
+            "description" : "The type of verification error.\n\nPossible values: **invalidInput**, **dataMissing**, and **pendingStatus**.",
+            "enum" : [ "dataMissing", "dataReview", "invalidInput", "pendingStatus" ]
+          },
+          "remediatingActions" : {
+            "type" : "array",
+            "description" : "The actions that you can take to resolve the verification error.",
+            "items" : {
+              "$ref" : "#/components/schemas/RemediatingAction"
+            }
+          }
+        }
+      }
+    },
+    "examples" : {
+      "post-merchant.created-merchant.created" : {
+        "summary" : "Merchant account created",
+        "description" : "Example webhook when a merchant account was created",
+        "value" : {
+          "type" : "merchant.created",
+          "environment" : "test",
+          "createdAt" : "2022-08-12T10:50:01+02:00",
+          "data" : {
+            "capabilities" : {
+              "sendToTransferInstrument" : {
+                "requested" : true,
+                "requestedLevel" : "notApplicable"
+              }
+            },
+            "companyId" : "YOUR_COMPANY_ID",
+            "merchantId" : "MC3224X22322535GH8D537TJR",
+            "status" : "PreActive"
+          }
+        }
+      },
+      "post-merchant.updated-merchant-updated-valid" : {
+        "summary" : "Merchant account verified",
+        "description" : "Example webhook when verification is succesful",
+        "value" : {
+          "type" : "merchant.updated",
+          "environment" : "test",
+          "createdAt" : "2022-09-20T13:42:31+02:00",
+          "data" : {
+            "capabilities" : {
+              "receivePayments" : {
+                "allowed" : true,
+                "requested" : true,
+                "requestedLevel" : "notApplicable",
+                "verificationStatus" : "valid"
+              }
+            },
+            "legalEntityId" : "LE322KH223222F5GNNW694PZN",
+            "merchantId" : "YOUR_MERCHANT_ID",
+            "status" : "PreActive"
+          }
+        }
+      },
+      "post-merchant.updated-merchant-updated-with-errors" : {
+        "summary" : "Merchant account verification failed",
+        "description" : "Example webhook when verification fails",
+        "value" : {
+          "type" : "merchant.updated",
+          "environment" : "test",
+          "createdAt" : "2022-09-20T13:41:12+02:00",
+          "data" : {
+            "capabilities" : {
+              "receivePayments" : {
+                "allowed" : false,
+                "requested" : true,
+                "requestedLevel" : "notApplicable",
+                "problems" : [ {
+                  "entity" : {
+                    "id" : "LE322KH223222F5GNNW694PZN",
+                    "type" : "LegalEntity"
+                  },
+                  "verificationErrors" : [ {
+                    "code" : "2_8064",
+                    "message" : "'UBO through ownership' was missing.",
+                    "remediatingActions" : [ {
+                      "code" : "2_123",
+                      "message" : "Add 'organization.entityAssociations' of type 'uboThroughOwnership' to legal entity"
+                    } ],
+                    "type" : "dataMissing"
+                  }, {
+                    "code" : "1_30",
+                    "message" : "Individual details couldn't be verified",
+                    "remediatingActions" : [ {
+                      "code" : "1_300",
+                      "message" : "Update individual details"
+                    } ],
+                    "subErrors" : [ {
+                      "code" : "1_3000",
+                      "message" : "The user couldn't be verified",
+                      "remediatingActions" : [ {
+                        "code" : "1_300",
+                        "message" : "Update individual details"
+                      }, {
+                        "code" : "1_301",
+                        "message" : "Upload an ID document"
+                      } ],
+                      "type" : "invalidInput"
+                    } ],
+                    "type" : "invalidInput"
+                  } ]
+                } ],
+                "verificationStatus" : "invalid"
+              }
+            },
+            "legalEntityId" : "LE322KH223222F5GNNW694PZN",
+            "merchantId" : "YOUR_MERCHANT_ID",
+            "status" : "PreActive"
+          }
+        }
+      },
+      "post-paymentMethod.created-paymentMethod.created" : {
+        "summary" : "Payment method Visa created",
+        "value" : {
+          "createdAt" : "2022-01-24T14:59:11+01:00",
+          "data" : {
+            "id" : "PM3224R223224K5FH4M2K9B86",
+            "merchantId" : "MERCHANT_ACCOUNT",
+            "status" : "success",
+            "storeId" : "ST322LJ223223K5F4SQNR9XL5",
+            "type" : "visa"
+          },
+          "environment" : "test",
+          "type" : "paymentMethod.created"
+        }
+      }
+    },
+    "securitySchemes" : {
+      "BasicAuth" : {
+        "type" : "http",
+        "scheme" : "basic"
+      }
+    }
+  },
+  "webhooks" : {
+    "merchant.created" : {
+      "post" : {
+        "tags" : [ "Merchant account" ],
+        "summary" : "Merchant account created",
+        "description" : "A merchant account [was created](https://docs.adyen.com/api-explorer/#/ManagementService/latest/post/merchants).",
+        "operationId" : "post-merchant.created",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/MerchantCreatedNotificationRequest"
+              },
+              "examples" : {
+                "merchant.created" : {
+                  "$ref" : "#/components/examples/post-merchant.created-merchant.created"
+                }
+              }
+            }
+          }
+        },
+        "responses" : {
+          "200" : {
+            "description" : "OK - the request has succeeded.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/AccountNotificationResponse"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "BasicAuth" : [ ]
+        } ],
+        "x-addedInVersion" : "1",
+        "x-sortIndex" : 1,
+        "x-methodName" : "merchantAccountCreated"
+      }
+    },
+    "merchant.updated" : {
+      "post" : {
+        "tags" : [ "Merchant account" ],
+        "summary" : "Merchant account capability updated",
+        "description" : "There were changes to the verification status and capabilities of a [merchant account](https://docs.adyen.com/api-explorer/#/ManagementService/latest/post/merchants). If the verification fails, this webhook includes the errors and the actions that you can take to resolve them.",
+        "operationId" : "post-merchant.updated",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/MerchantUpdatedNotificationRequest"
+              },
+              "examples" : {
+                "merchant-updated-valid" : {
+                  "$ref" : "#/components/examples/post-merchant.updated-merchant-updated-valid"
+                },
+                "merchant-updated-with-errors" : {
+                  "$ref" : "#/components/examples/post-merchant.updated-merchant-updated-with-errors"
+                }
+              }
+            }
+          }
+        },
+        "responses" : {
+          "200" : {
+            "description" : "OK - the request has succeeded.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/AccountNotificationResponse"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "BasicAuth" : [ ]
+        } ],
+        "x-addedInVersion" : "1",
+        "x-sortIndex" : 2,
+        "x-methodName" : "merchantAccountCapabilityUpdated"
+      }
+    },
+    "paymentMethod.created" : {
+      "post" : {
+        "tags" : [ "Payment method" ],
+        "summary" : "Payment method created",
+        "description" : "A request to [add a payment method](https://docs.adyen.com/api-explorer/Management/latest/post/merchants/_merchantId_/paymentMethodSettings) was completed.",
+        "operationId" : "post-paymentMethod.created",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PaymentMethodCreatedNotificationRequest"
+              },
+              "examples" : {
+                "paymentMethod.created" : {
+                  "$ref" : "#/components/examples/post-paymentMethod.created-paymentMethod.created"
+                }
+              }
+            }
+          }
+        },
+        "responses" : {
+          "200" : {
+            "description" : "OK - the request has succeeded.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PaymentMethodNotificationResponse"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "BasicAuth" : [ ]
+        } ],
+        "x-addedInVersion" : "1",
+        "x-sortIndex" : 1,
+        "x-methodName" : "paymentMethodCreated"
+      }
+    },
+    "paymentMethodRequest.removed" : {
+      "post" : {
+        "tags" : [ "Payment method" ],
+        "summary" : "Payment method request removed",
+        "description" : "A request to add a payment method is removed. You must make another request to [add a payment method](https://docs.adyen.com/api-explorer/Management/latest/post/merchants/_merchantId_/paymentMethodSettings).",
+        "operationId" : "post-paymentMethodRequest.removed",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PaymentMethodRequestRemovedNotificationRequest"
+              }
+            }
+          }
+        },
+        "responses" : {
+          "200" : {
+            "description" : "OK - the request has succeeded.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PaymentMethodNotificationResponse"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "BasicAuth" : [ ]
+        } ],
+        "x-addedInVersion" : "2",
+        "x-sortIndex" : 3,
+        "x-methodName" : "paymentMethodRequestRemoved"
+      }
+    },
+    "paymentMethodRequest.scheduledForRemoval" : {
+      "post" : {
+        "tags" : [ "Payment method" ],
+        "summary" : "Payment method request scheduled for removal",
+        "description" : "A request to [add a payment method](https://docs.adyen.com/api-explorer/Management/latest/post/merchants/_merchantId_/paymentMethodSettings) will be removed in 30 days. To make sure the payment method is added, provide the missing [KYC information](https://docs.adyen.com/platforms/onboard-users).",
+        "operationId" : "post-paymentMethodRequest.scheduledForRemoval",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PaymentMethodScheduledForRemovalNotificationRequest"
+              }
+            }
+          }
+        },
+        "responses" : {
+          "200" : {
+            "description" : "OK - the request has succeeded.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PaymentMethodNotificationResponse"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "BasicAuth" : [ ]
+        } ],
+        "x-addedInVersion" : "2",
+        "x-sortIndex" : 2,
+        "x-methodName" : "paymentMethodRequestScheduledForRemoval"
+      }
+    },
+    "terminalAssignment.completed" : {
+      "post" : {
+        "tags" : [ "Terminal management" ],
+        "summary" : "Terminal assignment completed",
+        "description" : "A request to [reassign a terminal](https://docs.adyen.com/api-explorer/Management/3/post/terminals/(terminalId)/reassign) was completed.",
+        "operationId" : "post-terminalAssignment.completed",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/TerminalAssignmentNotificationRequest"
+              }
+            }
+          }
+        },
+        "responses" : {
+          "200" : {
+            "description" : "OK - the request has succeeded.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/TerminalAssignmentNotificationResponse"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "BasicAuth" : [ ]
+        } ],
+        "x-addedInVersion" : "3",
+        "x-sortIndex" : 3,
+        "x-methodName" : "terminalAssignmentCompleted"
+      }
+    },
+    "terminalBoarding.triggered" : {
+      "post" : {
+        "tags" : [ "Terminal management" ],
+        "summary" : "Result of terminal boarding",
+        "description" : "The boarding of a payment terminal succeeded.",
+        "operationId" : "post-terminalBoarding.triggered",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/TerminalBoardingNotificationRequest"
+              }
+            }
+          }
+        },
+        "responses" : {
+          "200" : {
+            "description" : "OK - the request has succeeded.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/TerminalBoardingNotificationResponse"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "BasicAuth" : [ ]
+        } ],
+        "x-addedInVersion" : "1",
+        "x-sortIndex" : 2,
+        "x-methodName" : "resultOfTerminalBoarding"
+      }
+    },
+    "terminalSettings.modified" : {
+      "post" : {
+        "tags" : [ "Terminal management" ],
+        "summary" : "Terminal settings updated",
+        "description" : "A request to [update terminal settings](https://docs.adyen.com/api-explorer/Management/latest/patch/terminals/(terminalId)/terminalSettings) was completed.",
+        "operationId" : "post-terminalSettings.modified",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/TerminalSettingsNotificationRequest"
+              }
+            }
+          }
+        },
+        "responses" : {
+          "200" : {
+            "description" : "OK - the request has succeeded.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/TerminalSettingsNotificationResponse"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "BasicAuth" : [ ]
+        } ],
+        "x-addedInVersion" : "1",
+        "x-sortIndex" : 1,
+        "x-methodName" : "terminalSettingsUpdated"
+      }
+    }
+  }
+}

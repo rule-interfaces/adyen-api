@@ -1,0 +1,7 @@
+{
+  "namespace": "Adyen.Data.Protection",
+  "module": "Adyen Data Protection",
+  "operations": {
+    "POST /requestSubjectErasure": "callAsFunction"
+  }
+}

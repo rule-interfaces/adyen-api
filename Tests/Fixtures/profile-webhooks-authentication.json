@@ -1,0 +1,23 @@
+{
+  "namespace": "Adyen.Webhooks.Authentication",
+  "module": "Adyen Webhooks Authentication",
+  "records": [
+    "AuthenticationNotificationRequest",
+    "BalancePlatformNotificationResponse",
+    "RelayedAuthenticationRequest",
+    "RelayedAuthenticationResponse"
+  ],
+  "corrections": {
+    "components": {
+      "schemas": {
+        "RelayedAuthenticationRequest": {
+          "required": [
+            "id",
+            "paymentInstrumentId",
+            "purchase"
+          ]
+        }
+      }
+    }
+  }
+}

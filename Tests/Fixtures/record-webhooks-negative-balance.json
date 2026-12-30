@@ -1,0 +1,18 @@
+{
+  "calls": {},
+  "cases": {
+    "Adyen.Webhooks.Negative.Balance.NegativeBalanceCompensationWarningNotificationRequest.TypeValue": {
+      "balancePlatform.negativeBalanceCompensationWarning.scheduled": "balancePlatformNegativeBalanceCompensationWarningScheduled"
+    }
+  },
+  "nested": [
+    "Adyen.Webhooks.Negative.Balance.NegativeBalanceCompensationWarningNotificationRequest.TypeValue"
+  ],
+  "operations": {},
+  "types": {
+    "Amount": "Amount",
+    "NegativeBalanceCompensationWarningNotificationData": "NegativeBalanceCompensationWarningNotificationData",
+    "NegativeBalanceCompensationWarningNotificationRequest": "NegativeBalanceCompensationWarningNotificationRequest",
+    "ResourceReference": "ResourceReference"
+  }
+}

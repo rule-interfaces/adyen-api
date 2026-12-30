@@ -1,0 +1,109 @@
+{
+  "calls": {},
+  "cases": {
+    "Adyen.Webhooks.Management.CapabilityProblemEntity.TypeValue": {
+      "BankAccount": "bankAccount",
+      "Document": "document",
+      "LegalEntity": "legalEntity"
+    },
+    "Adyen.Webhooks.Management.CapabilityProblemEntityRecursive.TypeValue": {
+      "BankAccount": "bankAccount",
+      "Document": "document",
+      "LegalEntity": "legalEntity"
+    },
+    "Adyen.Webhooks.Management.MerchantCreatedNotificationRequest.TypeValue": {
+      "merchant.created": "merchantCreated"
+    },
+    "Adyen.Webhooks.Management.MerchantUpdatedNotificationRequest.TypeValue": {
+      "merchant.updated": "merchantUpdated"
+    },
+    "Adyen.Webhooks.Management.MidServiceNotificationData.Status": {
+      "capabilityPending": "capabilityPending",
+      "dataRequired": "dataRequired",
+      "failure": "failure",
+      "success": "success",
+      "updatesExpected": "updatesExpected"
+    },
+    "Adyen.Webhooks.Management.MidServiceNotificationData.VerificationStatus": {
+      "invalid": "invalid",
+      "pending": "pending",
+      "rejected": "rejected",
+      "valid": "valid"
+    },
+    "Adyen.Webhooks.Management.PaymentMethodCreatedNotificationRequest.TypeValue": {
+      "paymentMethod.created": "paymentMethodCreated"
+    },
+    "Adyen.Webhooks.Management.PaymentMethodRequestRemovedNotificationRequest.TypeValue": {
+      "paymentMethodRequest.removed": "paymentMethodRequestRemoved"
+    },
+    "Adyen.Webhooks.Management.PaymentMethodScheduledForRemovalNotificationRequest.TypeValue": {
+      "paymentMethodRequest.scheduledForRemoval": "paymentMethodRequestScheduledForRemoval"
+    },
+    "Adyen.Webhooks.Management.TerminalBoardingNotificationRequest.TypeValue": {
+      "terminalBoarding.triggered": "terminalBoardingTriggered"
+    },
+    "Adyen.Webhooks.Management.TerminalSettingsData.UpdateSource": {
+      "Customer Area": "customerArea",
+      "Management Api": "managementApi"
+    },
+    "Adyen.Webhooks.Management.TerminalSettingsNotificationRequest.TypeValue": {
+      "terminalSettings.modified": "terminalSettingsModified"
+    },
+    "Adyen.Webhooks.Management.VerificationError.TypeValue": {
+      "dataMissing": "dataMissing",
+      "dataReview": "dataReview",
+      "invalidInput": "invalidInput",
+      "pendingStatus": "pendingStatus"
+    },
+    "Adyen.Webhooks.Management.VerificationErrorRecursive.TypeValue": {
+      "dataMissing": "dataMissing",
+      "dataReview": "dataReview",
+      "invalidInput": "invalidInput",
+      "pendingStatus": "pendingStatus"
+    }
+  },
+  "nested": [
+    "Adyen.Webhooks.Management.CapabilityProblemEntity.TypeValue",
+    "Adyen.Webhooks.Management.CapabilityProblemEntityRecursive.TypeValue",
+    "Adyen.Webhooks.Management.MerchantCreatedNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Management.MerchantUpdatedNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Management.MidServiceNotificationData.Status",
+    "Adyen.Webhooks.Management.MidServiceNotificationData.VerificationStatus",
+    "Adyen.Webhooks.Management.PaymentMethodCreatedNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Management.PaymentMethodRequestRemovedNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Management.PaymentMethodScheduledForRemovalNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Management.TerminalBoardingNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Management.TerminalSettingsData.UpdateSource",
+    "Adyen.Webhooks.Management.TerminalSettingsNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Management.VerificationError.TypeValue",
+    "Adyen.Webhooks.Management.VerificationErrorRecursive.TypeValue"
+  ],
+  "operations": {},
+  "types": {
+    "AccountCapabilityData": "AccountCapabilityData",
+    "AccountCreateNotificationData": "AccountCreateNotificationData",
+    "AccountNotificationResponse": "AccountNotificationResponse",
+    "AccountUpdateNotificationData": "AccountUpdateNotificationData",
+    "CapabilityProblem": "CapabilityProblem",
+    "CapabilityProblemEntity": "CapabilityProblemEntity",
+    "CapabilityProblemEntity-recursive": "CapabilityProblemEntityRecursive",
+    "MerchantCreatedNotificationRequest": "MerchantCreatedNotificationRequest",
+    "MerchantUpdatedNotificationRequest": "MerchantUpdatedNotificationRequest",
+    "MidServiceNotificationData": "MidServiceNotificationData",
+    "PaymentMethodCreatedNotificationRequest": "PaymentMethodCreatedNotificationRequest",
+    "PaymentMethodNotificationResponse": "PaymentMethodNotificationResponse",
+    "PaymentMethodRequestRemovedNotificationRequest": "PaymentMethodRequestRemovedNotificationRequest",
+    "PaymentMethodScheduledForRemovalNotificationRequest": "PaymentMethodScheduledForRemovalNotificationRequest",
+    "RemediatingAction": "RemediatingAction",
+    "TerminalAssignmentNotificationRequest": "TerminalAssignmentNotificationRequest",
+    "TerminalAssignmentNotificationResponse": "TerminalAssignmentNotificationResponse",
+    "TerminalBoardingData": "TerminalBoardingData",
+    "TerminalBoardingNotificationRequest": "TerminalBoardingNotificationRequest",
+    "TerminalBoardingNotificationResponse": "TerminalBoardingNotificationResponse",
+    "TerminalSettingsData": "TerminalSettingsData",
+    "TerminalSettingsNotificationRequest": "TerminalSettingsNotificationRequest",
+    "TerminalSettingsNotificationResponse": "TerminalSettingsNotificationResponse",
+    "VerificationError": "VerificationError",
+    "VerificationError-recursive": "VerificationErrorRecursive"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "namespace": "Adyen.POS.Mobile",
+  "module": "Adyen POS Mobile",
+  "corrections": {
+    "paths": {
+      "/sessions": {
+        "post": {
+          "x-deprecated": "Use POST [/auth/certificate](https://docs.adyen.com/api-explorer/softpos-configuration-api/latest/post/auth/certificate) to establish secure communications."
+        }
+      }
+    },
+    "components": {
+      "schemas": {
+        "CreateSessionRequest": {
+          "properties": {
+            "setupToken": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

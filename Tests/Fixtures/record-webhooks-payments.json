@@ -1,0 +1,94 @@
+{
+  "calls": {},
+  "cases": {
+    "Adyen.Webhooks.Payments.IncomingTransferNotificationRequest.TypeValue": {
+      "balancePlatform.incomingTransfer.created": "balancePlatformIncomingTransferCreated",
+      "balancePlatform.incomingTransfer.updated": "balancePlatformIncomingTransferUpdated"
+    },
+    "Adyen.Webhooks.Payments.OutgoingTransferNotificationData.ProcessingType": {
+      "atmWithdraw": "atmWithdraw",
+      "balanceInquiry": "balanceInquiry",
+      "ecommerce": "ecommerce",
+      "moto": "moto",
+      "pos": "pos",
+      "purchaseWithCashback": "purchaseWithCashback",
+      "recurring": "recurring",
+      "token": "token",
+      "unknown": "unknown"
+    },
+    "Adyen.Webhooks.Payments.OutgoingTransferNotificationRequest.TypeValue": {
+      "balancePlatform.outgoingTransfer.created": "balancePlatformOutgoingTransferCreated",
+      "balancePlatform.outgoingTransfer.updated": "balancePlatformOutgoingTransferUpdated"
+    },
+    "Adyen.Webhooks.Payments.PaymentNotificationData.ProcessingType": {
+      "atmWithdraw": "atmWithdraw",
+      "balanceInquiry": "balanceInquiry",
+      "ecommerce": "ecommerce",
+      "moto": "moto",
+      "pos": "pos",
+      "purchaseWithCashback": "purchaseWithCashback",
+      "recurring": "recurring",
+      "token": "token",
+      "unknown": "unknown"
+    },
+    "Adyen.Webhooks.Payments.PaymentNotificationRequest.TypeValue": {
+      "balancePlatform.payment.created": "balancePlatformPaymentCreated",
+      "balancePlatform.payment.updated": "balancePlatformPaymentUpdated"
+    },
+    "Adyen.Webhooks.Payments.PlatformPayment.TypeValue": {
+      "AcquiringFees": "acquiringFees",
+      "AdyenCommission": "adyenCommission",
+      "AdyenFees": "adyenFees",
+      "AdyenMarkup": "adyenMarkup",
+      "BalanceAccount": "balanceAccount",
+      "ChargebackRemainder": "chargebackRemainder",
+      "Commission": "commission",
+      "DCCMarkup": "dccMarkup",
+      "DCCPlatformCommission": "dccPlatformCommission",
+      "Default": "default",
+      "Interchange": "interchange",
+      "PaymentFee": "paymentFee",
+      "Remainder": "remainder",
+      "SchemeFee": "schemeFee",
+      "Surcharge": "surcharge",
+      "Tip": "tip",
+      "TopUp": "topUp",
+      "VAT": "vat"
+    }
+  },
+  "nested": [
+    "Adyen.Webhooks.Payments.IncomingTransferNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Payments.OutgoingTransferNotificationData.ProcessingType",
+    "Adyen.Webhooks.Payments.OutgoingTransferNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Payments.PaymentNotificationData.ProcessingType",
+    "Adyen.Webhooks.Payments.PaymentNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Payments.PlatformPayment.TypeValue"
+  ],
+  "operations": {},
+  "types": {
+    "Address": "Address",
+    "Amount": "Amount",
+    "BalancePlatformNotificationResponse": "BalancePlatformNotificationResponse",
+    "BankAccountInfo": "BankAccountInfo",
+    "Counterparty": "Counterparty",
+    "IncomingTransferNotificationData": "IncomingTransferNotificationData",
+    "IncomingTransferNotificationRequest": "IncomingTransferNotificationRequest",
+    "MerchantData": "MerchantData",
+    "Name": "Name",
+    "NameLocation": "NameLocation",
+    "NotificationModificationData": "NotificationModificationData",
+    "OutgoingTransferNotificationData": "OutgoingTransferNotificationData",
+    "OutgoingTransferNotificationRequest": "OutgoingTransferNotificationRequest",
+    "PaymentNotificationData": "PaymentNotificationData",
+    "PaymentNotificationRequest": "PaymentNotificationRequest",
+    "PlatformPayment": "PlatformPayment",
+    "RelayedAuthorisationData": "RelayedAuthorisationData",
+    "ResourceReference": "ResourceReference",
+    "ThreeDSecure": "ThreeDSecure",
+    "TransactionEventViolation": "TransactionEventViolation",
+    "TransactionRuleReference": "TransactionRuleReference",
+    "TransactionRuleSource": "TransactionRuleSource",
+    "TransactionRulesResult": "TransactionRulesResult",
+    "ValidationResult": "ValidationResult"
+  }
+}

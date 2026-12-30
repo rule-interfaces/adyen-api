@@ -1,0 +1,9 @@
+{
+  "namespace": "Adyen.Webhooks.Balance",
+  "module": "Adyen Webhooks Balance",
+  "records": [
+    "ReleasedBlockedBalanceNotificationRequest",
+    "BalancePlatformNotificationResponse",
+    "BalanceAccountBalanceNotificationRequest"
+  ]
+}

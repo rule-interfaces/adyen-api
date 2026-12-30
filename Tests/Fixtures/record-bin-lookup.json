@@ -1,0 +1,50 @@
+{
+  "calls": {
+    "POST /get3dsAvailability": "get3dsAvailability.callAsFunction",
+    "POST /getCostEstimate": "getCostEstimate.callAsFunction"
+  },
+  "cases": {
+    "Adyen.Bin.Lookup.API.GetCostEstimate.RequestValues.CallAsFunction.ShopperInteraction": {
+      "ContAuth": "contAuth",
+      "Ecommerce": "ecommerce",
+      "Moto": "moto",
+      "POS": "pos"
+    },
+    "Adyen.Bin.Lookup.Recurring.Contract": {
+      "EXTERNAL": "external",
+      "ONECLICK": "oneclick",
+      "ONECLICK,RECURRING": "oneclickRecurring",
+      "PAYOUT": "payout",
+      "RECURRING": "recurring"
+    },
+    "Adyen.Bin.Lookup.Recurring.TokenService": {
+      "AMEXTOKENSERVICE": "amextokenservice",
+      "MCTOKENSERVICE": "mctokenservice",
+      "TOKEN_SHARING": "tokenSharing",
+      "VISATOKENSERVICE": "visatokenservice"
+    }
+  },
+  "nested": [
+    "Adyen.Bin.Lookup.API.Get3dsAvailability.RequestValues.CallAsFunction",
+    "Adyen.Bin.Lookup.API.GetCostEstimate.RequestValues.CallAsFunction",
+    "Adyen.Bin.Lookup.API.GetCostEstimate.RequestValues.CallAsFunction.ShopperInteraction",
+    "Adyen.Bin.Lookup.Recurring.Contract",
+    "Adyen.Bin.Lookup.Recurring.TokenService"
+  ],
+  "operations": {
+    "POST /get3dsAvailability": "get3dsAvailability.callAsFunction(_:)",
+    "POST /getCostEstimate": "getCostEstimate.callAsFunction(_:)"
+  },
+  "types": {
+    "Amount": "Amount",
+    "BinDetail": "BinDetail",
+    "CardBin": "CardBin",
+    "CostEstimateAssumptions": "CostEstimateAssumptions",
+    "CostEstimateResponse": "CostEstimateResponse",
+    "DSPublicKeyDetail": "DSPublicKeyDetail",
+    "MerchantDetails": "MerchantDetails",
+    "Recurring": "Recurring",
+    "ThreeDS2CardRangeDetail": "ThreeDS2CardRangeDetail",
+    "ThreeDSAvailabilityResponse": "ThreeDSAvailabilityResponse"
+  }
+}

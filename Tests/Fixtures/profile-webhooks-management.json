@@ -1,0 +1,19 @@
+{
+  "namespace": "Adyen.Webhooks.Management",
+  "module": "Adyen Webhooks Management",
+  "records": [
+    "MerchantCreatedNotificationRequest",
+    "AccountNotificationResponse",
+    "MerchantUpdatedNotificationRequest",
+    "PaymentMethodCreatedNotificationRequest",
+    "PaymentMethodNotificationResponse",
+    "PaymentMethodRequestRemovedNotificationRequest",
+    "PaymentMethodScheduledForRemovalNotificationRequest",
+    "TerminalAssignmentNotificationRequest",
+    "TerminalAssignmentNotificationResponse",
+    "TerminalBoardingNotificationRequest",
+    "TerminalBoardingNotificationResponse",
+    "TerminalSettingsNotificationRequest",
+    "TerminalSettingsNotificationResponse"
+  ]
+}

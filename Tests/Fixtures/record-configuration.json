@@ -1,0 +1,1815 @@
+{
+  "calls": {
+    "DELETE /balanceAccounts/{balanceAccountId}/payoutSchedules/{id}": "balanceAccount(_:).payoutSchedule(_:).delete",
+    "DELETE /balanceAccounts/{balanceAccountId}/recurringTopUps/{topUpId}": "balanceAccount(_:).recurringTopUp(_:).delete",
+    "DELETE /balanceAccounts/{balanceAccountId}/sweeps/{sweepId}": "balanceAccount(_:).sweep(_:).delete",
+    "DELETE /balanceAccounts/{balanceAccountId}/transferLimits/{transferLimitId}": "balanceAccount(_:).transferLimit(_:).delete",
+    "DELETE /balancePlatforms/{balancePlatformId}/transferLimits/{transferLimitId}": "balancePlatform(_:).transferLimit(_:).delete",
+    "DELETE /balancePlatforms/{balancePlatformId}/webhooks/{webhookId}/settings/{settingId}": "balancePlatform(_:).webhook(_:).setting(_:).delete",
+    "DELETE /paymentInstruments/{paymentInstrumentId}/authorisedCardUsers": "paymentInstrument(_:).authorisedCardUsers.delete",
+    "DELETE /registeredDevices/{deviceId}": "registeredDevice(_:).delete",
+    "DELETE /scaAssociations": "scaAssociations.delete",
+    "DELETE /scaDevices/{deviceId}": "scaDevice(_:).delete",
+    "DELETE /transactionRules/{transactionRuleId}": "transactionRule(_:).delete",
+    "GET /accountHolders/{id}": "accountHolder(_:).get",
+    "GET /accountHolders/{id}/balanceAccounts": "accountHolder(_:).balanceAccounts.list",
+    "GET /accountHolders/{id}/taxFormSummary": "accountHolder(_:).taxFormSummary.get",
+    "GET /accountHolders/{id}/taxForms": "accountHolder(_:).taxForms.get",
+    "GET /accountHolders/{id}/transactionRules": "accountHolder(_:).transactionRules.list",
+    "GET /balanceAccounts/{balanceAccountId}": "balanceAccount(_:).get",
+    "GET /balanceAccounts/{balanceAccountId}/paymentInstruments": "balanceAccount(_:).paymentInstruments.list",
+    "GET /balanceAccounts/{balanceAccountId}/payoutSchedules": "balanceAccount(_:).payoutSchedules.list",
+    "GET /balanceAccounts/{balanceAccountId}/payoutSchedules/{id}": "balanceAccount(_:).payoutSchedule(_:).get",
+    "GET /balanceAccounts/{balanceAccountId}/payoutSchedules/{id}/executions": "balanceAccount(_:).payoutSchedule(_:).executions.list",
+    "GET /balanceAccounts/{balanceAccountId}/recurringTopUps": "balanceAccount(_:).recurringTopUps.list",
+    "GET /balanceAccounts/{balanceAccountId}/sweeps": "balanceAccount(_:).sweeps.list",
+    "GET /balanceAccounts/{balanceAccountId}/sweeps/{sweepId}": "balanceAccount(_:).sweep(_:).get",
+    "GET /balanceAccounts/{balanceAccountId}/sweeps/{sweepId}/executions": "balanceAccount(_:).sweep(_:).executions.list",
+    "GET /balanceAccounts/{balanceAccountId}/transactionRules": "balanceAccount(_:).transactionRules.list",
+    "GET /balanceAccounts/{balanceAccountId}/transferLimits": "balanceAccount(_:).transferLimits.list",
+    "GET /balanceAccounts/{balanceAccountId}/transferLimits/current": "balanceAccount(_:).transferLimits.current.list",
+    "GET /balanceAccounts/{balanceAccountId}/transferLimits/{transferLimitId}": "balanceAccount(_:).transferLimit(_:).get",
+    "GET /balancePlatforms/{balancePlatformId}": "balancePlatform(_:).get",
+    "GET /balancePlatforms/{balancePlatformId}/accountHolders": "balancePlatform(_:).accountHolders.list",
+    "GET /balancePlatforms/{balancePlatformId}/payoutSchedules": "balancePlatform(_:).payoutSchedules.list",
+    "GET /balancePlatforms/{balancePlatformId}/payoutSchedules/{id}": "balancePlatform(_:).payoutSchedule(_:).get",
+    "GET /balancePlatforms/{balancePlatformId}/transactionRules": "balancePlatform(_:).transactionRules.list",
+    "GET /balancePlatforms/{balancePlatformId}/transferLimits": "balancePlatform(_:).transferLimits.list",
+    "GET /balancePlatforms/{balancePlatformId}/transferLimits/{transferLimitId}": "balancePlatform(_:).transferLimit(_:).get",
+    "GET /balancePlatforms/{balancePlatformId}/webhooks/{webhookId}/settings": "balancePlatform(_:).webhook(_:).settings.list",
+    "GET /balancePlatforms/{balancePlatformId}/webhooks/{webhookId}/settings/{settingId}": "balancePlatform(_:).webhook(_:).setting(_:).get",
+    "GET /cardorders": "cardorders.list",
+    "GET /cardorders/{id}/items": "cardorder(_:).items.list",
+    "GET /grantAccounts/{id}": "grantAccount(_:).get",
+    "GET /grantOffers": "grantOffers.list",
+    "GET /grantOffers/{grantOfferId}": "grantOffer(_:).get",
+    "GET /mandates": "mandates.list",
+    "GET /mandates/{mandateId}": "mandate(_:).get",
+    "GET /networkTokens/{networkTokenId}": "networkToken(_:).get",
+    "GET /paymentInstrumentGroups/{id}": "paymentInstrumentGroup(_:).get",
+    "GET /paymentInstrumentGroups/{id}/transactionRules": "paymentInstrumentGroup(_:).transactionRules.list",
+    "GET /paymentInstruments/{paymentInstrumentId}": "paymentInstrument(_:).get",
+    "GET /paymentInstruments/{paymentInstrumentId}/authorisedCardUsers": "paymentInstrument(_:).authorisedCardUsers.list",
+    "GET /paymentInstruments/{paymentInstrumentId}/networkTokenActivationData": "paymentInstrument(_:).networkTokenActivationData.get",
+    "GET /paymentInstruments/{paymentInstrumentId}/networkTokens": "paymentInstrument(_:).networkTokens.list",
+    "GET /paymentInstruments/{paymentInstrumentId}/reveal": "paymentInstrument(_:).reveal.get",
+    "GET /paymentInstruments/{paymentInstrumentId}/transactionRules": "paymentInstrument(_:).transactionRules.list",
+    "GET /publicKey": "publicKey.get",
+    "GET /registeredDevices": "registeredDevices.list",
+    "GET /scaAssociations": "scaAssociations.list",
+    "GET /transactionRules/{transactionRuleId}": "transactionRule(_:).get",
+    "PATCH /accountHolders/{id}": "accountHolder(_:).update",
+    "PATCH /balanceAccounts/{balanceAccountId}": "balanceAccount(_:).update",
+    "PATCH /balanceAccounts/{balanceAccountId}/payoutSchedules/{id}": "balanceAccount(_:).payoutSchedule(_:).update",
+    "PATCH /balanceAccounts/{balanceAccountId}/recurringTopUps/{topUpId}": "balanceAccount(_:).recurringTopUp(_:).update",
+    "PATCH /balanceAccounts/{balanceAccountId}/sweeps/{sweepId}": "balanceAccount(_:).sweep(_:).update",
+    "PATCH /balancePlatforms/{balancePlatformId}/webhooks/{webhookId}/settings/{settingId}": "balancePlatform(_:).webhook(_:).setting(_:).update",
+    "PATCH /mandates/{mandateId}": "mandate(_:).update",
+    "PATCH /networkTokens/{networkTokenId}": "networkToken(_:).update",
+    "PATCH /paymentInstruments/{paymentInstrumentId}": "paymentInstrument(_:).update",
+    "PATCH /paymentInstruments/{paymentInstrumentId}/authorisedCardUsers": "paymentInstrument(_:).authorisedCardUsers.update",
+    "PATCH /registeredDevices/{deviceId}": "registeredDevice(_:).update",
+    "PATCH /registeredDevices/{deviceId}/associations": "registeredDevice(_:).associations.update",
+    "PATCH /scaAssociations": "scaAssociations.update",
+    "PATCH /scaDevices/{deviceId}": "scaDevice(_:).update",
+    "PATCH /transactionRules/{transactionRuleId}": "transactionRule(_:).update",
+    "POST /accountHolders": "accountHolders.create",
+    "POST /balanceAccounts": "balanceAccounts.create",
+    "POST /balanceAccounts/{balanceAccountId}/closeSalesDay": "balanceAccount(_:).closeSalesDay",
+    "POST /balanceAccounts/{balanceAccountId}/payoutSchedules": "balanceAccount(_:).payoutSchedules.create",
+    "POST /balanceAccounts/{balanceAccountId}/recurringTopUps": "balanceAccount(_:).recurringTopUps.create",
+    "POST /balanceAccounts/{balanceAccountId}/sweeps": "balanceAccount(_:).sweeps.create",
+    "POST /balanceAccounts/{balanceAccountId}/transferLimits": "balanceAccount(_:).transferLimits.create",
+    "POST /balanceAccounts/{balanceAccountId}/transferLimits/approve": "balanceAccount(_:).transferLimits.approve.callAsFunction",
+    "POST /balancePlatforms/{balancePlatformId}/transferLimits": "balancePlatform(_:).transferLimits.create",
+    "POST /balancePlatforms/{balancePlatformId}/webhooks/{webhookId}/settings": "balancePlatform(_:).webhook(_:).settings.create",
+    "POST /mandates/{mandateId}/cancel": "mandate(_:).cancel",
+    "POST /paymentInstrumentGroups": "paymentInstrumentGroups.create",
+    "POST /paymentInstruments": "paymentInstruments.create",
+    "POST /paymentInstruments/reveal": "paymentInstruments.reveal.callAsFunction",
+    "POST /paymentInstruments/{paymentInstrumentId}/authorisedCardUsers": "paymentInstrument(_:).authorisedCardUsers.create",
+    "POST /paymentInstruments/{paymentInstrumentId}/networkTokenActivationData": "paymentInstrument(_:).networkTokenActivationData.create",
+    "POST /pins/change": "pins.change.callAsFunction",
+    "POST /pins/reveal": "pins.reveal.callAsFunction",
+    "POST /registeredDevices": "registeredDevices.create",
+    "POST /registeredDevices/{deviceId}/associations": "registeredDevice(_:).associations.create",
+    "POST /scaDevices": "scaDevices.create",
+    "POST /scaDevices/{deviceId}/scaAssociations": "scaDevice(_:).createScaAssociation",
+    "POST /transactionRules": "transactionRules.create",
+    "POST /transferRoutes/calculate": "transferRoutes.calculate.callAsFunction",
+    "POST /validateBankAccountIdentification": "validateBankAccountIdentification.callAsFunction"
+  },
+  "cases": {
+    "Adyen.Configuration.API.AccountHolders.Request.Update.Status": {
+      "active": "active",
+      "closed": "closed",
+      "suspended": "suspended"
+    },
+    "Adyen.Configuration.API.AccountHolders.TaxForms.Request.GetQuery.FormType": {
+      "US1099k": "us1099k",
+      "US1099nec": "us1099nec"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.PayoutSchedules.Request.Create.Frequency": {
+      "daily": "daily",
+      "monthly": "monthly",
+      "weekdays": "weekdays",
+      "weekly": "weekly"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.PayoutSchedules.Request.Update.Frequency": {
+      "daily": "daily",
+      "monthly": "monthly",
+      "weekdays": "weekdays",
+      "weekly": "weekly"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.RecurringTopUps.Request.Create.Status": {
+      "active": "active",
+      "inactive": "inactive"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.RecurringTopUps.Request.Update.Status": {
+      "active": "active",
+      "inactive": "inactive"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.Request.Update.Status": {
+      "active": "active",
+      "closed": "closed",
+      "inactive": "inactive",
+      "suspended": "suspended"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Create.Category": {
+      "bank": "bank",
+      "internal": "internal",
+      "platformPayment": "platformPayment"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Create.Priorities": {
+      "crossBorder": "crossBorder",
+      "fast": "fast",
+      "instant": "instant",
+      "internal": "internal",
+      "regular": "regular",
+      "wire": "wire"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Create.Reason": {
+      "accountHierarchyNotActive": "accountHierarchyNotActive",
+      "amountLimitExceeded": "amountLimitExceeded",
+      "approved": "approved",
+      "counterpartyAccountBlocked": "counterpartyAccountBlocked",
+      "counterpartyAccountClosed": "counterpartyAccountClosed",
+      "counterpartyAccountNotFound": "counterpartyAccountNotFound",
+      "counterpartyAddressRequired": "counterpartyAddressRequired",
+      "counterpartyBankTimedOut": "counterpartyBankTimedOut",
+      "counterpartyBankUnavailable": "counterpartyBankUnavailable",
+      "directDebitNotSupported": "directDebitNotSupported",
+      "error": "error",
+      "notEnoughBalance": "notEnoughBalance",
+      "refusedByCounterpartyBank": "refusedByCounterpartyBank",
+      "routeNotFound": "routeNotFound",
+      "transferInstrumentDoesNotExist": "transferInstrumentDoesNotExist",
+      "unknown": "unknown"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Create.Status": {
+      "active": "active",
+      "inactive": "inactive"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Create.TypeValue": {
+      "pull": "pull",
+      "push": "push"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Update.Category": {
+      "bank": "bank",
+      "internal": "internal",
+      "platformPayment": "platformPayment"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Update.Priorities": {
+      "crossBorder": "crossBorder",
+      "fast": "fast",
+      "instant": "instant",
+      "internal": "internal",
+      "regular": "regular",
+      "wire": "wire"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Update.Reason": {
+      "accountHierarchyNotActive": "accountHierarchyNotActive",
+      "amountLimitExceeded": "amountLimitExceeded",
+      "approved": "approved",
+      "counterpartyAccountBlocked": "counterpartyAccountBlocked",
+      "counterpartyAccountClosed": "counterpartyAccountClosed",
+      "counterpartyAccountNotFound": "counterpartyAccountNotFound",
+      "counterpartyAddressRequired": "counterpartyAddressRequired",
+      "counterpartyBankTimedOut": "counterpartyBankTimedOut",
+      "counterpartyBankUnavailable": "counterpartyBankUnavailable",
+      "directDebitNotSupported": "directDebitNotSupported",
+      "error": "error",
+      "notEnoughBalance": "notEnoughBalance",
+      "refusedByCounterpartyBank": "refusedByCounterpartyBank",
+      "routeNotFound": "routeNotFound",
+      "transferInstrumentDoesNotExist": "transferInstrumentDoesNotExist",
+      "unknown": "unknown"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Update.Status": {
+      "active": "active",
+      "inactive": "inactive"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Update.TypeValue": {
+      "pull": "pull",
+      "push": "push"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Current.Request.ListQuery.Scope": {
+      "perDay": "perDay",
+      "perTransaction": "perTransaction"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Current.Request.ListQuery.TransferType": {
+      "all": "all",
+      "instant": "instant"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Request.Create.Scope": {
+      "perDay": "perDay",
+      "perTransaction": "perTransaction"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Request.Create.TransferType": {
+      "all": "all",
+      "instant": "instant"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Request.ListQuery.Scope": {
+      "perDay": "perDay",
+      "perTransaction": "perTransaction"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Request.ListQuery.Status": {
+      "active": "active",
+      "inactive": "inactive",
+      "pendingSCA": "pendingSca",
+      "scheduled": "scheduled"
+    },
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Request.ListQuery.TransferType": {
+      "all": "all",
+      "instant": "instant"
+    },
+    "Adyen.Configuration.API.BalancePlatforms.TransferLimits.Request.Create.Scope": {
+      "perDay": "perDay",
+      "perTransaction": "perTransaction"
+    },
+    "Adyen.Configuration.API.BalancePlatforms.TransferLimits.Request.Create.TransferType": {
+      "all": "all",
+      "instant": "instant"
+    },
+    "Adyen.Configuration.API.BalancePlatforms.TransferLimits.Request.ListQuery.Scope": {
+      "perDay": "perDay",
+      "perTransaction": "perTransaction"
+    },
+    "Adyen.Configuration.API.BalancePlatforms.TransferLimits.Request.ListQuery.Status": {
+      "active": "active",
+      "inactive": "inactive",
+      "pendingSCA": "pendingSca",
+      "scheduled": "scheduled"
+    },
+    "Adyen.Configuration.API.BalancePlatforms.TransferLimits.Request.ListQuery.TransferType": {
+      "all": "all",
+      "instant": "instant"
+    },
+    "Adyen.Configuration.API.BalancePlatforms.Webhooks.Settings.Request.Create.Status": {
+      "active": "active",
+      "inactive": "inactive"
+    },
+    "Adyen.Configuration.API.BalancePlatforms.Webhooks.Settings.Request.Create.TypeValue": {
+      "balance": "balance"
+    },
+    "Adyen.Configuration.API.BalancePlatforms.Webhooks.Settings.Request.Update.Status": {
+      "active": "active",
+      "inactive": "inactive"
+    },
+    "Adyen.Configuration.API.NetworkTokens.Request.Update.Status": {
+      "active": "active",
+      "closed": "closed",
+      "suspended": "suspended"
+    },
+    "Adyen.Configuration.API.PaymentInstruments.Request.Create.Status": {
+      "active": "active",
+      "closed": "closed",
+      "inactive": "inactive",
+      "suspended": "suspended"
+    },
+    "Adyen.Configuration.API.PaymentInstruments.Request.Create.StatusReason": {
+      "accountClosure": "accountClosure",
+      "damaged": "damaged",
+      "endOfLife": "endOfLife",
+      "expired": "expired",
+      "lost": "lost",
+      "other": "other",
+      "stolen": "stolen",
+      "suspectedFraud": "suspectedFraud",
+      "transactionRule": "transactionRule"
+    },
+    "Adyen.Configuration.API.PaymentInstruments.Request.Create.TypeValue": {
+      "bankAccount": "bankAccount",
+      "card": "card"
+    },
+    "Adyen.Configuration.API.PaymentInstruments.Request.Update.Status": {
+      "active": "active",
+      "closed": "closed",
+      "inactive": "inactive",
+      "suspended": "suspended"
+    },
+    "Adyen.Configuration.API.PaymentInstruments.Request.Update.StatusReason": {
+      "accountClosure": "accountClosure",
+      "damaged": "damaged",
+      "endOfLife": "endOfLife",
+      "expired": "expired",
+      "lost": "lost",
+      "other": "other",
+      "stolen": "stolen",
+      "suspectedFraud": "suspectedFraud",
+      "transactionRule": "transactionRule"
+    },
+    "Adyen.Configuration.API.RegisteredDevices.Associations.Request.Create.TypeValue": {
+      "PaymentInstrument": "paymentInstrument"
+    },
+    "Adyen.Configuration.API.RegisteredDevices.Associations.Request.Update.TypeValue": {
+      "PaymentInstrument": "paymentInstrument"
+    },
+    "Adyen.Configuration.API.ScaAssociations.Request.Delete.EntityType": {
+      "accountHolder": "accountHolder",
+      "legalEntity": "legalEntity",
+      "paymentInstrument": "paymentInstrument"
+    },
+    "Adyen.Configuration.API.ScaAssociations.Request.ListQuery.EntityType": {
+      "accountHolder": "accountHolder",
+      "legalEntity": "legalEntity",
+      "paymentInstrument": "paymentInstrument"
+    },
+    "Adyen.Configuration.API.ScaAssociations.Request.Update.EntityType": {
+      "accountHolder": "accountHolder",
+      "legalEntity": "legalEntity",
+      "paymentInstrument": "paymentInstrument"
+    },
+    "Adyen.Configuration.API.ScaAssociations.Request.Update.Status": {
+      "active": "active",
+      "pendingApproval": "pendingApproval"
+    },
+    "Adyen.Configuration.API.TransactionRules.Request.Create.OutcomeType": {
+      "enforceSCA": "enforceSca",
+      "hardBlock": "hardBlock",
+      "scoreBased": "scoreBased",
+      "timedBlock": "timedBlock"
+    },
+    "Adyen.Configuration.API.TransactionRules.Request.Create.Purpose": {
+      "compliance": "compliance",
+      "fraud": "fraud",
+      "internalPolicy": "internalPolicy",
+      "policy": "policy",
+      "system": "system"
+    },
+    "Adyen.Configuration.API.TransactionRules.Request.Create.RequestType": {
+      "authentication": "authentication",
+      "authorization": "authorization",
+      "bankTransfer": "bankTransfer",
+      "tokenization": "tokenization"
+    },
+    "Adyen.Configuration.API.TransactionRules.Request.Create.Status": {
+      "active": "active",
+      "inactive": "inactive"
+    },
+    "Adyen.Configuration.API.TransactionRules.Request.Create.TypeValue": {
+      "allowList": "allowList",
+      "blockList": "blockList",
+      "bypass": "bypass",
+      "limitUsage": "limitUsage",
+      "maxUsage": "maxUsage",
+      "velocity": "velocity"
+    },
+    "Adyen.Configuration.API.TransactionRules.Request.Update.OutcomeType": {
+      "enforceSCA": "enforceSca",
+      "hardBlock": "hardBlock",
+      "scoreBased": "scoreBased",
+      "timedBlock": "timedBlock"
+    },
+    "Adyen.Configuration.API.TransactionRules.Request.Update.Purpose": {
+      "compliance": "compliance",
+      "fraud": "fraud",
+      "internalPolicy": "internalPolicy",
+      "policy": "policy",
+      "system": "system"
+    },
+    "Adyen.Configuration.API.TransactionRules.Request.Update.RequestType": {
+      "authentication": "authentication",
+      "authorization": "authorization",
+      "bankTransfer": "bankTransfer",
+      "tokenization": "tokenization"
+    },
+    "Adyen.Configuration.API.TransactionRules.Request.Update.Status": {
+      "active": "active",
+      "inactive": "inactive"
+    },
+    "Adyen.Configuration.API.TransactionRules.Request.Update.TypeValue": {
+      "allowList": "allowList",
+      "blockList": "blockList",
+      "bypass": "bypass",
+      "limitUsage": "limitUsage",
+      "maxUsage": "maxUsage",
+      "velocity": "velocity"
+    },
+    "Adyen.Configuration.API.TransferRoutes.Calculate.RequestValues.CallAsFunction.Category": {
+      "bank": "bank"
+    },
+    "Adyen.Configuration.API.TransferRoutes.Calculate.RequestValues.CallAsFunction.Priorities": {
+      "crossBorder": "crossBorder",
+      "fast": "fast",
+      "instant": "instant",
+      "internal": "internal",
+      "regular": "regular",
+      "wire": "wire"
+    },
+    "Adyen.Configuration.API.ValidateBankAccountIdentification.RequestValues.CallAsFunction.AccountIdentification": {
+      "AULocalAccountIdentification": "auLocalAccountIdentification",
+      "BRLocalAccountIdentification": "brLocalAccountIdentification",
+      "CALocalAccountIdentification": "caLocalAccountIdentification",
+      "CZLocalAccountIdentification": "czLocalAccountIdentification",
+      "DKLocalAccountIdentification": "dkLocalAccountIdentification",
+      "HKLocalAccountIdentification": "hkLocalAccountIdentification",
+      "HULocalAccountIdentification": "huLocalAccountIdentification",
+      "IbanAccountIdentification": "ibanAccountIdentification",
+      "NOLocalAccountIdentification": "noLocalAccountIdentification",
+      "NZLocalAccountIdentification": "nzLocalAccountIdentification",
+      "NumberAndBicAccountIdentification": "numberAndBicAccountIdentification",
+      "PLLocalAccountIdentification": "plLocalAccountIdentification",
+      "SELocalAccountIdentification": "seLocalAccountIdentification",
+      "SGLocalAccountIdentification": "sgLocalAccountIdentification",
+      "UKLocalAccountIdentification": "ukLocalAccountIdentification",
+      "USLocalAccountIdentification": "usLocalAccountIdentification"
+    },
+    "Adyen.Configuration.AULocalAccountIdentification.TypeValue": {
+      "auLocal": "auLocal"
+    },
+    "Adyen.Configuration.AccountHolder.Status": {
+      "active": "active",
+      "closed": "closed",
+      "suspended": "suspended"
+    },
+    "Adyen.Configuration.AccountHolderCapability.AllowedLevel": {
+      "high": "high",
+      "low": "low",
+      "medium": "medium",
+      "notApplicable": "notApplicable"
+    },
+    "Adyen.Configuration.AccountHolderCapability.RequestedLevel": {
+      "high": "high",
+      "low": "low",
+      "medium": "medium",
+      "notApplicable": "notApplicable"
+    },
+    "Adyen.Configuration.AccountHolderCapability.VerificationStatus": {
+      "invalid": "invalid",
+      "pending": "pending",
+      "rejected": "rejected",
+      "valid": "valid"
+    },
+    "Adyen.Configuration.AccountSupportingEntityCapability.AllowedLevel": {
+      "high": "high",
+      "low": "low",
+      "medium": "medium",
+      "notApplicable": "notApplicable"
+    },
+    "Adyen.Configuration.AccountSupportingEntityCapability.RequestedLevel": {
+      "high": "high",
+      "low": "low",
+      "medium": "medium",
+      "notApplicable": "notApplicable"
+    },
+    "Adyen.Configuration.AccountSupportingEntityCapability.VerificationStatus": {
+      "invalid": "invalid",
+      "pending": "pending",
+      "rejected": "rejected",
+      "valid": "valid"
+    },
+    "Adyen.Configuration.AdditionalBankIdentification.TypeValue": {
+      "auBsbCode": "auBsbCode",
+      "caRoutingNumber": "caRoutingNumber",
+      "gbSortCode": "gbSortCode",
+      "usRoutingNumber": "usRoutingNumber"
+    },
+    "Adyen.Configuration.AdditionalBankIdentificationRequirement.AdditionalBankIdentificationType": {
+      "auBsbCode": "auBsbCode",
+      "caRoutingNumber": "caRoutingNumber",
+      "gbSortCode": "gbSortCode",
+      "usRoutingNumber": "usRoutingNumber"
+    },
+    "Adyen.Configuration.AdditionalBankIdentificationRequirement.TypeValue": {
+      "additionalBankIdentificationRequirement": "additionalBankIdentificationRequirement"
+    },
+    "Adyen.Configuration.AddressRequirement.RequiredAddressFields": {
+      "city": "city",
+      "country": "country",
+      "line1": "line1",
+      "postalCode": "postalCode",
+      "stateOrProvince": "stateOrProvince"
+    },
+    "Adyen.Configuration.AddressRequirement.TypeValue": {
+      "addressRequirement": "addressRequirement"
+    },
+    "Adyen.Configuration.AmountMinMaxRequirement.TypeValue": {
+      "amountMinMaxRequirement": "amountMinMaxRequirement"
+    },
+    "Adyen.Configuration.AmountNonZeroDecimalsRequirement.TypeValue": {
+      "amountNonZeroDecimalsRequirement": "amountNonZeroDecimalsRequirement"
+    },
+    "Adyen.Configuration.Association.EntityType": {
+      "accountHolder": "accountHolder",
+      "legalEntity": "legalEntity",
+      "paymentInstrument": "paymentInstrument"
+    },
+    "Adyen.Configuration.Association.Status": {
+      "active": "active",
+      "pendingApproval": "pendingApproval"
+    },
+    "Adyen.Configuration.AssociationFinaliseResponse.TypeValue": {
+      "PAYMENT_INSTRUMENT": "paymentInstrument"
+    },
+    "Adyen.Configuration.AssociationListing.EntityType": {
+      "accountHolder": "accountHolder",
+      "legalEntity": "legalEntity",
+      "paymentInstrument": "paymentInstrument"
+    },
+    "Adyen.Configuration.AssociationListing.ScaDeviceType": {
+      "android": "android",
+      "browser": "browser",
+      "ios": "ios"
+    },
+    "Adyen.Configuration.AssociationListing.Status": {
+      "active": "active",
+      "pendingApproval": "pendingApproval"
+    },
+    "Adyen.Configuration.BRLocalAccountIdentification.TypeValue": {
+      "brLocal": "brLocal"
+    },
+    "Adyen.Configuration.BalanceAccount.Status": {
+      "active": "active",
+      "closed": "closed",
+      "inactive": "inactive",
+      "suspended": "suspended"
+    },
+    "Adyen.Configuration.BalanceAccountBase.Status": {
+      "active": "active",
+      "closed": "closed",
+      "inactive": "inactive",
+      "suspended": "suspended"
+    },
+    "Adyen.Configuration.BalanceWebhookSetting.TypeValue": {
+      "balance": "balance"
+    },
+    "Adyen.Configuration.BankAccount.AccountIdentification": {
+      "AULocalAccountIdentification": "auLocalAccountIdentification",
+      "BRLocalAccountIdentification": "brLocalAccountIdentification",
+      "CALocalAccountIdentification": "caLocalAccountIdentification",
+      "CZLocalAccountIdentification": "czLocalAccountIdentification",
+      "DKLocalAccountIdentification": "dkLocalAccountIdentification",
+      "HKLocalAccountIdentification": "hkLocalAccountIdentification",
+      "HULocalAccountIdentification": "huLocalAccountIdentification",
+      "IbanAccountIdentification": "ibanAccountIdentification",
+      "NOLocalAccountIdentification": "noLocalAccountIdentification",
+      "NZLocalAccountIdentification": "nzLocalAccountIdentification",
+      "NumberAndBicAccountIdentification": "numberAndBicAccountIdentification",
+      "PLLocalAccountIdentification": "plLocalAccountIdentification",
+      "SELocalAccountIdentification": "seLocalAccountIdentification",
+      "SGLocalAccountIdentification": "sgLocalAccountIdentification",
+      "UKLocalAccountIdentification": "ukLocalAccountIdentification",
+      "USLocalAccountIdentification": "usLocalAccountIdentification"
+    },
+    "Adyen.Configuration.BankAccountIdentificationTypeRequirement.BankAccountIdentificationTypes": {
+      "auLocal": "auLocal",
+      "brLocal": "brLocal",
+      "caLocal": "caLocal",
+      "czLocal": "czLocal",
+      "dkLocal": "dkLocal",
+      "hkLocal": "hkLocal",
+      "huLocal": "huLocal",
+      "iban": "iban",
+      "inLocal": "inLocal",
+      "jpLocal": "jpLocal",
+      "legacy": "legacy",
+      "mxLocal": "mxLocal",
+      "myLocal": "myLocal",
+      "noLocal": "noLocal",
+      "numberAndBic": "numberAndBic",
+      "nzLocal": "nzLocal",
+      "plLocal": "plLocal",
+      "seLocal": "seLocal",
+      "sgLocal": "sgLocal",
+      "ukLocal": "ukLocal",
+      "usLocal": "usLocal"
+    },
+    "Adyen.Configuration.BankAccountIdentificationTypeRequirement.TypeValue": {
+      "bankAccountIdentificationTypeRequirement": "bankAccountIdentificationTypeRequirement"
+    },
+    "Adyen.Configuration.BankAccountModel.FormFactor": {
+      "physical": "physical",
+      "unknown": "unknown",
+      "virtual": "virtual"
+    },
+    "Adyen.Configuration.BankIdentification.IdentificationType": {
+      "bic": "bic",
+      "iban": "iban",
+      "routingNumber": "routingNumber",
+      "sortCode": "sortCode"
+    },
+    "Adyen.Configuration.CALocalAccountIdentification.AccountType": {
+      "checking": "checking",
+      "savings": "savings"
+    },
+    "Adyen.Configuration.CALocalAccountIdentification.TypeValue": {
+      "caLocal": "caLocal"
+    },
+    "Adyen.Configuration.CZLocalAccountIdentification.TypeValue": {
+      "czLocal": "czLocal"
+    },
+    "Adyen.Configuration.CapabilityProblemEntity.TypeValue": {
+      "BankAccount": "bankAccount",
+      "Document": "document",
+      "LegalEntity": "legalEntity"
+    },
+    "Adyen.Configuration.CapabilityProblemEntityRecursive.TypeValue": {
+      "BankAccount": "bankAccount",
+      "Document": "document",
+      "LegalEntity": "legalEntity"
+    },
+    "Adyen.Configuration.CapabilitySettings.FundingSource": {
+      "credit": "credit",
+      "debit": "debit",
+      "prepaid": "prepaid"
+    },
+    "Adyen.Configuration.CapabilitySettings.Interval": {
+      "daily": "daily",
+      "monthly": "monthly",
+      "weekly": "weekly"
+    },
+    "Adyen.Configuration.Card.FormFactor": {
+      "physical": "physical",
+      "unknown": "unknown",
+      "virtual": "virtual"
+    },
+    "Adyen.Configuration.CardInfo.FormFactor": {
+      "physical": "physical",
+      "unknown": "unknown",
+      "virtual": "virtual"
+    },
+    "Adyen.Configuration.CardOrder.Status": {
+      "closed": "closed",
+      "open": "open"
+    },
+    "Adyen.Configuration.CardOrderItemDeliveryStatus.Status": {
+      "created": "created",
+      "delivered": "delivered",
+      "notApplicable": "notApplicable",
+      "processing": "processing",
+      "produced": "produced",
+      "rejected": "rejected",
+      "shipped": "shipped",
+      "unknown": "unknown"
+    },
+    "Adyen.Configuration.Condition.BalanceType": {
+      "available": "available",
+      "balance": "balance",
+      "pending": "pending",
+      "reserved": "reserved"
+    },
+    "Adyen.Configuration.Condition.ConditionType": {
+      "greaterThan": "greaterThan",
+      "greaterThanOrEqual": "greaterThanOrEqual",
+      "lessThan": "lessThan",
+      "lessThanOrEqual": "lessThanOrEqual"
+    },
+    "Adyen.Configuration.CounterpartyTypesRestriction.Value": {
+      "balanceAccount": "balanceAccount",
+      "bankAccount": "bankAccount",
+      "card": "card",
+      "transferInstrument": "transferInstrument"
+    },
+    "Adyen.Configuration.CreateScaInformation.Exemption": {
+      "alreadyPerformed": "alreadyPerformed",
+      "initialLimit": "initialLimit",
+      "lowerLimit": "lowerLimit",
+      "notRegulated": "notRegulated",
+      "setByPlatform": "setByPlatform"
+    },
+    "Adyen.Configuration.DKLocalAccountIdentification.TypeValue": {
+      "dkLocal": "dkLocal"
+    },
+    "Adyen.Configuration.DayOfWeekRestriction.Value": {
+      "friday": "friday",
+      "monday": "monday",
+      "saturday": "saturday",
+      "sunday": "sunday",
+      "thursday": "thursday",
+      "tuesday": "tuesday",
+      "wednesday": "wednesday"
+    },
+    "Adyen.Configuration.Device.TypeValue": {
+      "android": "android",
+      "browser": "browser",
+      "ios": "ios"
+    },
+    "Adyen.Configuration.Duration.Unit": {
+      "days": "days",
+      "hours": "hours",
+      "minutes": "minutes",
+      "months": "months",
+      "weeks": "weeks"
+    },
+    "Adyen.Configuration.EntryModesRestriction.Value": {
+      "barcode": "barcode",
+      "chip": "chip",
+      "cof": "cof",
+      "contactless": "contactless",
+      "magstripe": "magstripe",
+      "manual": "manual",
+      "ocr": "ocr",
+      "server": "server",
+      "unknown": "unknown"
+    },
+    "Adyen.Configuration.GrantOffer.ContractType": {
+      "cashAdvance": "cashAdvance",
+      "loan": "loan"
+    },
+    "Adyen.Configuration.HKLocalAccountIdentification.TypeValue": {
+      "hkLocal": "hkLocal"
+    },
+    "Adyen.Configuration.HULocalAccountIdentification.TypeValue": {
+      "huLocal": "huLocal"
+    },
+    "Adyen.Configuration.IbanAccountIdentification.TypeValue": {
+      "iban": "iban"
+    },
+    "Adyen.Configuration.IbanAccountIdentificationRequirement.TypeValue": {
+      "ibanAccountIdentificationRequirement": "ibanAccountIdentificationRequirement"
+    },
+    "Adyen.Configuration.Mandate.Status": {
+      "approved": "approved",
+      "cancelled": "cancelled",
+      "pending": "pending"
+    },
+    "Adyen.Configuration.MatchingValuesRestriction.Value": {
+      "acquirerId": "acquirerId",
+      "amount": "amount",
+      "currency": "currency",
+      "merchantId": "merchantId",
+      "merchantName": "merchantName"
+    },
+    "Adyen.Configuration.NOLocalAccountIdentification.TypeValue": {
+      "noLocal": "noLocal"
+    },
+    "Adyen.Configuration.NZLocalAccountIdentification.TypeValue": {
+      "nzLocal": "nzLocal"
+    },
+    "Adyen.Configuration.NetworkToken.Status": {
+      "active": "active",
+      "closed": "closed",
+      "inactive": "inactive",
+      "suspended": "suspended"
+    },
+    "Adyen.Configuration.NumberAndBicAccountIdentification.TypeValue": {
+      "numberAndBic": "numberAndBic"
+    },
+    "Adyen.Configuration.PLLocalAccountIdentification.TypeValue": {
+      "plLocal": "plLocal"
+    },
+    "Adyen.Configuration.PaymentInstrument.Status": {
+      "active": "active",
+      "closed": "closed",
+      "inactive": "inactive",
+      "suspended": "suspended"
+    },
+    "Adyen.Configuration.PaymentInstrument.StatusReason": {
+      "accountClosure": "accountClosure",
+      "damaged": "damaged",
+      "endOfLife": "endOfLife",
+      "expired": "expired",
+      "lost": "lost",
+      "other": "other",
+      "stolen": "stolen",
+      "suspectedFraud": "suspectedFraud",
+      "transactionRule": "transactionRule"
+    },
+    "Adyen.Configuration.PaymentInstrument.TypeValue": {
+      "bankAccount": "bankAccount",
+      "card": "card"
+    },
+    "Adyen.Configuration.PaymentInstrumentRequirement.PaymentInstrumentType": {
+      "BankAccount": "bankAccount",
+      "Card": "card"
+    },
+    "Adyen.Configuration.PaymentInstrumentRequirement.TypeValue": {
+      "paymentInstrumentRequirement": "paymentInstrumentRequirement"
+    },
+    "Adyen.Configuration.PayoutScheduleExecution.Result": {
+      "failed": "failed",
+      "succeeded": "succeeded"
+    },
+    "Adyen.Configuration.PayoutSweepExecution.Result": {
+      "failed": "failed",
+      "succeeded": "succeeded"
+    },
+    "Adyen.Configuration.Phone.TypeValue": {
+      "landline": "landline",
+      "mobile": "mobile"
+    },
+    "Adyen.Configuration.PhoneNumber.PhoneType": {
+      "Fax": "fax",
+      "Landline": "landline",
+      "Mobile": "mobile",
+      "SIP": "sip"
+    },
+    "Adyen.Configuration.PinChangeResponse.Status": {
+      "completed": "completed",
+      "pending": "pending",
+      "unavailable": "unavailable"
+    },
+    "Adyen.Configuration.ProcessingTypesRestriction.Value": {
+      "atmWithdraw": "atmWithdraw",
+      "balanceInquiry": "balanceInquiry",
+      "ecommerce": "ecommerce",
+      "moto": "moto",
+      "pos": "pos",
+      "recurring": "recurring",
+      "token": "token",
+      "unknown": "unknown"
+    },
+    "Adyen.Configuration.RecurringTopUp.Status": {
+      "active": "active",
+      "inactive": "inactive"
+    },
+    "Adyen.Configuration.SELocalAccountIdentification.TypeValue": {
+      "seLocal": "seLocal"
+    },
+    "Adyen.Configuration.SGLocalAccountIdentification.TypeValue": {
+      "sgLocal": "sgLocal"
+    },
+    "Adyen.Configuration.ScaDevice.TypeValue": {
+      "android": "android",
+      "browser": "browser",
+      "ios": "ios"
+    },
+    "Adyen.Configuration.ScaEntity.TypeValue": {
+      "accountHolder": "accountHolder",
+      "legalEntity": "legalEntity",
+      "paymentInstrument": "paymentInstrument"
+    },
+    "Adyen.Configuration.ScaInformation.Exemption": {
+      "alreadyPerformed": "alreadyPerformed",
+      "initialLimit": "initialLimit",
+      "lowerLimit": "lowerLimit",
+      "notRegulated": "notRegulated",
+      "setByPlatform": "setByPlatform"
+    },
+    "Adyen.Configuration.ScaInformation.Status": {
+      "notPerformed": "notPerformed",
+      "pending": "pending",
+      "performed": "performed"
+    },
+    "Adyen.Configuration.Schedule.TypeValue": {
+      "monthly": "monthly",
+      "weekdays": "weekdays",
+      "weekly": "weekly"
+    },
+    "Adyen.Configuration.ScheduleUpdate.TypeValue": {
+      "monthly": "monthly",
+      "weekdays": "weekdays",
+      "weekly": "weekly"
+    },
+    "Adyen.Configuration.SourceAccountTypesRestriction.Value": {
+      "balanceAccount": "balanceAccount",
+      "businessAccount": "businessAccount"
+    },
+    "Adyen.Configuration.StringMatch.Operation": {
+      "contains": "contains",
+      "endsWith": "endsWith",
+      "isEqualTo": "isEqualTo",
+      "startsWith": "startsWith"
+    },
+    "Adyen.Configuration.SweepConfigurationV2.Category": {
+      "bank": "bank",
+      "internal": "internal",
+      "platformPayment": "platformPayment"
+    },
+    "Adyen.Configuration.SweepConfigurationV2.Priorities": {
+      "crossBorder": "crossBorder",
+      "fast": "fast",
+      "instant": "instant",
+      "internal": "internal",
+      "regular": "regular",
+      "wire": "wire"
+    },
+    "Adyen.Configuration.SweepConfigurationV2.Reason": {
+      "accountHierarchyNotActive": "accountHierarchyNotActive",
+      "amountLimitExceeded": "amountLimitExceeded",
+      "approved": "approved",
+      "counterpartyAccountBlocked": "counterpartyAccountBlocked",
+      "counterpartyAccountClosed": "counterpartyAccountClosed",
+      "counterpartyAccountNotFound": "counterpartyAccountNotFound",
+      "counterpartyAddressRequired": "counterpartyAddressRequired",
+      "counterpartyBankTimedOut": "counterpartyBankTimedOut",
+      "counterpartyBankUnavailable": "counterpartyBankUnavailable",
+      "directDebitNotSupported": "directDebitNotSupported",
+      "error": "error",
+      "notEnoughBalance": "notEnoughBalance",
+      "refusedByCounterpartyBank": "refusedByCounterpartyBank",
+      "routeNotFound": "routeNotFound",
+      "transferInstrumentDoesNotExist": "transferInstrumentDoesNotExist",
+      "unknown": "unknown"
+    },
+    "Adyen.Configuration.SweepConfigurationV2.Status": {
+      "active": "active",
+      "inactive": "inactive"
+    },
+    "Adyen.Configuration.SweepConfigurationV2.TypeValue": {
+      "pull": "pull",
+      "push": "push"
+    },
+    "Adyen.Configuration.SweepSchedule.TypeValue": {
+      "balance": "balance",
+      "cron": "cron",
+      "daily": "daily",
+      "monthly": "monthly",
+      "weekly": "weekly"
+    },
+    "Adyen.Configuration.Target.TypeValue": {
+      "accountHolder": "accountHolder",
+      "balanceAccount": "balanceAccount",
+      "balancePlatform": "balancePlatform"
+    },
+    "Adyen.Configuration.TargetUpdate.TypeValue": {
+      "accountHolder": "accountHolder",
+      "balanceAccount": "balanceAccount",
+      "balancePlatform": "balancePlatform"
+    },
+    "Adyen.Configuration.TransactionRule.OutcomeType": {
+      "enforceSCA": "enforceSca",
+      "hardBlock": "hardBlock",
+      "scoreBased": "scoreBased",
+      "timedBlock": "timedBlock"
+    },
+    "Adyen.Configuration.TransactionRule.Purpose": {
+      "compliance": "compliance",
+      "fraud": "fraud",
+      "internalPolicy": "internalPolicy",
+      "policy": "policy",
+      "system": "system"
+    },
+    "Adyen.Configuration.TransactionRule.RequestType": {
+      "authentication": "authentication",
+      "authorization": "authorization",
+      "bankTransfer": "bankTransfer",
+      "tokenization": "tokenization"
+    },
+    "Adyen.Configuration.TransactionRule.Status": {
+      "active": "active",
+      "inactive": "inactive"
+    },
+    "Adyen.Configuration.TransactionRule.TypeValue": {
+      "allowList": "allowList",
+      "blockList": "blockList",
+      "bypass": "bypass",
+      "limitUsage": "limitUsage",
+      "maxUsage": "maxUsage",
+      "velocity": "velocity"
+    },
+    "Adyen.Configuration.TransactionRuleInterval.DayOfWeek": {
+      "friday": "friday",
+      "monday": "monday",
+      "saturday": "saturday",
+      "sunday": "sunday",
+      "thursday": "thursday",
+      "tuesday": "tuesday",
+      "wednesday": "wednesday"
+    },
+    "Adyen.Configuration.TransactionRuleInterval.TypeValue": {
+      "daily": "daily",
+      "lifetime": "lifetime",
+      "monthly": "monthly",
+      "perTransaction": "perTransaction",
+      "rolling": "rolling",
+      "sliding": "sliding",
+      "weekly": "weekly"
+    },
+    "Adyen.Configuration.TransferLimit.LimitStatus": {
+      "active": "active",
+      "inactive": "inactive",
+      "pendingSCA": "pendingSca",
+      "scheduled": "scheduled"
+    },
+    "Adyen.Configuration.TransferLimit.Scope": {
+      "perDay": "perDay",
+      "perTransaction": "perTransaction"
+    },
+    "Adyen.Configuration.TransferLimit.TransferType": {
+      "all": "all",
+      "instant": "instant"
+    },
+    "Adyen.Configuration.TransferRoute.Category": {
+      "bank": "bank",
+      "card": "card",
+      "grants": "grants",
+      "interest": "interest",
+      "internal": "internal",
+      "issuedCard": "issuedCard",
+      "migration": "migration",
+      "platformPayment": "platformPayment",
+      "topUp": "topUp",
+      "upgrade": "upgrade"
+    },
+    "Adyen.Configuration.TransferRoute.Priority": {
+      "crossBorder": "crossBorder",
+      "fast": "fast",
+      "instant": "instant",
+      "internal": "internal",
+      "regular": "regular",
+      "wire": "wire"
+    },
+    "Adyen.Configuration.TransferRoute.Requirements": {
+      "AdditionalBankIdentificationRequirement": "additionalBankIdentificationRequirement",
+      "AddressRequirement": "addressRequirement",
+      "AmountMinMaxRequirement": "amountMinMaxRequirement",
+      "AmountNonZeroDecimalsRequirement": "amountNonZeroDecimalsRequirement",
+      "BankAccountIdentificationTypeRequirement": "bankAccountIdentificationTypeRequirement",
+      "IbanAccountIdentificationRequirement": "ibanAccountIdentificationRequirement",
+      "PaymentInstrumentRequirement": "paymentInstrumentRequirement",
+      "USInstantPayoutAddressRequirement": "usInstantPayoutAddressRequirement",
+      "USInternationalAchAddressRequirement": "usInternationalAchAddressRequirement",
+      "USInternationalAchPriorityRequirement": "usInternationalAchPriorityRequirement"
+    },
+    "Adyen.Configuration.UKLocalAccountIdentification.TypeValue": {
+      "ukLocal": "ukLocal"
+    },
+    "Adyen.Configuration.USInstantPayoutAddressRequirement.TypeValue": {
+      "usInstantPayoutAddressRequirement": "usInstantPayoutAddressRequirement"
+    },
+    "Adyen.Configuration.USInternationalAchAddressRequirement.TypeValue": {
+      "usInternationalAchAddressRequirement": "usInternationalAchAddressRequirement"
+    },
+    "Adyen.Configuration.USInternationalAchPriorityRequirement.TypeValue": {
+      "usInternationalAchPriorityRequirement": "usInternationalAchPriorityRequirement"
+    },
+    "Adyen.Configuration.USLocalAccountIdentification.AccountType": {
+      "checking": "checking",
+      "savings": "savings"
+    },
+    "Adyen.Configuration.USLocalAccountIdentification.TypeValue": {
+      "usLocal": "usLocal"
+    },
+    "Adyen.Configuration.UpdatePaymentInstrument.Status": {
+      "active": "active",
+      "closed": "closed",
+      "inactive": "inactive",
+      "suspended": "suspended"
+    },
+    "Adyen.Configuration.UpdatePaymentInstrument.StatusReason": {
+      "accountClosure": "accountClosure",
+      "damaged": "damaged",
+      "endOfLife": "endOfLife",
+      "expired": "expired",
+      "lost": "lost",
+      "other": "other",
+      "stolen": "stolen",
+      "suspectedFraud": "suspectedFraud",
+      "transactionRule": "transactionRule"
+    },
+    "Adyen.Configuration.UpdatePaymentInstrument.TypeValue": {
+      "bankAccount": "bankAccount",
+      "card": "card"
+    },
+    "Adyen.Configuration.VerificationDeadline.Capabilities": {
+      "acceptExternalFunding": "acceptExternalFunding",
+      "acceptPspFunding": "acceptPspFunding",
+      "acceptTransactionInRestrictedCountries": "acceptTransactionInRestrictedCountries",
+      "acceptTransactionInRestrictedCountriesCommercial": "acceptTransactionInRestrictedCountriesCommercial",
+      "acceptTransactionInRestrictedCountriesConsumer": "acceptTransactionInRestrictedCountriesConsumer",
+      "acceptTransactionInRestrictedIndustries": "acceptTransactionInRestrictedIndustries",
+      "acceptTransactionInRestrictedIndustriesCommercial": "acceptTransactionInRestrictedIndustriesCommercial",
+      "acceptTransactionInRestrictedIndustriesConsumer": "acceptTransactionInRestrictedIndustriesConsumer",
+      "acquiring": "acquiring",
+      "atmWithdrawal": "atmWithdrawal",
+      "atmWithdrawalCommercial": "atmWithdrawalCommercial",
+      "atmWithdrawalConsumer": "atmWithdrawalConsumer",
+      "atmWithdrawalInRestrictedCountries": "atmWithdrawalInRestrictedCountries",
+      "atmWithdrawalInRestrictedCountriesCommercial": "atmWithdrawalInRestrictedCountriesCommercial",
+      "atmWithdrawalInRestrictedCountriesConsumer": "atmWithdrawalInRestrictedCountriesConsumer",
+      "authorisedPaymentInstrumentUser": "authorisedPaymentInstrumentUser",
+      "getGrantOffers": "getGrantOffers",
+      "issueBankAccount": "issueBankAccount",
+      "issueCard": "issueCard",
+      "issueCardCommercial": "issueCardCommercial",
+      "issueCardConsumer": "issueCardConsumer",
+      "issueChargeCard": "issueChargeCard",
+      "issueChargeCardCommercial": "issueChargeCardCommercial",
+      "issueCreditLimit": "issueCreditLimit",
+      "localAcceptance": "localAcceptance",
+      "payout": "payout",
+      "payoutToTransferInstrument": "payoutToTransferInstrument",
+      "processing": "processing",
+      "receiveFromBalanceAccount": "receiveFromBalanceAccount",
+      "receiveFromPlatformPayments": "receiveFromPlatformPayments",
+      "receiveFromThirdParty": "receiveFromThirdParty",
+      "receiveFromTransferInstrument": "receiveFromTransferInstrument",
+      "receiveGrants": "receiveGrants",
+      "receivePayments": "receivePayments",
+      "sendToBalanceAccount": "sendToBalanceAccount",
+      "sendToThirdParty": "sendToThirdParty",
+      "sendToTransferInstrument": "sendToTransferInstrument",
+      "thirdPartyFunding": "thirdPartyFunding",
+      "useCard": "useCard",
+      "useCardCommercial": "useCardCommercial",
+      "useCardConsumer": "useCardConsumer",
+      "useCardInRestrictedCountries": "useCardInRestrictedCountries",
+      "useCardInRestrictedCountriesCommercial": "useCardInRestrictedCountriesCommercial",
+      "useCardInRestrictedCountriesConsumer": "useCardInRestrictedCountriesConsumer",
+      "useCardInRestrictedIndustries": "useCardInRestrictedIndustries",
+      "useCardInRestrictedIndustriesCommercial": "useCardInRestrictedIndustriesCommercial",
+      "useCardInRestrictedIndustriesConsumer": "useCardInRestrictedIndustriesConsumer",
+      "useChargeCard": "useChargeCard",
+      "useChargeCardCommercial": "useChargeCardCommercial",
+      "withdrawFromAtm": "withdrawFromAtm",
+      "withdrawFromAtmCommercial": "withdrawFromAtmCommercial",
+      "withdrawFromAtmConsumer": "withdrawFromAtmConsumer",
+      "withdrawFromAtmInRestrictedCountries": "withdrawFromAtmInRestrictedCountries",
+      "withdrawFromAtmInRestrictedCountriesCommercial": "withdrawFromAtmInRestrictedCountriesCommercial",
+      "withdrawFromAtmInRestrictedCountriesConsumer": "withdrawFromAtmInRestrictedCountriesConsumer"
+    },
+    "Adyen.Configuration.VerificationError.Capabilities": {
+      "acceptExternalFunding": "acceptExternalFunding",
+      "acceptPspFunding": "acceptPspFunding",
+      "acceptTransactionInRestrictedCountries": "acceptTransactionInRestrictedCountries",
+      "acceptTransactionInRestrictedCountriesCommercial": "acceptTransactionInRestrictedCountriesCommercial",
+      "acceptTransactionInRestrictedCountriesConsumer": "acceptTransactionInRestrictedCountriesConsumer",
+      "acceptTransactionInRestrictedIndustries": "acceptTransactionInRestrictedIndustries",
+      "acceptTransactionInRestrictedIndustriesCommercial": "acceptTransactionInRestrictedIndustriesCommercial",
+      "acceptTransactionInRestrictedIndustriesConsumer": "acceptTransactionInRestrictedIndustriesConsumer",
+      "acquiring": "acquiring",
+      "atmWithdrawal": "atmWithdrawal",
+      "atmWithdrawalCommercial": "atmWithdrawalCommercial",
+      "atmWithdrawalConsumer": "atmWithdrawalConsumer",
+      "atmWithdrawalInRestrictedCountries": "atmWithdrawalInRestrictedCountries",
+      "atmWithdrawalInRestrictedCountriesCommercial": "atmWithdrawalInRestrictedCountriesCommercial",
+      "atmWithdrawalInRestrictedCountriesConsumer": "atmWithdrawalInRestrictedCountriesConsumer",
+      "authorisedPaymentInstrumentUser": "authorisedPaymentInstrumentUser",
+      "getGrantOffers": "getGrantOffers",
+      "issueBankAccount": "issueBankAccount",
+      "issueCard": "issueCard",
+      "issueCardCommercial": "issueCardCommercial",
+      "issueCardConsumer": "issueCardConsumer",
+      "issueChargeCard": "issueChargeCard",
+      "issueChargeCardCommercial": "issueChargeCardCommercial",
+      "issueCreditLimit": "issueCreditLimit",
+      "localAcceptance": "localAcceptance",
+      "payout": "payout",
+      "payoutToTransferInstrument": "payoutToTransferInstrument",
+      "processing": "processing",
+      "receiveFromBalanceAccount": "receiveFromBalanceAccount",
+      "receiveFromPlatformPayments": "receiveFromPlatformPayments",
+      "receiveFromThirdParty": "receiveFromThirdParty",
+      "receiveFromTransferInstrument": "receiveFromTransferInstrument",
+      "receiveGrants": "receiveGrants",
+      "receivePayments": "receivePayments",
+      "sendToBalanceAccount": "sendToBalanceAccount",
+      "sendToThirdParty": "sendToThirdParty",
+      "sendToTransferInstrument": "sendToTransferInstrument",
+      "thirdPartyFunding": "thirdPartyFunding",
+      "useCard": "useCard",
+      "useCardCommercial": "useCardCommercial",
+      "useCardConsumer": "useCardConsumer",
+      "useCardInRestrictedCountries": "useCardInRestrictedCountries",
+      "useCardInRestrictedCountriesCommercial": "useCardInRestrictedCountriesCommercial",
+      "useCardInRestrictedCountriesConsumer": "useCardInRestrictedCountriesConsumer",
+      "useCardInRestrictedIndustries": "useCardInRestrictedIndustries",
+      "useCardInRestrictedIndustriesCommercial": "useCardInRestrictedIndustriesCommercial",
+      "useCardInRestrictedIndustriesConsumer": "useCardInRestrictedIndustriesConsumer",
+      "useChargeCard": "useChargeCard",
+      "useChargeCardCommercial": "useChargeCardCommercial",
+      "withdrawFromAtm": "withdrawFromAtm",
+      "withdrawFromAtmCommercial": "withdrawFromAtmCommercial",
+      "withdrawFromAtmConsumer": "withdrawFromAtmConsumer",
+      "withdrawFromAtmInRestrictedCountries": "withdrawFromAtmInRestrictedCountries",
+      "withdrawFromAtmInRestrictedCountriesCommercial": "withdrawFromAtmInRestrictedCountriesCommercial",
+      "withdrawFromAtmInRestrictedCountriesConsumer": "withdrawFromAtmInRestrictedCountriesConsumer"
+    },
+    "Adyen.Configuration.VerificationError.TypeValue": {
+      "dataMissing": "dataMissing",
+      "dataReview": "dataReview",
+      "invalidInput": "invalidInput",
+      "pendingStatus": "pendingStatus"
+    },
+    "Adyen.Configuration.VerificationErrorRecursive.Capabilities": {
+      "acceptExternalFunding": "acceptExternalFunding",
+      "acceptPspFunding": "acceptPspFunding",
+      "acceptTransactionInRestrictedCountries": "acceptTransactionInRestrictedCountries",
+      "acceptTransactionInRestrictedCountriesCommercial": "acceptTransactionInRestrictedCountriesCommercial",
+      "acceptTransactionInRestrictedCountriesConsumer": "acceptTransactionInRestrictedCountriesConsumer",
+      "acceptTransactionInRestrictedIndustries": "acceptTransactionInRestrictedIndustries",
+      "acceptTransactionInRestrictedIndustriesCommercial": "acceptTransactionInRestrictedIndustriesCommercial",
+      "acceptTransactionInRestrictedIndustriesConsumer": "acceptTransactionInRestrictedIndustriesConsumer",
+      "acquiring": "acquiring",
+      "atmWithdrawal": "atmWithdrawal",
+      "atmWithdrawalCommercial": "atmWithdrawalCommercial",
+      "atmWithdrawalConsumer": "atmWithdrawalConsumer",
+      "atmWithdrawalInRestrictedCountries": "atmWithdrawalInRestrictedCountries",
+      "atmWithdrawalInRestrictedCountriesCommercial": "atmWithdrawalInRestrictedCountriesCommercial",
+      "atmWithdrawalInRestrictedCountriesConsumer": "atmWithdrawalInRestrictedCountriesConsumer",
+      "authorisedPaymentInstrumentUser": "authorisedPaymentInstrumentUser",
+      "getGrantOffers": "getGrantOffers",
+      "issueBankAccount": "issueBankAccount",
+      "issueCard": "issueCard",
+      "issueCardCommercial": "issueCardCommercial",
+      "issueCardConsumer": "issueCardConsumer",
+      "issueChargeCard": "issueChargeCard",
+      "issueChargeCardCommercial": "issueChargeCardCommercial",
+      "issueCreditLimit": "issueCreditLimit",
+      "localAcceptance": "localAcceptance",
+      "payout": "payout",
+      "payoutToTransferInstrument": "payoutToTransferInstrument",
+      "processing": "processing",
+      "receiveFromBalanceAccount": "receiveFromBalanceAccount",
+      "receiveFromPlatformPayments": "receiveFromPlatformPayments",
+      "receiveFromThirdParty": "receiveFromThirdParty",
+      "receiveFromTransferInstrument": "receiveFromTransferInstrument",
+      "receiveGrants": "receiveGrants",
+      "receivePayments": "receivePayments",
+      "sendToBalanceAccount": "sendToBalanceAccount",
+      "sendToThirdParty": "sendToThirdParty",
+      "sendToTransferInstrument": "sendToTransferInstrument",
+      "thirdPartyFunding": "thirdPartyFunding",
+      "useCard": "useCard",
+      "useCardCommercial": "useCardCommercial",
+      "useCardConsumer": "useCardConsumer",
+      "useCardInRestrictedCountries": "useCardInRestrictedCountries",
+      "useCardInRestrictedCountriesCommercial": "useCardInRestrictedCountriesCommercial",
+      "useCardInRestrictedCountriesConsumer": "useCardInRestrictedCountriesConsumer",
+      "useCardInRestrictedIndustries": "useCardInRestrictedIndustries",
+      "useCardInRestrictedIndustriesCommercial": "useCardInRestrictedIndustriesCommercial",
+      "useCardInRestrictedIndustriesConsumer": "useCardInRestrictedIndustriesConsumer",
+      "useChargeCard": "useChargeCard",
+      "useChargeCardCommercial": "useChargeCardCommercial",
+      "withdrawFromAtm": "withdrawFromAtm",
+      "withdrawFromAtmCommercial": "withdrawFromAtmCommercial",
+      "withdrawFromAtmConsumer": "withdrawFromAtmConsumer",
+      "withdrawFromAtmInRestrictedCountries": "withdrawFromAtmInRestrictedCountries",
+      "withdrawFromAtmInRestrictedCountriesCommercial": "withdrawFromAtmInRestrictedCountriesCommercial",
+      "withdrawFromAtmInRestrictedCountriesConsumer": "withdrawFromAtmInRestrictedCountriesConsumer"
+    },
+    "Adyen.Configuration.VerificationErrorRecursive.TypeValue": {
+      "dataMissing": "dataMissing",
+      "dataReview": "dataReview",
+      "invalidInput": "invalidInput",
+      "pendingStatus": "pendingStatus"
+    },
+    "Adyen.Configuration.WalletProviderDeviceType.Value": {
+      "CARD": "card",
+      "MOBILE_PHONE": "mobilePhone",
+      "OTHER": "other",
+      "PC": "pc",
+      "TABLET_OR_EREADER": "tabletOrEreader",
+      "UNKNOWN": "unknown",
+      "WATCH_OR_WRISTBAND": "watchOrWristband",
+      "WEARABLE": "wearable"
+    }
+  },
+  "nested": [
+    "Adyen.Configuration.API.AccountHolders.BalanceAccounts.Request.ListQuery",
+    "Adyen.Configuration.API.AccountHolders.Request.Create",
+    "Adyen.Configuration.API.AccountHolders.Request.Update",
+    "Adyen.Configuration.API.AccountHolders.Request.Update.Status",
+    "Adyen.Configuration.API.AccountHolders.TaxFormSummary.Request.GetQuery",
+    "Adyen.Configuration.API.AccountHolders.TaxForms.Request.GetQuery",
+    "Adyen.Configuration.API.AccountHolders.TaxForms.Request.GetQuery.FormType",
+    "Adyen.Configuration.API.BalanceAccounts.PaymentInstruments.Request.ListQuery",
+    "Adyen.Configuration.API.BalanceAccounts.PayoutSchedules.Executions.Request.ListQuery",
+    "Adyen.Configuration.API.BalanceAccounts.PayoutSchedules.Request.Create",
+    "Adyen.Configuration.API.BalanceAccounts.PayoutSchedules.Request.Create.Frequency",
+    "Adyen.Configuration.API.BalanceAccounts.PayoutSchedules.Request.ListQuery",
+    "Adyen.Configuration.API.BalanceAccounts.PayoutSchedules.Request.Update",
+    "Adyen.Configuration.API.BalanceAccounts.PayoutSchedules.Request.Update.Frequency",
+    "Adyen.Configuration.API.BalanceAccounts.RecurringTopUps.Request.Create",
+    "Adyen.Configuration.API.BalanceAccounts.RecurringTopUps.Request.Create.Status",
+    "Adyen.Configuration.API.BalanceAccounts.RecurringTopUps.Request.ListQuery",
+    "Adyen.Configuration.API.BalanceAccounts.RecurringTopUps.Request.Update",
+    "Adyen.Configuration.API.BalanceAccounts.RecurringTopUps.Request.Update.Status",
+    "Adyen.Configuration.API.BalanceAccounts.Request.Create",
+    "Adyen.Configuration.API.BalanceAccounts.Request.Update",
+    "Adyen.Configuration.API.BalanceAccounts.Request.Update.Status",
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Executions.Request.ListQuery",
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Create",
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Create.Category",
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Create.Priorities",
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Create.Reason",
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Create.Status",
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Create.TypeValue",
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.ListQuery",
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Update",
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Update.Category",
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Update.Priorities",
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Update.Reason",
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Update.Status",
+    "Adyen.Configuration.API.BalanceAccounts.Sweeps.Request.Update.TypeValue",
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Approve.RequestValues.CallAsFunction",
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Approve.RequestValues.CallAsFunctionHeaders",
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Approve.RequestValues.CallAsFunctionHeaders.Values",
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Current.Request.ListQuery",
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Current.Request.ListQuery.Scope",
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Current.Request.ListQuery.TransferType",
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Request.Create",
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Request.Create.Scope",
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Request.Create.TransferType",
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Request.CreateHeaders",
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Request.CreateHeaders.Values",
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Request.ListQuery",
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Request.ListQuery.Scope",
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Request.ListQuery.Status",
+    "Adyen.Configuration.API.BalanceAccounts.TransferLimits.Request.ListQuery.TransferType",
+    "Adyen.Configuration.API.BalancePlatforms.AccountHolders.Request.ListQuery",
+    "Adyen.Configuration.API.BalancePlatforms.PayoutSchedules.Request.ListQuery",
+    "Adyen.Configuration.API.BalancePlatforms.TransferLimits.Request.Create",
+    "Adyen.Configuration.API.BalancePlatforms.TransferLimits.Request.Create.Scope",
+    "Adyen.Configuration.API.BalancePlatforms.TransferLimits.Request.Create.TransferType",
+    "Adyen.Configuration.API.BalancePlatforms.TransferLimits.Request.ListQuery",
+    "Adyen.Configuration.API.BalancePlatforms.TransferLimits.Request.ListQuery.Scope",
+    "Adyen.Configuration.API.BalancePlatforms.TransferLimits.Request.ListQuery.Status",
+    "Adyen.Configuration.API.BalancePlatforms.TransferLimits.Request.ListQuery.TransferType",
+    "Adyen.Configuration.API.BalancePlatforms.Webhooks.Settings.Request.Create",
+    "Adyen.Configuration.API.BalancePlatforms.Webhooks.Settings.Request.Create.Status",
+    "Adyen.Configuration.API.BalancePlatforms.Webhooks.Settings.Request.Create.TypeValue",
+    "Adyen.Configuration.API.BalancePlatforms.Webhooks.Settings.Request.Update",
+    "Adyen.Configuration.API.BalancePlatforms.Webhooks.Settings.Request.Update.Status",
+    "Adyen.Configuration.API.Cardorders.Items.Request.ListQuery",
+    "Adyen.Configuration.API.Cardorders.Request.ListQuery",
+    "Adyen.Configuration.API.GrantOffers.Request.ListQuery",
+    "Adyen.Configuration.API.Mandates.Request.ListQuery",
+    "Adyen.Configuration.API.Mandates.Request.Update",
+    "Adyen.Configuration.API.NetworkTokens.Request.Update",
+    "Adyen.Configuration.API.NetworkTokens.Request.Update.Status",
+    "Adyen.Configuration.API.PaymentInstrumentGroups.Request.Create",
+    "Adyen.Configuration.API.PaymentInstruments.AuthorisedCardUsers.Request.Create",
+    "Adyen.Configuration.API.PaymentInstruments.AuthorisedCardUsers.Request.Update",
+    "Adyen.Configuration.API.PaymentInstruments.NetworkTokenActivationData.Request.Create",
+    "Adyen.Configuration.API.PaymentInstruments.Request.Create",
+    "Adyen.Configuration.API.PaymentInstruments.Request.Create.Status",
+    "Adyen.Configuration.API.PaymentInstruments.Request.Create.StatusReason",
+    "Adyen.Configuration.API.PaymentInstruments.Request.Create.TypeValue",
+    "Adyen.Configuration.API.PaymentInstruments.Request.Update",
+    "Adyen.Configuration.API.PaymentInstruments.Request.Update.Status",
+    "Adyen.Configuration.API.PaymentInstruments.Request.Update.StatusReason",
+    "Adyen.Configuration.API.PaymentInstruments.Reveal.RequestValues.CallAsFunction",
+    "Adyen.Configuration.API.Pins.Change.RequestValues.CallAsFunction",
+    "Adyen.Configuration.API.Pins.Reveal.RequestValues.CallAsFunction",
+    "Adyen.Configuration.API.PublicKey.Request.GetQuery",
+    "Adyen.Configuration.API.RegisteredDevices.Associations.Request.Create",
+    "Adyen.Configuration.API.RegisteredDevices.Associations.Request.Create.TypeValue",
+    "Adyen.Configuration.API.RegisteredDevices.Associations.Request.Update",
+    "Adyen.Configuration.API.RegisteredDevices.Associations.Request.Update.TypeValue",
+    "Adyen.Configuration.API.RegisteredDevices.Request.Create",
+    "Adyen.Configuration.API.RegisteredDevices.Request.DeleteQuery",
+    "Adyen.Configuration.API.RegisteredDevices.Request.ListQuery",
+    "Adyen.Configuration.API.RegisteredDevices.Request.Update",
+    "Adyen.Configuration.API.ScaAssociations.Request.Delete",
+    "Adyen.Configuration.API.ScaAssociations.Request.Delete.EntityType",
+    "Adyen.Configuration.API.ScaAssociations.Request.DeleteHeaders",
+    "Adyen.Configuration.API.ScaAssociations.Request.DeleteHeaders.Values",
+    "Adyen.Configuration.API.ScaAssociations.Request.ListQuery",
+    "Adyen.Configuration.API.ScaAssociations.Request.ListQuery.EntityType",
+    "Adyen.Configuration.API.ScaAssociations.Request.Update",
+    "Adyen.Configuration.API.ScaAssociations.Request.Update.EntityType",
+    "Adyen.Configuration.API.ScaAssociations.Request.Update.Status",
+    "Adyen.Configuration.API.ScaAssociations.Request.UpdateHeaders",
+    "Adyen.Configuration.API.ScaAssociations.Request.UpdateHeaders.Values",
+    "Adyen.Configuration.API.ScaDevices.Request.Create",
+    "Adyen.Configuration.API.ScaDevices.Request.CreateScaAssociation",
+    "Adyen.Configuration.API.ScaDevices.Request.Update",
+    "Adyen.Configuration.API.TransactionRules.Request.Create",
+    "Adyen.Configuration.API.TransactionRules.Request.Create.OutcomeType",
+    "Adyen.Configuration.API.TransactionRules.Request.Create.Purpose",
+    "Adyen.Configuration.API.TransactionRules.Request.Create.RequestType",
+    "Adyen.Configuration.API.TransactionRules.Request.Create.Status",
+    "Adyen.Configuration.API.TransactionRules.Request.Create.TypeValue",
+    "Adyen.Configuration.API.TransactionRules.Request.Update",
+    "Adyen.Configuration.API.TransactionRules.Request.Update.OutcomeType",
+    "Adyen.Configuration.API.TransactionRules.Request.Update.Purpose",
+    "Adyen.Configuration.API.TransactionRules.Request.Update.RequestType",
+    "Adyen.Configuration.API.TransactionRules.Request.Update.Status",
+    "Adyen.Configuration.API.TransactionRules.Request.Update.TypeValue",
+    "Adyen.Configuration.API.TransferRoutes.Calculate.RequestValues.CallAsFunction",
+    "Adyen.Configuration.API.TransferRoutes.Calculate.RequestValues.CallAsFunction.Category",
+    "Adyen.Configuration.API.TransferRoutes.Calculate.RequestValues.CallAsFunction.Priorities",
+    "Adyen.Configuration.API.ValidateBankAccountIdentification.RequestValues.CallAsFunction",
+    "Adyen.Configuration.API.ValidateBankAccountIdentification.RequestValues.CallAsFunction.AccountIdentification",
+    "Adyen.Configuration.AULocalAccountIdentification.TypeValue",
+    "Adyen.Configuration.AccountHolder.Status",
+    "Adyen.Configuration.AccountHolderCapability.AllowedLevel",
+    "Adyen.Configuration.AccountHolderCapability.RequestedLevel",
+    "Adyen.Configuration.AccountHolderCapability.VerificationStatus",
+    "Adyen.Configuration.AccountSupportingEntityCapability.AllowedLevel",
+    "Adyen.Configuration.AccountSupportingEntityCapability.RequestedLevel",
+    "Adyen.Configuration.AccountSupportingEntityCapability.VerificationStatus",
+    "Adyen.Configuration.AdditionalBankIdentification.TypeValue",
+    "Adyen.Configuration.AdditionalBankIdentificationRequirement.AdditionalBankIdentificationType",
+    "Adyen.Configuration.AdditionalBankIdentificationRequirement.TypeValue",
+    "Adyen.Configuration.AddressRequirement.RequiredAddressFields",
+    "Adyen.Configuration.AddressRequirement.TypeValue",
+    "Adyen.Configuration.AmountMinMaxRequirement.TypeValue",
+    "Adyen.Configuration.AmountNonZeroDecimalsRequirement.TypeValue",
+    "Adyen.Configuration.Association.EntityType",
+    "Adyen.Configuration.Association.Status",
+    "Adyen.Configuration.AssociationFinaliseResponse.TypeValue",
+    "Adyen.Configuration.AssociationListing.EntityType",
+    "Adyen.Configuration.AssociationListing.ScaDeviceType",
+    "Adyen.Configuration.AssociationListing.Status",
+    "Adyen.Configuration.BRLocalAccountIdentification.TypeValue",
+    "Adyen.Configuration.BalanceAccount.Status",
+    "Adyen.Configuration.BalanceAccountBase.Status",
+    "Adyen.Configuration.BalanceWebhookSetting.TypeValue",
+    "Adyen.Configuration.BankAccount.AccountIdentification",
+    "Adyen.Configuration.BankAccountIdentificationTypeRequirement.BankAccountIdentificationTypes",
+    "Adyen.Configuration.BankAccountIdentificationTypeRequirement.TypeValue",
+    "Adyen.Configuration.BankAccountModel.FormFactor",
+    "Adyen.Configuration.BankIdentification.IdentificationType",
+    "Adyen.Configuration.CALocalAccountIdentification.AccountType",
+    "Adyen.Configuration.CALocalAccountIdentification.TypeValue",
+    "Adyen.Configuration.CZLocalAccountIdentification.TypeValue",
+    "Adyen.Configuration.CapabilityProblemEntity.TypeValue",
+    "Adyen.Configuration.CapabilityProblemEntityRecursive.TypeValue",
+    "Adyen.Configuration.CapabilitySettings.FundingSource",
+    "Adyen.Configuration.CapabilitySettings.Interval",
+    "Adyen.Configuration.Card.FormFactor",
+    "Adyen.Configuration.CardInfo.FormFactor",
+    "Adyen.Configuration.CardOrder.Status",
+    "Adyen.Configuration.CardOrderItemDeliveryStatus.Status",
+    "Adyen.Configuration.Condition.BalanceType",
+    "Adyen.Configuration.Condition.ConditionType",
+    "Adyen.Configuration.CounterpartyTypesRestriction.Value",
+    "Adyen.Configuration.CreateScaInformation.Exemption",
+    "Adyen.Configuration.DKLocalAccountIdentification.TypeValue",
+    "Adyen.Configuration.DayOfWeekRestriction.Value",
+    "Adyen.Configuration.Device.TypeValue",
+    "Adyen.Configuration.Duration.Unit",
+    "Adyen.Configuration.EntryModesRestriction.Value",
+    "Adyen.Configuration.GrantOffer.ContractType",
+    "Adyen.Configuration.HKLocalAccountIdentification.TypeValue",
+    "Adyen.Configuration.HULocalAccountIdentification.TypeValue",
+    "Adyen.Configuration.IbanAccountIdentification.TypeValue",
+    "Adyen.Configuration.IbanAccountIdentificationRequirement.TypeValue",
+    "Adyen.Configuration.Mandate.Status",
+    "Adyen.Configuration.MatchingValuesRestriction.Value",
+    "Adyen.Configuration.NOLocalAccountIdentification.TypeValue",
+    "Adyen.Configuration.NZLocalAccountIdentification.TypeValue",
+    "Adyen.Configuration.NetworkToken.Status",
+    "Adyen.Configuration.NumberAndBicAccountIdentification.TypeValue",
+    "Adyen.Configuration.PLLocalAccountIdentification.TypeValue",
+    "Adyen.Configuration.PaymentInstrument.Status",
+    "Adyen.Configuration.PaymentInstrument.StatusReason",
+    "Adyen.Configuration.PaymentInstrument.TypeValue",
+    "Adyen.Configuration.PaymentInstrumentRequirement.PaymentInstrumentType",
+    "Adyen.Configuration.PaymentInstrumentRequirement.TypeValue",
+    "Adyen.Configuration.PayoutScheduleExecution.Result",
+    "Adyen.Configuration.PayoutSweepExecution.Result",
+    "Adyen.Configuration.Phone.TypeValue",
+    "Adyen.Configuration.PhoneNumber.PhoneType",
+    "Adyen.Configuration.PinChangeResponse.Status",
+    "Adyen.Configuration.ProcessingTypesRestriction.Value",
+    "Adyen.Configuration.RecurringTopUp.Status",
+    "Adyen.Configuration.SELocalAccountIdentification.TypeValue",
+    "Adyen.Configuration.SGLocalAccountIdentification.TypeValue",
+    "Adyen.Configuration.ScaDevice.TypeValue",
+    "Adyen.Configuration.ScaEntity.TypeValue",
+    "Adyen.Configuration.ScaInformation.Exemption",
+    "Adyen.Configuration.ScaInformation.Status",
+    "Adyen.Configuration.Schedule.TypeValue",
+    "Adyen.Configuration.ScheduleUpdate.TypeValue",
+    "Adyen.Configuration.SourceAccountTypesRestriction.Value",
+    "Adyen.Configuration.StringMatch.Operation",
+    "Adyen.Configuration.SweepConfigurationV2.Category",
+    "Adyen.Configuration.SweepConfigurationV2.Priorities",
+    "Adyen.Configuration.SweepConfigurationV2.Reason",
+    "Adyen.Configuration.SweepConfigurationV2.Status",
+    "Adyen.Configuration.SweepConfigurationV2.TypeValue",
+    "Adyen.Configuration.SweepSchedule.TypeValue",
+    "Adyen.Configuration.Target.TypeValue",
+    "Adyen.Configuration.TargetUpdate.TypeValue",
+    "Adyen.Configuration.TransactionRule.OutcomeType",
+    "Adyen.Configuration.TransactionRule.Purpose",
+    "Adyen.Configuration.TransactionRule.RequestType",
+    "Adyen.Configuration.TransactionRule.Status",
+    "Adyen.Configuration.TransactionRule.TypeValue",
+    "Adyen.Configuration.TransactionRuleInterval.DayOfWeek",
+    "Adyen.Configuration.TransactionRuleInterval.TypeValue",
+    "Adyen.Configuration.TransferLimit.LimitStatus",
+    "Adyen.Configuration.TransferLimit.Scope",
+    "Adyen.Configuration.TransferLimit.TransferType",
+    "Adyen.Configuration.TransferRoute.Category",
+    "Adyen.Configuration.TransferRoute.Priority",
+    "Adyen.Configuration.TransferRoute.Requirements",
+    "Adyen.Configuration.UKLocalAccountIdentification.TypeValue",
+    "Adyen.Configuration.USInstantPayoutAddressRequirement.TypeValue",
+    "Adyen.Configuration.USInternationalAchAddressRequirement.TypeValue",
+    "Adyen.Configuration.USInternationalAchPriorityRequirement.TypeValue",
+    "Adyen.Configuration.USLocalAccountIdentification.AccountType",
+    "Adyen.Configuration.USLocalAccountIdentification.TypeValue",
+    "Adyen.Configuration.UpdatePaymentInstrument.Status",
+    "Adyen.Configuration.UpdatePaymentInstrument.StatusReason",
+    "Adyen.Configuration.UpdatePaymentInstrument.TypeValue",
+    "Adyen.Configuration.VerificationDeadline.Capabilities",
+    "Adyen.Configuration.VerificationError.Capabilities",
+    "Adyen.Configuration.VerificationError.TypeValue",
+    "Adyen.Configuration.VerificationErrorRecursive.Capabilities",
+    "Adyen.Configuration.VerificationErrorRecursive.TypeValue",
+    "Adyen.Configuration.WalletProviderDeviceType.Value"
+  ],
+  "operations": {
+    "DELETE /balanceAccounts/{balanceAccountId}/payoutSchedules/{id}": "balanceAccounts.payoutSchedules.delete(balanceAccountId:id:)",
+    "DELETE /balanceAccounts/{balanceAccountId}/recurringTopUps/{topUpId}": "balanceAccounts.recurringTopUps.delete(balanceAccountId:topUpId:)",
+    "DELETE /balanceAccounts/{balanceAccountId}/sweeps/{sweepId}": "balanceAccounts.sweeps.delete(balanceAccountId:sweepId:)",
+    "DELETE /balanceAccounts/{balanceAccountId}/transferLimits/{transferLimitId}": "balanceAccounts.transferLimits.delete(balanceAccountId:transferLimitId:)",
+    "DELETE /balancePlatforms/{balancePlatformId}/transferLimits/{transferLimitId}": "balancePlatforms.transferLimits.delete(balancePlatformId:transferLimitId:)",
+    "DELETE /balancePlatforms/{balancePlatformId}/webhooks/{webhookId}/settings/{settingId}": "balancePlatforms.webhooks.settings.delete(balancePlatformId:webhookId:settingId:)",
+    "DELETE /paymentInstruments/{paymentInstrumentId}/authorisedCardUsers": "paymentInstruments.authorisedCardUsers.delete(paymentInstrumentId:)",
+    "DELETE /registeredDevices/{deviceId}": "registeredDevices.delete(deviceId:_:)",
+    "DELETE /scaAssociations": "scaAssociations.delete(_:_:)",
+    "DELETE /scaDevices/{deviceId}": "scaDevices.delete(deviceId:)",
+    "DELETE /transactionRules/{transactionRuleId}": "transactionRules.delete(transactionRuleId:)",
+    "GET /accountHolders/{id}": "accountHolders.get(id:)",
+    "GET /accountHolders/{id}/balanceAccounts": "accountHolders.balanceAccounts.list(id:_:)",
+    "GET /accountHolders/{id}/taxFormSummary": "accountHolders.taxFormSummary.get(id:_:)",
+    "GET /accountHolders/{id}/taxForms": "accountHolders.taxForms.get(id:_:)",
+    "GET /accountHolders/{id}/transactionRules": "accountHolders.transactionRules.list(id:)",
+    "GET /balanceAccounts/{balanceAccountId}": "balanceAccounts.get(balanceAccountId:)",
+    "GET /balanceAccounts/{balanceAccountId}/paymentInstruments": "balanceAccounts.paymentInstruments.list(balanceAccountId:_:)",
+    "GET /balanceAccounts/{balanceAccountId}/payoutSchedules": "balanceAccounts.payoutSchedules.list(balanceAccountId:_:)",
+    "GET /balanceAccounts/{balanceAccountId}/payoutSchedules/{id}": "balanceAccounts.payoutSchedules.get(balanceAccountId:id:)",
+    "GET /balanceAccounts/{balanceAccountId}/payoutSchedules/{id}/executions": "balanceAccounts.payoutSchedules.executions.list(balanceAccountId:id:_:)",
+    "GET /balanceAccounts/{balanceAccountId}/recurringTopUps": "balanceAccounts.recurringTopUps.list(balanceAccountId:_:)",
+    "GET /balanceAccounts/{balanceAccountId}/sweeps": "balanceAccounts.sweeps.list(balanceAccountId:_:)",
+    "GET /balanceAccounts/{balanceAccountId}/sweeps/{sweepId}": "balanceAccounts.sweeps.get(balanceAccountId:sweepId:)",
+    "GET /balanceAccounts/{balanceAccountId}/sweeps/{sweepId}/executions": "balanceAccounts.sweeps.executions.list(balanceAccountId:sweepId:_:)",
+    "GET /balanceAccounts/{balanceAccountId}/transactionRules": "balanceAccounts.transactionRules.list(balanceAccountId:)",
+    "GET /balanceAccounts/{balanceAccountId}/transferLimits": "balanceAccounts.transferLimits.list(balanceAccountId:_:)",
+    "GET /balanceAccounts/{balanceAccountId}/transferLimits/current": "balanceAccounts.transferLimits.current.list(balanceAccountId:_:)",
+    "GET /balanceAccounts/{balanceAccountId}/transferLimits/{transferLimitId}": "balanceAccounts.transferLimits.get(balanceAccountId:transferLimitId:)",
+    "GET /balancePlatforms/{balancePlatformId}": "balancePlatforms.get(balancePlatformId:)",
+    "GET /balancePlatforms/{balancePlatformId}/accountHolders": "balancePlatforms.accountHolders.list(balancePlatformId:_:)",
+    "GET /balancePlatforms/{balancePlatformId}/payoutSchedules": "balancePlatforms.payoutSchedules.list(balancePlatformId:_:)",
+    "GET /balancePlatforms/{balancePlatformId}/payoutSchedules/{id}": "balancePlatforms.payoutSchedules.get(balancePlatformId:id:)",
+    "GET /balancePlatforms/{balancePlatformId}/transactionRules": "balancePlatforms.transactionRules.list(balancePlatformId:)",
+    "GET /balancePlatforms/{balancePlatformId}/transferLimits": "balancePlatforms.transferLimits.list(balancePlatformId:_:)",
+    "GET /balancePlatforms/{balancePlatformId}/transferLimits/{transferLimitId}": "balancePlatforms.transferLimits.get(balancePlatformId:transferLimitId:)",
+    "GET /balancePlatforms/{balancePlatformId}/webhooks/{webhookId}/settings": "balancePlatforms.webhooks.settings.list(balancePlatformId:webhookId:)",
+    "GET /balancePlatforms/{balancePlatformId}/webhooks/{webhookId}/settings/{settingId}": "balancePlatforms.webhooks.settings.get(balancePlatformId:webhookId:settingId:)",
+    "GET /cardorders": "cardorders.list(_:)",
+    "GET /cardorders/{id}/items": "cardorders.items.list(id:_:)",
+    "GET /grantAccounts/{id}": "grantAccounts.get(id:)",
+    "GET /grantOffers": "grantOffers.list(_:)",
+    "GET /grantOffers/{grantOfferId}": "grantOffers.get(grantOfferId:)",
+    "GET /mandates": "mandates.list(_:)",
+    "GET /mandates/{mandateId}": "mandates.get(mandateId:)",
+    "GET /networkTokens/{networkTokenId}": "networkTokens.get(networkTokenId:)",
+    "GET /paymentInstrumentGroups/{id}": "paymentInstrumentGroups.get(id:)",
+    "GET /paymentInstrumentGroups/{id}/transactionRules": "paymentInstrumentGroups.transactionRules.list(id:)",
+    "GET /paymentInstruments/{paymentInstrumentId}": "paymentInstruments.get(paymentInstrumentId:)",
+    "GET /paymentInstruments/{paymentInstrumentId}/authorisedCardUsers": "paymentInstruments.authorisedCardUsers.list(paymentInstrumentId:)",
+    "GET /paymentInstruments/{paymentInstrumentId}/networkTokenActivationData": "paymentInstruments.networkTokenActivationData.get(paymentInstrumentId:)",
+    "GET /paymentInstruments/{paymentInstrumentId}/networkTokens": "paymentInstruments.networkTokens.list(paymentInstrumentId:)",
+    "GET /paymentInstruments/{paymentInstrumentId}/reveal": "paymentInstruments.reveal.get(paymentInstrumentId:)",
+    "GET /paymentInstruments/{paymentInstrumentId}/transactionRules": "paymentInstruments.transactionRules.list(paymentInstrumentId:)",
+    "GET /publicKey": "publicKey.get(_:)",
+    "GET /registeredDevices": "registeredDevices.list(_:)",
+    "GET /scaAssociations": "scaAssociations.list(_:)",
+    "GET /transactionRules/{transactionRuleId}": "transactionRules.get(transactionRuleId:)",
+    "PATCH /accountHolders/{id}": "accountHolders.update(id:_:)",
+    "PATCH /balanceAccounts/{balanceAccountId}": "balanceAccounts.update(balanceAccountId:_:)",
+    "PATCH /balanceAccounts/{balanceAccountId}/payoutSchedules/{id}": "balanceAccounts.payoutSchedules.update(balanceAccountId:id:_:)",
+    "PATCH /balanceAccounts/{balanceAccountId}/recurringTopUps/{topUpId}": "balanceAccounts.recurringTopUps.update(balanceAccountId:topUpId:_:)",
+    "PATCH /balanceAccounts/{balanceAccountId}/sweeps/{sweepId}": "balanceAccounts.sweeps.update(balanceAccountId:sweepId:_:)",
+    "PATCH /balancePlatforms/{balancePlatformId}/webhooks/{webhookId}/settings/{settingId}": "balancePlatforms.webhooks.settings.update(balancePlatformId:webhookId:settingId:_:)",
+    "PATCH /mandates/{mandateId}": "mandates.update(mandateId:_:)",
+    "PATCH /networkTokens/{networkTokenId}": "networkTokens.update(networkTokenId:_:)",
+    "PATCH /paymentInstruments/{paymentInstrumentId}": "paymentInstruments.update(paymentInstrumentId:_:)",
+    "PATCH /paymentInstruments/{paymentInstrumentId}/authorisedCardUsers": "paymentInstruments.authorisedCardUsers.update(paymentInstrumentId:_:)",
+    "PATCH /registeredDevices/{deviceId}": "registeredDevices.update(deviceId:_:)",
+    "PATCH /registeredDevices/{deviceId}/associations": "registeredDevices.associations.update(deviceId:_:)",
+    "PATCH /scaAssociations": "scaAssociations.update(_:_:)",
+    "PATCH /scaDevices/{deviceId}": "scaDevices.update(deviceId:_:)",
+    "PATCH /transactionRules/{transactionRuleId}": "transactionRules.update(transactionRuleId:_:)",
+    "POST /accountHolders": "accountHolders.create(_:)",
+    "POST /balanceAccounts": "balanceAccounts.create(_:)",
+    "POST /balanceAccounts/{balanceAccountId}/closeSalesDay": "balanceAccounts.closeSalesDay(balanceAccountId:)",
+    "POST /balanceAccounts/{balanceAccountId}/payoutSchedules": "balanceAccounts.payoutSchedules.create(balanceAccountId:_:)",
+    "POST /balanceAccounts/{balanceAccountId}/recurringTopUps": "balanceAccounts.recurringTopUps.create(balanceAccountId:_:)",
+    "POST /balanceAccounts/{balanceAccountId}/sweeps": "balanceAccounts.sweeps.create(balanceAccountId:_:)",
+    "POST /balanceAccounts/{balanceAccountId}/transferLimits": "balanceAccounts.transferLimits.create(balanceAccountId:_:_:)",
+    "POST /balanceAccounts/{balanceAccountId}/transferLimits/approve": "balanceAccounts.transferLimits.approve.callAsFunction(balanceAccountId:_:_:)",
+    "POST /balancePlatforms/{balancePlatformId}/transferLimits": "balancePlatforms.transferLimits.create(balancePlatformId:_:)",
+    "POST /balancePlatforms/{balancePlatformId}/webhooks/{webhookId}/settings": "balancePlatforms.webhooks.settings.create(balancePlatformId:webhookId:_:)",
+    "POST /mandates/{mandateId}/cancel": "mandates.cancel(mandateId:)",
+    "POST /paymentInstrumentGroups": "paymentInstrumentGroups.create(_:)",
+    "POST /paymentInstruments": "paymentInstruments.create(_:)",
+    "POST /paymentInstruments/reveal": "paymentInstruments.reveal.callAsFunction(_:)",
+    "POST /paymentInstruments/{paymentInstrumentId}/authorisedCardUsers": "paymentInstruments.authorisedCardUsers.create(paymentInstrumentId:_:)",
+    "POST /paymentInstruments/{paymentInstrumentId}/networkTokenActivationData": "paymentInstruments.networkTokenActivationData.create(paymentInstrumentId:_:)",
+    "POST /pins/change": "pins.change.callAsFunction(_:)",
+    "POST /pins/reveal": "pins.reveal.callAsFunction(_:)",
+    "POST /registeredDevices": "registeredDevices.create(_:)",
+    "POST /registeredDevices/{deviceId}/associations": "registeredDevices.associations.create(deviceId:_:)",
+    "POST /scaDevices": "scaDevices.create(_:)",
+    "POST /scaDevices/{deviceId}/scaAssociations": "scaDevices.createScaAssociation(deviceId:_:)",
+    "POST /transactionRules": "transactionRules.create(_:)",
+    "POST /transferRoutes/calculate": "transferRoutes.calculate.callAsFunction(_:)",
+    "POST /validateBankAccountIdentification": "validateBankAccountIdentification.callAsFunction(_:)"
+  },
+  "types": {
+    "AULocalAccountIdentification": "AULocalAccountIdentification",
+    "AccountHolder": "AccountHolder",
+    "AccountHolderCapability": "AccountHolderCapability",
+    "AccountSupportingEntityCapability": "AccountSupportingEntityCapability",
+    "ActiveNetworkTokensRestriction": "ActiveNetworkTokensRestriction",
+    "AdditionalBankIdentification": "AdditionalBankIdentification",
+    "AdditionalBankIdentificationRequirement": "AdditionalBankIdentificationRequirement",
+    "Address": "Address",
+    "AddressRequirement": "AddressRequirement",
+    "Amount": "Amount",
+    "AmountDTO": "AmountDTO",
+    "AmountMinMaxRequirement": "AmountMinMaxRequirement",
+    "AmountNonZeroDecimalsRequirement": "AmountNonZeroDecimalsRequirement",
+    "AmountUpdate": "AmountUpdate",
+    "ApproveAssociationResponse": "ApproveAssociationResponse",
+    "Association": "Association",
+    "AssociationDelegatedAuthenticationData": "AssociationDelegatedAuthenticationData",
+    "AssociationFinaliseResponse": "AssociationFinaliseResponse",
+    "AssociationInitiateResponse": "AssociationInitiateResponse",
+    "AssociationListing": "AssociationListing",
+    "Authentication": "Authentication",
+    "AuthorisedCardUsers": "AuthorisedCardUsers",
+    "BRLocalAccountIdentification": "BRLocalAccountIdentification",
+    "Balance": "Balance",
+    "BalanceAccount": "BalanceAccount",
+    "BalanceAccountBase": "BalanceAccountBase",
+    "BalanceAccountConfiguration": "BalanceAccountConfiguration",
+    "BalanceAccountConfigurations": "BalanceAccountConfigurations",
+    "BalancePlatform": "BalancePlatform",
+    "BalancePlatformConfiguration": "BalancePlatformConfiguration",
+    "BalancePlatformConfigurations": "BalancePlatformConfigurations",
+    "BalanceSweepConfigurationsResponse": "BalanceSweepConfigurationsResponse",
+    "BalanceWebhookSetting": "BalanceWebhookSetting",
+    "BankAccount": "BankAccount",
+    "BankAccountDetails": "BankAccountDetails",
+    "BankAccountIdentificationTypeRequirement": "BankAccountIdentificationTypeRequirement",
+    "BankAccountModel": "BankAccountModel",
+    "BankIdentification": "BankIdentification",
+    "BeginScaDeviceRegistrationResponse": "BeginScaDeviceRegistrationResponse",
+    "BrandVariantsRestriction": "BrandVariantsRestriction",
+    "BulkAddress": "BulkAddress",
+    "CALocalAccountIdentification": "CALocalAccountIdentification",
+    "CZLocalAccountIdentification": "CZLocalAccountIdentification",
+    "CapabilityProblem": "CapabilityProblem",
+    "CapabilityProblemEntity": "CapabilityProblemEntity",
+    "CapabilityProblemEntity-recursive": "CapabilityProblemEntityRecursive",
+    "CapabilitySettings": "CapabilitySettings",
+    "CapitalBalance": "CapitalBalance",
+    "CapitalGrantAccount": "CapitalGrantAccount",
+    "Card": "Card",
+    "CardConfiguration": "CardConfiguration",
+    "CardInfo": "CardInfo",
+    "CardOrder": "CardOrder",
+    "CardOrderItem": "CardOrderItem",
+    "CardOrderItemDeliveryStatus": "CardOrderItemDeliveryStatus",
+    "CloseSalesDayResponse": "CloseSalesDayResponse",
+    "Condition": "Condition",
+    "ContactDetails": "ContactDetails",
+    "Counterparty": "Counterparty",
+    "CounterpartyBankRestriction": "CounterpartyBankRestriction",
+    "CounterpartyTypesRestriction": "CounterpartyTypesRestriction",
+    "CountriesRestriction": "CountriesRestriction",
+    "CreateScaInformation": "CreateScaInformation",
+    "DKLocalAccountIdentification": "DKLocalAccountIdentification",
+    "DayOfWeekRestriction": "DayOfWeekRestriction",
+    "DelegatedAuthenticationData": "DelegatedAuthenticationData",
+    "DeliveryAddress": "DeliveryAddress",
+    "DeliveryContact": "DeliveryContact",
+    "Device": "Device",
+    "DeviceInfo": "DeviceInfo",
+    "DifferentCurrenciesRestriction": "DifferentCurrenciesRestriction",
+    "Duration": "Duration",
+    "EntryModesRestriction": "EntryModesRestriction",
+    "Expiry": "Expiry",
+    "Fee": "Fee",
+    "FinishScaDeviceRegistrationResponse": "FinishScaDeviceRegistrationResponse",
+    "GetNetworkTokenResponse": "GetNetworkTokenResponse",
+    "GetTaxFormResponse": "GetTaxFormResponse",
+    "GrantLimit": "GrantLimit",
+    "GrantOffer": "GrantOffer",
+    "GrantOffers": "GrantOffers",
+    "HKLocalAccountIdentification": "HKLocalAccountIdentification",
+    "HULocalAccountIdentification": "HULocalAccountIdentification",
+    "Href": "Href",
+    "IbanAccountIdentification": "IbanAccountIdentification",
+    "IbanAccountIdentificationRequirement": "IbanAccountIdentificationRequirement",
+    "InternationalTransactionRestriction": "InternationalTransactionRestriction",
+    "Link": "Link",
+    "ListAssociationsResponse": "ListAssociationsResponse",
+    "ListMandatesResponse": "ListMandatesResponse",
+    "ListNetworkTokensResponse": "ListNetworkTokensResponse",
+    "Mandate": "Mandate",
+    "MandateBankAccount": "MandateBankAccount",
+    "MandatePartyIdentification": "MandatePartyIdentification",
+    "MatchingTransactionsRestriction": "MatchingTransactionsRestriction",
+    "MatchingValuesRestriction": "MatchingValuesRestriction",
+    "MccsRestriction": "MccsRestriction",
+    "MerchantAcquirerPair": "MerchantAcquirerPair",
+    "MerchantNamesRestriction": "MerchantNamesRestriction",
+    "MerchantsRestriction": "MerchantsRestriction",
+    "NOLocalAccountIdentification": "NOLocalAccountIdentification",
+    "NZLocalAccountIdentification": "NZLocalAccountIdentification",
+    "Name": "Name",
+    "NetworkToken": "NetworkToken",
+    "NetworkTokenActivationDataResponse": "NetworkTokenActivationDataResponse",
+    "NetworkTokenRequestor": "NetworkTokenRequestor",
+    "NumberAndBicAccountIdentification": "NumberAndBicAccountIdentification",
+    "PLLocalAccountIdentification": "PLLocalAccountIdentification",
+    "PaginatedAccountHoldersResponse": "PaginatedAccountHoldersResponse",
+    "PaginatedBalanceAccountsResponse": "PaginatedBalanceAccountsResponse",
+    "PaginatedGetCardOrderItemResponse": "PaginatedGetCardOrderItemResponse",
+    "PaginatedGetCardOrderResponse": "PaginatedGetCardOrderResponse",
+    "PaginatedPaymentInstrumentsResponse": "PaginatedPaymentInstrumentsResponse",
+    "PaymentInstrument": "PaymentInstrument",
+    "PaymentInstrumentGroup": "PaymentInstrumentGroup",
+    "PaymentInstrumentRequirement": "PaymentInstrumentRequirement",
+    "PaymentInstrumentRevealInfo": "PaymentInstrumentRevealInfo",
+    "PaymentInstrumentRevealResponse": "PaymentInstrumentRevealResponse",
+    "PayoutScheduleExecution": "PayoutScheduleExecution",
+    "PayoutScheduleExecutionDetails": "PayoutScheduleExecutionDetails",
+    "PayoutScheduleExecutions": "PayoutScheduleExecutions",
+    "PayoutSweepExecution": "PayoutSweepExecution",
+    "PayoutSweepExecutionDetails": "PayoutSweepExecutionDetails",
+    "PayoutSweepExecutions": "PayoutSweepExecutions",
+    "Phone": "Phone",
+    "PhoneInfo": "PhoneInfo",
+    "PhoneNumber": "PhoneNumber",
+    "PinChangeResponse": "PinChangeResponse",
+    "PlatformPaymentConfiguration": "PlatformPaymentConfiguration",
+    "ProcessingTypesRestriction": "ProcessingTypesRestriction",
+    "PublicKeyResponse": "PublicKeyResponse",
+    "RecurringTopUp": "RecurringTopUp",
+    "RecurringTopUpsResult": "RecurringTopUpsResult",
+    "RegisterSCAFinalResponse": "RegisterSCAFinalResponse",
+    "RegisterSCAResponse": "RegisterSCAResponse",
+    "RemediatingAction": "RemediatingAction",
+    "Repayment": "Repayment",
+    "RepaymentTerm": "RepaymentTerm",
+    "RevealPinResponse": "RevealPinResponse",
+    "RiskScores": "RiskScores",
+    "RiskScoresRestriction": "RiskScoresRestriction",
+    "SELocalAccountIdentification": "SELocalAccountIdentification",
+    "SGLocalAccountIdentification": "SGLocalAccountIdentification",
+    "SameAmountRestriction": "SameAmountRestriction",
+    "SameCounterpartyRestriction": "SameCounterpartyRestriction",
+    "ScaDevice": "ScaDevice",
+    "ScaEntity": "ScaEntity",
+    "ScaInformation": "ScaInformation",
+    "Schedule": "Schedule",
+    "ScheduleUpdate": "ScheduleUpdate",
+    "SearchRegisteredDevicesResponse": "SearchRegisteredDevicesResponse",
+    "SourceAccountTypesRestriction": "SourceAccountTypesRestriction",
+    "StringMatch": "StringMatch",
+    "SubmitScaAssociationResponse": "SubmitScaAssociationResponse",
+    "Summary": "Summary",
+    "SweepConfigurationV2": "SweepConfigurationV2",
+    "SweepCounterparty": "SweepCounterparty",
+    "SweepSchedule": "SweepSchedule",
+    "Target": "Target",
+    "TargetUpdate": "TargetUpdate",
+    "TaxFormSummaryResponse": "TaxFormSummaryResponse",
+    "ThresholdRepayment": "ThresholdRepayment",
+    "TimeOfDay": "TimeOfDay",
+    "TimeOfDayRestriction": "TimeOfDayRestriction",
+    "TokenRequestorsRestriction": "TokenRequestorsRestriction",
+    "TopUpAmount": "TopUpAmount",
+    "TopUpAmountUpdate": "TopUpAmountUpdate",
+    "TopUpCounterparty": "TopUpCounterparty",
+    "TotalAmountRestriction": "TotalAmountRestriction",
+    "TransactionRule": "TransactionRule",
+    "TransactionRuleEntityKey": "TransactionRuleEntityKey",
+    "TransactionRuleInterval": "TransactionRuleInterval",
+    "TransactionRuleResponse": "TransactionRuleResponse",
+    "TransactionRuleRestrictions": "TransactionRuleRestrictions",
+    "TransactionRulesResponse": "TransactionRulesResponse",
+    "TransferLimit": "TransferLimit",
+    "TransferLimitListResponse": "TransferLimitListResponse",
+    "TransferRoute": "TransferRoute",
+    "TransferRouteResponse": "TransferRouteResponse",
+    "Trigger": "Trigger",
+    "TriggerUpdate": "TriggerUpdate",
+    "UKLocalAccountIdentification": "UKLocalAccountIdentification",
+    "UKLocalMandateAccountIdentification": "UKLocalMandateAccountIdentification",
+    "USInstantPayoutAddressRequirement": "USInstantPayoutAddressRequirement",
+    "USInternationalAchAddressRequirement": "USInternationalAchAddressRequirement",
+    "USInternationalAchPriorityRequirement": "USInternationalAchPriorityRequirement",
+    "USLocalAccountIdentification": "USLocalAccountIdentification",
+    "UpdatePaymentInstrument": "UpdatePaymentInstrument",
+    "VerificationDeadline": "VerificationDeadline",
+    "VerificationError": "VerificationError",
+    "VerificationError-recursive": "VerificationErrorRecursive",
+    "WalletProviderAccountScoreRestriction": "WalletProviderAccountScoreRestriction",
+    "WalletProviderDeviceScore": "WalletProviderDeviceScore",
+    "WalletProviderDeviceType": "WalletProviderDeviceType",
+    "WebhookSettings": "WebhookSettings"
+  }
+}

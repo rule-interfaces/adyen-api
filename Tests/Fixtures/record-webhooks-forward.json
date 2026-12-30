@@ -1,0 +1,10 @@
+{
+  "calls": {},
+  "nested": [],
+  "operations": {},
+  "types": {
+    "ForwardApiNotificationData": "ForwardApiNotificationData",
+    "ForwardApiNotificationRequest": "ForwardApiNotificationRequest",
+    "ForwardApiNotificationResponse": "ForwardApiNotificationResponse"
+  }
+}

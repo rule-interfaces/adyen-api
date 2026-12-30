@@ -1,0 +1,11 @@
+{
+  "namespace": "Adyen.Webhooks.Tokenization",
+  "module": "Adyen Webhooks Tokenization",
+  "records": [
+    "TokenizationAlreadyExistingDetailsNotificationRequest",
+    "TokenizationNotificationResponse",
+    "TokenizationCreatedDetailsNotificationRequest",
+    "TokenizationDisabledDetailsNotificationRequest",
+    "TokenizationUpdatedDetailsNotificationRequest"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "namespace": "Adyen.Raise.Disputes",
+  "module": "Adyen Raise Disputes",
+  "paths": {
+    "/disputes/{id}": "/disputes/{disputeId}"
+  },
+  "operations": {
+    "GET /disputes": "list",
+    "GET /disputes/{disputeId}/attachments": "list"
+  },
+  "steps": {
+    "/disputes/{disputeId}": "dispute",
+    "/disputes/{disputeId}/attachments/{attachmentId}": "attachment"
+  },
+  "corrections": {
+    "paths": {
+      "/disputes/{disputeId}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "disputeId",
+              "in": "path",
+              "description": "The unique identifier of the raised dispute.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "patch": {
+          "parameters": [
+            {
+              "name": "disputeId",
+              "in": "path",
+              "description": "The unique identifier of the raised dispute.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

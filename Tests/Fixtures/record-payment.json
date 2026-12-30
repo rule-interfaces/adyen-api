@@ -1,0 +1,489 @@
+{
+  "calls": {
+    "POST /adjustAuthorisation": "adjustAuthorisation.callAsFunction",
+    "POST /authorise": "authorise.callAsFunction",
+    "POST /authorise3d": "authorise3d.callAsFunction",
+    "POST /authorise3ds2": "authorise3ds2.callAsFunction",
+    "POST /cancel": "cancel.callAsFunction",
+    "POST /cancelOrRefund": "cancelOrRefund.callAsFunction",
+    "POST /capture": "capture.callAsFunction",
+    "POST /donate": "donate.callAsFunction",
+    "POST /getAuthenticationResult": "getAuthenticationResult.callAsFunction",
+    "POST /refund": "refund.callAsFunction",
+    "POST /retrieve3ds2Result": "retrieve3ds2Result.callAsFunction",
+    "POST /technicalCancel": "technicalCancel.callAsFunction",
+    "POST /voidPendingRefund": "voidPendingRefund.callAsFunction"
+  },
+  "cases": {
+    "Adyen.Payment.API.Authorise.RequestValues.CallAsFunction.EntityType": {
+      "CompanyName": "companyName",
+      "NaturalPerson": "naturalPerson"
+    },
+    "Adyen.Payment.API.Authorise.RequestValues.CallAsFunction.FundingSource": {
+      "credit": "credit",
+      "debit": "debit",
+      "prepaid": "prepaid"
+    },
+    "Adyen.Payment.API.Authorise.RequestValues.CallAsFunction.RecurringProcessingModel": {
+      "CardOnFile": "cardOnFile",
+      "Subscription": "subscription",
+      "UnscheduledCardOnFile": "unscheduledCardOnFile"
+    },
+    "Adyen.Payment.API.Authorise.RequestValues.CallAsFunction.ShopperInteraction": {
+      "ContAuth": "contAuth",
+      "Ecommerce": "ecommerce",
+      "Moto": "moto",
+      "POS": "pos"
+    },
+    "Adyen.Payment.API.Authorise3d.RequestValues.CallAsFunction.RecurringProcessingModel": {
+      "CardOnFile": "cardOnFile",
+      "Subscription": "subscription",
+      "UnscheduledCardOnFile": "unscheduledCardOnFile"
+    },
+    "Adyen.Payment.API.Authorise3d.RequestValues.CallAsFunction.ShopperInteraction": {
+      "ContAuth": "contAuth",
+      "Ecommerce": "ecommerce",
+      "Moto": "moto",
+      "POS": "pos"
+    },
+    "Adyen.Payment.API.Authorise3ds2.RequestValues.CallAsFunction.RecurringProcessingModel": {
+      "CardOnFile": "cardOnFile",
+      "Subscription": "subscription",
+      "UnscheduledCardOnFile": "unscheduledCardOnFile"
+    },
+    "Adyen.Payment.API.Authorise3ds2.RequestValues.CallAsFunction.ShopperInteraction": {
+      "ContAuth": "contAuth",
+      "Ecommerce": "ecommerce",
+      "Moto": "moto",
+      "POS": "pos"
+    },
+    "Adyen.Payment.AccountInfo.AccountAgeIndicator": {
+      "from30To60Days": "from30To60Days",
+      "lessThan30Days": "lessThan30Days",
+      "moreThan60Days": "moreThan60Days",
+      "notApplicable": "notApplicable",
+      "thisTransaction": "thisTransaction"
+    },
+    "Adyen.Payment.AccountInfo.AccountChangeIndicator": {
+      "from30To60Days": "from30To60Days",
+      "lessThan30Days": "lessThan30Days",
+      "moreThan60Days": "moreThan60Days",
+      "thisTransaction": "thisTransaction"
+    },
+    "Adyen.Payment.AccountInfo.AccountType": {
+      "credit": "credit",
+      "debit": "debit",
+      "notApplicable": "notApplicable"
+    },
+    "Adyen.Payment.AccountInfo.DeliveryAddressUsageIndicator": {
+      "from30To60Days": "from30To60Days",
+      "lessThan30Days": "lessThan30Days",
+      "moreThan60Days": "moreThan60Days",
+      "thisTransaction": "thisTransaction"
+    },
+    "Adyen.Payment.AccountInfo.PasswordChangeIndicator": {
+      "from30To60Days": "from30To60Days",
+      "lessThan30Days": "lessThan30Days",
+      "moreThan60Days": "moreThan60Days",
+      "notApplicable": "notApplicable",
+      "thisTransaction": "thisTransaction"
+    },
+    "Adyen.Payment.AccountInfo.PaymentAccountIndicator": {
+      "from30To60Days": "from30To60Days",
+      "lessThan30Days": "lessThan30Days",
+      "moreThan60Days": "moreThan60Days",
+      "notApplicable": "notApplicable",
+      "thisTransaction": "thisTransaction"
+    },
+    "Adyen.Payment.AcctInfo.ChAccAgeInd": {
+      "01": "_01",
+      "02": "_02",
+      "03": "_03",
+      "04": "_04",
+      "05": "_05"
+    },
+    "Adyen.Payment.AcctInfo.ChAccChangeInd": {
+      "01": "_01",
+      "02": "_02",
+      "03": "_03",
+      "04": "_04"
+    },
+    "Adyen.Payment.AcctInfo.ChAccPwChangeInd": {
+      "01": "_01",
+      "02": "_02",
+      "03": "_03",
+      "04": "_04",
+      "05": "_05"
+    },
+    "Adyen.Payment.AcctInfo.PaymentAccInd": {
+      "01": "_01",
+      "02": "_02",
+      "03": "_03",
+      "04": "_04",
+      "05": "_05"
+    },
+    "Adyen.Payment.AcctInfo.ShipAddressUsageInd": {
+      "01": "_01",
+      "02": "_02",
+      "03": "_03",
+      "04": "_04"
+    },
+    "Adyen.Payment.AcctInfo.ShipNameIndicator": {
+      "01": "_01",
+      "02": "_02"
+    },
+    "Adyen.Payment.AcctInfo.SuspiciousAccActivity": {
+      "01": "_01",
+      "02": "_02"
+    },
+    "Adyen.Payment.DeviceRenderOptions.SdkInterface": {
+      "both": "both",
+      "html": "html",
+      "native": "native"
+    },
+    "Adyen.Payment.DeviceRenderOptions.SdkUiType": {
+      "multiSelect": "multiSelect",
+      "otherHtml": "otherHtml",
+      "outOfBand": "outOfBand",
+      "singleSelect": "singleSelect",
+      "text": "text"
+    },
+    "Adyen.Payment.Installments.Plan": {
+      "bonus": "bonus",
+      "buynow_paylater": "buynowPaylater",
+      "interes_refund_prctg": "interesRefundPrctg",
+      "interest_bonus": "interestBonus",
+      "nointeres_refund_prctg": "nointeresRefundPrctg",
+      "nointerest_bonus": "nointerestBonus",
+      "refund_prctg": "refundPrctg",
+      "regular": "regular",
+      "revolving": "revolving",
+      "with_interest": "withInterest"
+    },
+    "Adyen.Payment.Mandate.AmountRule": {
+      "exact": "exact",
+      "max": "max"
+    },
+    "Adyen.Payment.Mandate.BillingAttemptsRule": {
+      "after": "after",
+      "before": "before",
+      "on": "on"
+    },
+    "Adyen.Payment.Mandate.Frequency": {
+      "adhoc": "adhoc",
+      "biWeekly": "biWeekly",
+      "daily": "daily",
+      "halfYearly": "halfYearly",
+      "monthly": "monthly",
+      "quarterly": "quarterly",
+      "weekly": "weekly",
+      "yearly": "yearly"
+    },
+    "Adyen.Payment.MerchantRiskIndicator.DeliveryAddressIndicator": {
+      "digitalGoods": "digitalGoods",
+      "goodsNotShipped": "goodsNotShipped",
+      "other": "other",
+      "shipToBillingAddress": "shipToBillingAddress",
+      "shipToNewAddress": "shipToNewAddress",
+      "shipToStore": "shipToStore",
+      "shipToVerifiedAddress": "shipToVerifiedAddress"
+    },
+    "Adyen.Payment.MerchantRiskIndicator.DeliveryTimeframe": {
+      "electronicDelivery": "electronicDelivery",
+      "overnightShipping": "overnightShipping",
+      "sameDayShipping": "sameDayShipping",
+      "twoOrMoreDaysShipping": "twoOrMoreDaysShipping"
+    },
+    "Adyen.Payment.ModificationResult.Response": {
+      "Authorised": "authorised",
+      "Error": "error",
+      "Refused": "refused",
+      "[adjustAuthorisation-received]": "adjustAuthorisationReceived",
+      "[cancel-received]": "cancelReceived",
+      "[cancelOrRefund-received]": "cancelOrRefundReceived",
+      "[capture-received]": "captureReceived",
+      "[donation-received]": "donationReceived",
+      "[refund-received]": "refundReceived",
+      "[technical-cancel-received]": "technicalCancelReceived",
+      "[voidPendingRefund-received]": "voidPendingRefundReceived"
+    },
+    "Adyen.Payment.PaymentResult.ResultCode": {
+      "AuthenticationFinished": "authenticationFinished",
+      "AuthenticationNotRequired": "authenticationNotRequired",
+      "Authorised": "authorised",
+      "Cancelled": "cancelled",
+      "ChallengeShopper": "challengeShopper",
+      "Error": "error",
+      "IdentifyShopper": "identifyShopper",
+      "PartiallyAuthorised": "partiallyAuthorised",
+      "Pending": "pending",
+      "PresentToShopper": "presentToShopper",
+      "Received": "received",
+      "RedirectShopper": "redirectShopper",
+      "Refused": "refused",
+      "Success": "success"
+    },
+    "Adyen.Payment.PlatformChargebackLogic.Behavior": {
+      "deductAccordingToSplitRatio": "deductAccordingToSplitRatio",
+      "deductFromLiableAccount": "deductFromLiableAccount",
+      "deductFromOneBalanceAccount": "deductFromOneBalanceAccount"
+    },
+    "Adyen.Payment.Recurring.Contract": {
+      "EXTERNAL": "external",
+      "ONECLICK": "oneclick",
+      "ONECLICK,RECURRING": "oneclickRecurring",
+      "PAYOUT": "payout",
+      "RECURRING": "recurring"
+    },
+    "Adyen.Payment.Recurring.TokenService": {
+      "AMEXTOKENSERVICE": "amextokenservice",
+      "MCTOKENSERVICE": "mctokenservice",
+      "TOKEN_SHARING": "tokenSharing",
+      "VISATOKENSERVICE": "visatokenservice"
+    },
+    "Adyen.Payment.SecureRemoteCommerceCheckoutData.Scheme": {
+      "mc": "mc",
+      "visa": "visa"
+    },
+    "Adyen.Payment.Split.TypeValue": {
+      "AcquiringFees": "acquiringFees",
+      "AdyenCommission": "adyenCommission",
+      "AdyenFees": "adyenFees",
+      "AdyenMarkup": "adyenMarkup",
+      "BalanceAccount": "balanceAccount",
+      "Commission": "commission",
+      "Default": "default",
+      "Interchange": "interchange",
+      "MarketPlace": "marketPlace",
+      "PaymentFee": "paymentFee",
+      "Remainder": "remainder",
+      "SchemeFee": "schemeFee",
+      "Surcharge": "surcharge",
+      "Tip": "tip",
+      "TopUp": "topUp",
+      "VAT": "vat"
+    },
+    "Adyen.Payment.ThreeDS2RequestData.AcctType": {
+      "01": "_01",
+      "02": "_02",
+      "03": "_03"
+    },
+    "Adyen.Payment.ThreeDS2RequestData.AddrMatch": {
+      "N": "n",
+      "Y": "y"
+    },
+    "Adyen.Payment.ThreeDS2RequestData.ChallengeIndicator": {
+      "noPreference": "noPreference",
+      "requestChallenge": "requestChallenge",
+      "requestChallengeAsMandate": "requestChallengeAsMandate",
+      "requestNoChallenge": "requestNoChallenge"
+    },
+    "Adyen.Payment.ThreeDS2RequestData.ThreeDSRequestorChallengeInd": {
+      "01": "_01",
+      "02": "_02",
+      "03": "_03",
+      "04": "_04",
+      "05": "_05",
+      "06": "_06"
+    },
+    "Adyen.Payment.ThreeDS2RequestData.TransType": {
+      "01": "_01",
+      "03": "_03",
+      "10": "_10",
+      "11": "_11",
+      "28": "_28"
+    },
+    "Adyen.Payment.ThreeDS2RequestData.TransactionType": {
+      "accountFunding": "accountFunding",
+      "checkAcceptance": "checkAcceptance",
+      "goodsOrServicePurchase": "goodsOrServicePurchase",
+      "prepaidActivationAndLoad": "prepaidActivationAndLoad",
+      "quasiCashTransaction": "quasiCashTransaction"
+    },
+    "Adyen.Payment.ThreeDS2Result.ChallengeCancel": {
+      "01": "_01",
+      "02": "_02",
+      "03": "_03",
+      "04": "_04",
+      "05": "_05",
+      "06": "_06",
+      "07": "_07"
+    },
+    "Adyen.Payment.ThreeDS2Result.ExemptionIndicator": {
+      "lowValue": "lowValue",
+      "secureCorporate": "secureCorporate",
+      "transactionRiskAnalysis": "transactionRiskAnalysis",
+      "trustedBeneficiary": "trustedBeneficiary"
+    },
+    "Adyen.Payment.ThreeDS2Result.ThreeDSRequestorChallengeInd": {
+      "01": "_01",
+      "02": "_02",
+      "03": "_03",
+      "04": "_04",
+      "05": "_05",
+      "06": "_06"
+    },
+    "Adyen.Payment.ThreeDSRequestorAuthenticationInfo.ThreeDSReqAuthMethod": {
+      "01": "_01",
+      "02": "_02",
+      "03": "_03",
+      "04": "_04",
+      "05": "_05",
+      "06": "_06"
+    },
+    "Adyen.Payment.ThreeDSRequestorPriorAuthenticationInfo.ThreeDSReqPriorAuthMethod": {
+      "01": "_01",
+      "02": "_02",
+      "03": "_03",
+      "04": "_04"
+    },
+    "Adyen.Payment.ThreeDSecureData.AuthenticationResponse": {
+      "A": "a",
+      "N": "n",
+      "U": "u",
+      "Y": "y"
+    },
+    "Adyen.Payment.ThreeDSecureData.ChallengeCancel": {
+      "01": "_01",
+      "02": "_02",
+      "03": "_03",
+      "04": "_04",
+      "05": "_05",
+      "06": "_06",
+      "07": "_07"
+    },
+    "Adyen.Payment.ThreeDSecureData.DirectoryResponse": {
+      "A": "a",
+      "C": "c",
+      "D": "d",
+      "I": "i",
+      "N": "n",
+      "R": "r",
+      "U": "u",
+      "Y": "y"
+    }
+  },
+  "nested": [
+    "Adyen.Payment.API.AdjustAuthorisation.RequestValues.CallAsFunction",
+    "Adyen.Payment.API.Authorise.RequestValues.CallAsFunction",
+    "Adyen.Payment.API.Authorise.RequestValues.CallAsFunction.EntityType",
+    "Adyen.Payment.API.Authorise.RequestValues.CallAsFunction.FundingSource",
+    "Adyen.Payment.API.Authorise.RequestValues.CallAsFunction.RecurringProcessingModel",
+    "Adyen.Payment.API.Authorise.RequestValues.CallAsFunction.ShopperInteraction",
+    "Adyen.Payment.API.Authorise3d.RequestValues.CallAsFunction",
+    "Adyen.Payment.API.Authorise3d.RequestValues.CallAsFunction.RecurringProcessingModel",
+    "Adyen.Payment.API.Authorise3d.RequestValues.CallAsFunction.ShopperInteraction",
+    "Adyen.Payment.API.Authorise3ds2.RequestValues.CallAsFunction",
+    "Adyen.Payment.API.Authorise3ds2.RequestValues.CallAsFunction.RecurringProcessingModel",
+    "Adyen.Payment.API.Authorise3ds2.RequestValues.CallAsFunction.ShopperInteraction",
+    "Adyen.Payment.API.Cancel.RequestValues.CallAsFunction",
+    "Adyen.Payment.API.CancelOrRefund.RequestValues.CallAsFunction",
+    "Adyen.Payment.API.Capture.RequestValues.CallAsFunction",
+    "Adyen.Payment.API.Donate.RequestValues.CallAsFunction",
+    "Adyen.Payment.API.GetAuthenticationResult.RequestValues.CallAsFunction",
+    "Adyen.Payment.API.Refund.RequestValues.CallAsFunction",
+    "Adyen.Payment.API.Retrieve3ds2Result.RequestValues.CallAsFunction",
+    "Adyen.Payment.API.TechnicalCancel.RequestValues.CallAsFunction",
+    "Adyen.Payment.API.VoidPendingRefund.RequestValues.CallAsFunction",
+    "Adyen.Payment.AccountInfo.AccountAgeIndicator",
+    "Adyen.Payment.AccountInfo.AccountChangeIndicator",
+    "Adyen.Payment.AccountInfo.AccountType",
+    "Adyen.Payment.AccountInfo.DeliveryAddressUsageIndicator",
+    "Adyen.Payment.AccountInfo.PasswordChangeIndicator",
+    "Adyen.Payment.AccountInfo.PaymentAccountIndicator",
+    "Adyen.Payment.AcctInfo.ChAccAgeInd",
+    "Adyen.Payment.AcctInfo.ChAccChangeInd",
+    "Adyen.Payment.AcctInfo.ChAccPwChangeInd",
+    "Adyen.Payment.AcctInfo.PaymentAccInd",
+    "Adyen.Payment.AcctInfo.ShipAddressUsageInd",
+    "Adyen.Payment.AcctInfo.ShipNameIndicator",
+    "Adyen.Payment.AcctInfo.SuspiciousAccActivity",
+    "Adyen.Payment.DeviceRenderOptions.SdkInterface",
+    "Adyen.Payment.DeviceRenderOptions.SdkUiType",
+    "Adyen.Payment.Installments.Plan",
+    "Adyen.Payment.Mandate.AmountRule",
+    "Adyen.Payment.Mandate.BillingAttemptsRule",
+    "Adyen.Payment.Mandate.Frequency",
+    "Adyen.Payment.MerchantRiskIndicator.DeliveryAddressIndicator",
+    "Adyen.Payment.MerchantRiskIndicator.DeliveryTimeframe",
+    "Adyen.Payment.ModificationResult.Response",
+    "Adyen.Payment.PaymentResult.ResultCode",
+    "Adyen.Payment.PlatformChargebackLogic.Behavior",
+    "Adyen.Payment.Recurring.Contract",
+    "Adyen.Payment.Recurring.TokenService",
+    "Adyen.Payment.SecureRemoteCommerceCheckoutData.Scheme",
+    "Adyen.Payment.Split.TypeValue",
+    "Adyen.Payment.ThreeDS2RequestData.AcctType",
+    "Adyen.Payment.ThreeDS2RequestData.AddrMatch",
+    "Adyen.Payment.ThreeDS2RequestData.ChallengeIndicator",
+    "Adyen.Payment.ThreeDS2RequestData.ThreeDSRequestorChallengeInd",
+    "Adyen.Payment.ThreeDS2RequestData.TransType",
+    "Adyen.Payment.ThreeDS2RequestData.TransactionType",
+    "Adyen.Payment.ThreeDS2Result.ChallengeCancel",
+    "Adyen.Payment.ThreeDS2Result.ExemptionIndicator",
+    "Adyen.Payment.ThreeDS2Result.ThreeDSRequestorChallengeInd",
+    "Adyen.Payment.ThreeDSRequestorAuthenticationInfo.ThreeDSReqAuthMethod",
+    "Adyen.Payment.ThreeDSRequestorPriorAuthenticationInfo.ThreeDSReqPriorAuthMethod",
+    "Adyen.Payment.ThreeDSecureData.AuthenticationResponse",
+    "Adyen.Payment.ThreeDSecureData.ChallengeCancel",
+    "Adyen.Payment.ThreeDSecureData.DirectoryResponse"
+  ],
+  "operations": {
+    "POST /adjustAuthorisation": "adjustAuthorisation.callAsFunction(_:)",
+    "POST /authorise": "authorise.callAsFunction(_:)",
+    "POST /authorise3d": "authorise3d.callAsFunction(_:)",
+    "POST /authorise3ds2": "authorise3ds2.callAsFunction(_:)",
+    "POST /cancel": "cancel.callAsFunction(_:)",
+    "POST /cancelOrRefund": "cancelOrRefund.callAsFunction(_:)",
+    "POST /capture": "capture.callAsFunction(_:)",
+    "POST /donate": "donate.callAsFunction(_:)",
+    "POST /getAuthenticationResult": "getAuthenticationResult.callAsFunction(_:)",
+    "POST /refund": "refund.callAsFunction(_:)",
+    "POST /retrieve3ds2Result": "retrieve3ds2Result.callAsFunction(_:)",
+    "POST /technicalCancel": "technicalCancel.callAsFunction(_:)",
+    "POST /voidPendingRefund": "voidPendingRefund.callAsFunction(_:)"
+  },
+  "types": {
+    "AccountInfo": "AccountInfo",
+    "AcctInfo": "AcctInfo",
+    "Address": "Address",
+    "Amount": "Amount",
+    "ApplicationInfo": "ApplicationInfo",
+    "AuthenticationResultResponse": "AuthenticationResultResponse",
+    "BankAccount": "BankAccount",
+    "BrowserInfo": "BrowserInfo",
+    "Card": "Card",
+    "CommonField": "CommonField",
+    "DeviceRenderOptions": "DeviceRenderOptions",
+    "ExternalPlatform": "ExternalPlatform",
+    "ForexQuote": "ForexQuote",
+    "FraudCheckResult": "FraudCheckResult",
+    "FraudCheckResultWrapper": "FraudCheckResultWrapper",
+    "FraudResult": "FraudResult",
+    "FundDestination": "FundDestination",
+    "FundSource": "FundSource",
+    "Installments": "Installments",
+    "Mandate": "Mandate",
+    "MerchantDevice": "MerchantDevice",
+    "MerchantRiskIndicator": "MerchantRiskIndicator",
+    "ModificationResult": "ModificationResult",
+    "Name": "Name",
+    "PaymentResult": "PaymentResult",
+    "Phone": "Phone",
+    "PlatformChargebackLogic": "PlatformChargebackLogic",
+    "Recurring": "Recurring",
+    "SDKEphemPubKey": "SDKEphemPubKey",
+    "SecureRemoteCommerceCheckoutData": "SecureRemoteCommerceCheckoutData",
+    "ShopperInteractionDevice": "ShopperInteractionDevice",
+    "Split": "Split",
+    "SplitAmount": "SplitAmount",
+    "SubMerchant": "SubMerchant",
+    "ThreeDS1Result": "ThreeDS1Result",
+    "ThreeDS2RequestData": "ThreeDS2RequestData",
+    "ThreeDS2Result": "ThreeDS2Result",
+    "ThreeDS2ResultResponse": "ThreeDS2ResultResponse",
+    "ThreeDSRequestorAuthenticationInfo": "ThreeDSRequestorAuthenticationInfo",
+    "ThreeDSRequestorPriorAuthenticationInfo": "ThreeDSRequestorPriorAuthenticationInfo",
+    "ThreeDSecureData": "ThreeDSecureData"
+  }
+}

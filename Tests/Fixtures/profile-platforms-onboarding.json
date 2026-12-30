@@ -1,0 +1,8 @@
+{
+  "namespace": "Adyen.Platforms.Onboarding",
+  "module": "Adyen Platforms Onboarding",
+  "operations": {
+    "POST /getOnboardingUrl": "callAsFunction",
+    "POST /getPciQuestionnaireUrl": "callAsFunction"
+  }
+}

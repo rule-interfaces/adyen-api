@@ -1,0 +1,10 @@
+{
+  "namespace": "Adyen.Webhooks.Capital",
+  "module": "Adyen Webhooks Capital",
+  "records": [
+    "GrantOffer",
+    "BalancePlatformNotificationResponse",
+    "DynamicOffer",
+    "Grant"
+  ]
+}

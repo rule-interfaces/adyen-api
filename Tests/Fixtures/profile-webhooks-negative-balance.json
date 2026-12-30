@@ -1,0 +1,7 @@
+{
+  "namespace": "Adyen.Webhooks.Negative.Balance",
+  "module": "Adyen Webhooks Negative Balance",
+  "records": [
+    "NegativeBalanceCompensationWarningNotificationRequest"
+  ]
+}

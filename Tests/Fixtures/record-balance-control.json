@@ -1,0 +1,34 @@
+{
+  "calls": {
+    "GET /balanceOverview/companies/{companyAccountCode}/balances": "balanceOverview.company(_:).balances.list",
+    "GET /balanceOverview/merchants/{merchantAccountCode}/balances": "balanceOverview.merchant(_:).balances.list",
+    "POST /balanceTransfers": "balanceTransfers.create"
+  },
+  "cases": {
+    "Adyen.Balance.Control.API.BalanceTransfers.Request.Create.TypeValue": {
+      "adjustment": "adjustment",
+      "credit": "credit",
+      "debit": "debit",
+      "fee": "fee",
+      "tax": "tax",
+      "terminalSale": "terminalSale"
+    }
+  },
+  "nested": [
+    "Adyen.Balance.Control.API.BalanceOverview.Companies.Balances.Request.ListQuery",
+    "Adyen.Balance.Control.API.BalanceOverview.Merchants.Balances.Request.ListQuery",
+    "Adyen.Balance.Control.API.BalanceTransfers.Request.Create",
+    "Adyen.Balance.Control.API.BalanceTransfers.Request.Create.TypeValue"
+  ],
+  "operations": {
+    "GET /balanceOverview/companies/{companyAccountCode}/balances": "balanceOverview.companies.balances.list(companyAccountCode:_:)",
+    "GET /balanceOverview/merchants/{merchantAccountCode}/balances": "balanceOverview.merchants.balances.list(merchantAccountCode:_:)",
+    "POST /balanceTransfers": "balanceTransfers.create(_:)"
+  },
+  "types": {
+    "Amount": "Amount",
+    "BalanceTransferResponse": "BalanceTransferResponse",
+    "CompanyBalances": "CompanyBalances",
+    "MerchantBalance": "MerchantBalance"
+  }
+}

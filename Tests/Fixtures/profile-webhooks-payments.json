@@ -1,0 +1,10 @@
+{
+  "namespace": "Adyen.Webhooks.Payments",
+  "module": "Adyen Webhooks Payments",
+  "records": [
+    "IncomingTransferNotificationRequest",
+    "BalancePlatformNotificationResponse",
+    "OutgoingTransferNotificationRequest",
+    "PaymentNotificationRequest"
+  ]
+}

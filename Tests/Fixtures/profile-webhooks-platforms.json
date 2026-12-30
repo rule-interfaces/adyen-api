@@ -1,0 +1,165 @@
+{
+  "namespace": "Adyen.Webhooks.Platforms",
+  "module": "Adyen Webhooks Platforms",
+  "records": [
+    "AccountCloseNotification",
+    "NotificationResponse",
+    "AccountCreateNotification",
+    "AccountFundsBelowThresholdNotification",
+    "AccountHolderCreateNotification",
+    "AccountHolderPayoutNotification",
+    "AccountHolderStatusChangeNotification",
+    "AccountHolderStoreStatusChangeNotification",
+    "AccountHolderUpcomingDeadlineNotification",
+    "AccountHolderUpdateNotification",
+    "AccountHolderVerificationNotification",
+    "AccountUpdateNotification",
+    "BeneficiarySetupNotification",
+    "CompensateNegativeBalanceNotification",
+    "DirectDebitInitiatedNotification",
+    "PaymentFailureNotification",
+    "RefundFundsTransferNotification",
+    "ReportAvailableNotification",
+    "ScheduledRefundsNotification",
+    "TransferFundsNotification"
+  ],
+  "corrections": {
+    "components": {
+      "schemas": {
+        "AccountCloseNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "AccountCreateNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "AccountFundsBelowThresholdNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "AccountHolderCreateNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "AccountHolderPayoutNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "AccountHolderStatusChangeNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "AccountHolderStoreStatusChangeNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "AccountHolderUpcomingDeadlineNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "AccountHolderUpdateNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "AccountHolderVerificationNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "AccountUpdateNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "BeneficiarySetupNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "CompensateNegativeBalanceNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "DirectDebitInitiatedNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "PaymentFailureNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "RefundFundsTransferNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "ReportAvailableNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "ScheduledRefundsNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        },
+        "TransferFundsNotification": {
+          "required": [
+            "pspReference",
+            "eventType",
+            "live"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "calls": {
+    "POST /crossBorderInvoices": "crossBorderInvoices.create"
+  },
+  "cases": {
+    "Adyen.Document.Collector.API.CrossBorderInvoices.Request.Create.Values.Context": {
+      "paCbInvoice": "paCbInvoice"
+    }
+  },
+  "nested": [
+    "Adyen.Document.Collector.API.CrossBorderInvoices.Request.Create",
+    "Adyen.Document.Collector.API.CrossBorderInvoices.Request.Create.Values",
+    "Adyen.Document.Collector.API.CrossBorderInvoices.Request.Create.Values.Context"
+  ],
+  "operations": {
+    "POST /crossBorderInvoices": "crossBorderInvoices.create(_:)"
+  },
+  "types": {
+    "DocumentUploadResponse": "DocumentUploadResponse"
+  }
+}

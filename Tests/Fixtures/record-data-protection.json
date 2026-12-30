@@ -1,0 +1,23 @@
+{
+  "calls": {
+    "POST /requestSubjectErasure": "requestSubjectErasure.callAsFunction"
+  },
+  "cases": {
+    "Adyen.Data.Protection.SubjectErasureResponse.Result": {
+      "ACTIVE_RECURRING_TOKEN_EXISTS": "activeRecurringTokenExists",
+      "ALREADY_PROCESSED": "alreadyProcessed",
+      "PAYMENT_NOT_FOUND": "paymentNotFound",
+      "SUCCESS": "success"
+    }
+  },
+  "nested": [
+    "Adyen.Data.Protection.API.RequestSubjectErasure.RequestValues.CallAsFunction",
+    "Adyen.Data.Protection.SubjectErasureResponse.Result"
+  ],
+  "operations": {
+    "POST /requestSubjectErasure": "requestSubjectErasure.callAsFunction(_:)"
+  },
+  "types": {
+    "SubjectErasureResponse": "SubjectErasureResponse"
+  }
+}

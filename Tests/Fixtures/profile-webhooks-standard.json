@@ -1,0 +1,179 @@
+{
+  "namespace": "Adyen.Webhooks.Standard",
+  "module": "Adyen Webhooks Standard",
+  "records": [
+    "AchNotificationOfChangeNotificationRequest",
+    "AuthorisationNotificationRequest",
+    "AuthorisationAdjustmentNotificationRequest",
+    "AutoRescueNotificationRequest",
+    "CancellationNotificationRequest",
+    "CancelOrRefundNotificationRequest",
+    "CaptureNotificationRequest",
+    "RefundCaptureFailedNotificationRequest",
+    "ChargebackNotificationRequest",
+    "ChargebackReversedNotificationRequest",
+    "DirectDebitNoticeOfChangeNotificationRequest",
+    "DisputeDefensePeriodEndedNotificationRequest",
+    "DisputeOpenedWithChargebackNotificationRequest",
+    "ExpireNotificationRequest",
+    "InformationSuppliedNotificationRequest",
+    "IssuerCommentsNotificationRequest",
+    "IssuerResponseTimeframeExpiredNotificationRequest",
+    "NotificationRequest",
+    "NotificationOfChargebackNotificationRequest",
+    "NotificationOfFraudNotificationRequest",
+    "PaidoutReversedNotificationRequest",
+    "PayoutNotificationRequest",
+    "PrearbitrationAcceptedNotificationRequest",
+    "PrearbitrationDeclineNotificationRequest",
+    "PrearbitrationIssuerWithdrawnNotificationRequest",
+    "PrearbitrationLostNotificationRequest",
+    "PrearbitrationOpenNotificationRequest",
+    "PrearbitrationWonNotificationRequest",
+    "RecurringContractNotificationRequest",
+    "RefundNotificationRequest",
+    "ModificationNotificationRequest",
+    "RefundNotClearedNotificationRequest",
+    "RefundWithDataNotificationRequest",
+    "ReportAvailableNotificationRequest",
+    "RequestForInformationNotificationRequest",
+    "ReversalNotificationRequest",
+    "PrearbitrationSchemeArbitrationNotificationRequest",
+    "SchemeArbitrationLostNotificationRequest",
+    "SchemeArbitrationWonNotificationRequest",
+    "SecondChargebackNotificationRequest",
+    "SettledReversedNotificationRequest"
+  ],
+  "corrections": {
+    "components": {
+      "schemas": {
+        "AuthorisationAdjustmentAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "AuthorisationNotificationAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "AutoRescueAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "BaseModificationAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "CancelOrRefundAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "CancellationAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "CaptureAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "DisputesNotificationAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "IssuerCommentsNotificationAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "NotificationAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "PayoutAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "RecurringContractNotificationAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "RefundAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "RefundFailedAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "RefundWithDataAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "ReportAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "ReversalAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "SettlementReversalAdditionalData": {
+          "properties": null,
+          "description": "Fields by name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

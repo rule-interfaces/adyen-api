@@ -1,0 +1,31 @@
+{
+  "namespace": "Adyen.Recurring",
+  "module": "Adyen Recurring",
+  "types": {
+    "Recurring": "RecurringContract"
+  },
+  "operations": {
+    "POST /createPermit": "callAsFunction",
+    "POST /disable": "callAsFunction",
+    "POST /disablePermit": "callAsFunction",
+    "POST /listRecurringDetails": "callAsFunction",
+    "POST /notifyShopper": "callAsFunction",
+    "POST /scheduleAccountUpdater": "callAsFunction"
+  },
+  "corrections": {
+    "components": {
+      "schemas": {
+        "Card": {
+          "properties": {
+            "cvc": {
+              "x-sensitive": true
+            },
+            "number": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

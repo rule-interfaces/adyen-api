@@ -1,0 +1,20 @@
+{
+  "namespace": "Adyen.Soft.POS",
+  "module": "Adyen Soft POS",
+  "corrections": {
+    "components": {
+      "schemas": {
+        "CertificateLoadingRequest": {
+          "properties": {
+            "setupToken": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "omitted": [
+    "X-API-Key"
+  ]
+}

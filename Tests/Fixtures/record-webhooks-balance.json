@@ -1,0 +1,26 @@
+{
+  "calls": {},
+  "cases": {
+    "Adyen.Webhooks.Balance.BalanceAccountBalanceNotificationRequest.TypeValue": {
+      "balancePlatform.balanceAccount.balance.updated": "balancePlatformBalanceAccountBalanceUpdated"
+    },
+    "Adyen.Webhooks.Balance.ReleasedBlockedBalanceNotificationRequest.TypeValue": {
+      "balancePlatform.balanceAccount.balance.block.released": "balancePlatformBalanceAccountBalanceBlockReleased"
+    }
+  },
+  "nested": [
+    "Adyen.Webhooks.Balance.BalanceAccountBalanceNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Balance.ReleasedBlockedBalanceNotificationRequest.TypeValue"
+  ],
+  "operations": {},
+  "types": {
+    "Amount": "Amount",
+    "BalanceAccountBalanceNotificationRequest": "BalanceAccountBalanceNotificationRequest",
+    "BalanceNotificationData": "BalanceNotificationData",
+    "BalancePlatformNotificationResponse": "BalancePlatformNotificationResponse",
+    "Balances": "Balances",
+    "ReleaseBlockedBalanceNotificationData": "ReleaseBlockedBalanceNotificationData",
+    "ReleasedBlockedBalanceNotificationRequest": "ReleasedBlockedBalanceNotificationRequest",
+    "ResourceReference": "ResourceReference"
+  }
+}

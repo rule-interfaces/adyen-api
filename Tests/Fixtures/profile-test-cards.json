@@ -1,0 +1,33 @@
+{
+  "namespace": "Adyen.Test.Cards",
+  "module": "Adyen Test Cards",
+  "operations": {
+    "POST /createTestCardRanges": "callAsFunction"
+  },
+  "corrections": {
+    "components": {
+      "schemas": {
+        "TestCardRange": {
+          "properties": {
+            "cvc": {
+              "x-sensitive": true
+            },
+            "threeDPassword": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "TestCardRangeCreationResult": {
+          "properties": {
+            "cardNumberRangeEnd": {
+              "x-sensitive": true
+            },
+            "cardNumberRangeStart": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

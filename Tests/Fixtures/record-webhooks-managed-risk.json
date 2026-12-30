@@ -1,0 +1,113 @@
+{
+  "calls": {},
+  "cases": {
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskBalanceBlockReleasedNotificationRequest.Environment": {
+      "live": "live",
+      "test": "test"
+    },
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskBalanceBlockReleasedNotificationRequest.TypeValue": {
+      "balancePlatform.managedRisk.balance.block.released": "balancePlatformManagedRiskBalanceBlockReleased"
+    },
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskReserveWaiverAppliedNotificationRequest.Environment": {
+      "live": "live",
+      "test": "test"
+    },
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskReserveWaiverAppliedNotificationRequest.TypeValue": {
+      "balancePlatform.managedRisk.reserveWaiver.applied": "balancePlatformManagedRiskReserveWaiverApplied"
+    },
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskReserveWaiverRemovedNotificationRequest.Environment": {
+      "live": "live",
+      "test": "test"
+    },
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskReserveWaiverRemovedNotificationRequest.TypeValue": {
+      "balancePlatform.managedRisk.reserveWaiver.removed": "balancePlatformManagedRiskReserveWaiverRemoved"
+    },
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskRollingReserveAppliedNotificationRequest.Environment": {
+      "live": "live",
+      "test": "test"
+    },
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskRollingReserveAppliedNotificationRequest.TypeValue": {
+      "balancePlatform.managedRisk.rollingReserve.applied": "balancePlatformManagedRiskRollingReserveApplied"
+    },
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskRollingReserveLiftedNotificationRequest.Environment": {
+      "live": "live",
+      "test": "test"
+    },
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskRollingReserveLiftedNotificationRequest.TypeValue": {
+      "balancePlatform.managedRisk.rollingReserve.lifted": "balancePlatformManagedRiskRollingReserveLifted"
+    },
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskRollingReserveUpdatedNotificationRequest.Environment": {
+      "live": "live",
+      "test": "test"
+    },
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskRollingReserveUpdatedNotificationRequest.TypeValue": {
+      "balancePlatform.managedRisk.rollingReserve.updated": "balancePlatformManagedRiskRollingReserveUpdated"
+    },
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskSettlementDelayLiftedNotificationRequest.Environment": {
+      "live": "live",
+      "test": "test"
+    },
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskSettlementDelayLiftedNotificationRequest.TypeValue": {
+      "balancePlatform.managedRisk.settlementDelay.lifted": "balancePlatformManagedRiskSettlementDelayLifted"
+    },
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskSettlementDelayNotificationRequest.Environment": {
+      "live": "live",
+      "test": "test"
+    },
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskSettlementDelayNotificationRequest.TypeValue": {
+      "balancePlatform.managedRisk.settlementDelay.updated": "balancePlatformManagedRiskSettlementDelayUpdated"
+    },
+    "Adyen.Webhooks.Managed.Risk.SettlementDelayLiftedNotificationResource.Reason": {
+      "paymentProcessingEnabled": "paymentProcessingEnabled",
+      "riskReviewPeriodPassed": "riskReviewPeriodPassed",
+      "settlementDelayChanged": "settlementDelayChanged"
+    },
+    "Adyen.Webhooks.Managed.Risk.SettlementDelayNotificationResource.Reason": {
+      "paymentProcessingEnabled": "paymentProcessingEnabled",
+      "riskReviewPeriodPassed": "riskReviewPeriodPassed",
+      "settlementDelayChanged": "settlementDelayChanged"
+    }
+  },
+  "nested": [
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskBalanceBlockReleasedNotificationRequest.Environment",
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskBalanceBlockReleasedNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskReserveWaiverAppliedNotificationRequest.Environment",
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskReserveWaiverAppliedNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskReserveWaiverRemovedNotificationRequest.Environment",
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskReserveWaiverRemovedNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskRollingReserveAppliedNotificationRequest.Environment",
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskRollingReserveAppliedNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskRollingReserveLiftedNotificationRequest.Environment",
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskRollingReserveLiftedNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskRollingReserveUpdatedNotificationRequest.Environment",
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskRollingReserveUpdatedNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskSettlementDelayLiftedNotificationRequest.Environment",
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskSettlementDelayLiftedNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskSettlementDelayNotificationRequest.Environment",
+    "Adyen.Webhooks.Managed.Risk.ManagedRiskSettlementDelayNotificationRequest.TypeValue",
+    "Adyen.Webhooks.Managed.Risk.SettlementDelayLiftedNotificationResource.Reason",
+    "Adyen.Webhooks.Managed.Risk.SettlementDelayNotificationResource.Reason"
+  ],
+  "operations": {},
+  "types": {
+    "Amount": "Amount",
+    "BalancePlatformNotificationResponse": "BalancePlatformNotificationResponse",
+    "ManagedRiskBalanceBlockReleasedNotificationRequest": "ManagedRiskBalanceBlockReleasedNotificationRequest",
+    "ManagedRiskReserveWaiverAppliedNotificationRequest": "ManagedRiskReserveWaiverAppliedNotificationRequest",
+    "ManagedRiskReserveWaiverRemovedNotificationRequest": "ManagedRiskReserveWaiverRemovedNotificationRequest",
+    "ManagedRiskRollingReserveAppliedNotificationRequest": "ManagedRiskRollingReserveAppliedNotificationRequest",
+    "ManagedRiskRollingReserveLiftedNotificationRequest": "ManagedRiskRollingReserveLiftedNotificationRequest",
+    "ManagedRiskRollingReserveUpdatedNotificationRequest": "ManagedRiskRollingReserveUpdatedNotificationRequest",
+    "ManagedRiskSettlementDelayLiftedNotificationRequest": "ManagedRiskSettlementDelayLiftedNotificationRequest",
+    "ManagedRiskSettlementDelayNotificationRequest": "ManagedRiskSettlementDelayNotificationRequest",
+    "ReleaseBlockedBalanceNotificationData": "ReleaseBlockedBalanceNotificationData",
+    "ReserveWaiverAppliedNotificationResource": "ReserveWaiverAppliedNotificationResource",
+    "ReserveWaiverRemovedNotificationResource": "ReserveWaiverRemovedNotificationResource",
+    "ResourceReference": "ResourceReference",
+    "RollingReserveLiftedNotificationResource": "RollingReserveLiftedNotificationResource",
+    "RollingReserveNotificationResource": "RollingReserveNotificationResource",
+    "SettlementDelayConfiguration": "SettlementDelayConfiguration",
+    "SettlementDelayLiftedNotificationResource": "SettlementDelayLiftedNotificationResource",
+    "SettlementDelayNotificationResource": "SettlementDelayNotificationResource"
+  }
+}

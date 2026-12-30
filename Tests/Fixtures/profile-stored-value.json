@@ -1,0 +1,12 @@
+{
+  "namespace": "Adyen.Stored.Value",
+  "module": "Adyen Stored Value",
+  "operations": {
+    "POST /changeStatus": "callAsFunction",
+    "POST /checkBalance": "callAsFunction",
+    "POST /issue": "callAsFunction",
+    "POST /load": "callAsFunction",
+    "POST /mergeBalance": "callAsFunction",
+    "POST /voidTransaction": "callAsFunction"
+  }
+}

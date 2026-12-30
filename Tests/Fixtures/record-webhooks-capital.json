@@ -1,0 +1,53 @@
+{
+  "calls": {},
+  "cases": {
+    "Adyen.Webhooks.Capital.DynamicOffer.ContractType": {
+      "cashAdvance": "cashAdvance",
+      "loan": "loan"
+    },
+    "Adyen.Webhooks.Capital.DynamicOffer.FinancingType": {
+      "businessFinancing": "businessFinancing",
+      "hardwareFinancing": "hardwareFinancing"
+    },
+    "Adyen.Webhooks.Capital.GrantOffer.ContractType": {
+      "cashAdvance": "cashAdvance",
+      "loan": "loan"
+    },
+    "Adyen.Webhooks.Capital.Status.Code": {
+      "Active": "active",
+      "Approved": "approved",
+      "Cancelled": "cancelled",
+      "Failed": "failed",
+      "Pending": "pending",
+      "Rejected": "rejected",
+      "Repaid": "repaid",
+      "Requested": "requested",
+      "Reviewing": "reviewing",
+      "Revoked": "revoked",
+      "WrittenOff": "writtenOff"
+    }
+  },
+  "nested": [
+    "Adyen.Webhooks.Capital.DynamicOffer.ContractType",
+    "Adyen.Webhooks.Capital.DynamicOffer.FinancingType",
+    "Adyen.Webhooks.Capital.GrantOffer.ContractType",
+    "Adyen.Webhooks.Capital.Status.Code"
+  ],
+  "operations": {},
+  "types": {
+    "Action": "Action",
+    "Amount": "Amount",
+    "Balance": "Balance",
+    "BalancePlatformNotificationResponse": "BalancePlatformNotificationResponse",
+    "DynamicOffer": "DynamicOffer",
+    "DynamicOfferRepayment": "DynamicOfferRepayment",
+    "Grant": "Grant",
+    "GrantCounterparty": "GrantCounterparty",
+    "GrantOffer": "GrantOffer",
+    "GrantOfferFee": "GrantOfferFee",
+    "Repayment": "Repayment",
+    "RepaymentTerm": "RepaymentTerm",
+    "Status": "Status",
+    "ThresholdRepayment": "ThresholdRepayment"
+  }
+}

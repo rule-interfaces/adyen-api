@@ -1,0 +1,46 @@
+{
+  "calls": {
+    "POST /createTestCardRanges": "createTestCardRanges.callAsFunction"
+  },
+  "cases": {
+    "Adyen.Test.Cards.TestCardRange.ExpiryMonth": {
+      "APRIL": "april",
+      "AUGUST": "august",
+      "DECEMBER": "december",
+      "FEBRUARY": "february",
+      "JANUARY": "january",
+      "JULY": "july",
+      "JUNE": "june",
+      "MARCH": "march",
+      "MAY": "may",
+      "NOVEMBER": "november",
+      "OCTOBER": "october",
+      "SEPTEMBER": "september"
+    },
+    "Adyen.Test.Cards.TestCardRange.ThreeDDirectoryServerResponse": {
+      "N": "n",
+      "U": "u",
+      "Y": "y"
+    },
+    "Adyen.Test.Cards.TestCardRangeCreationResult.CreationResultCode": {
+      "ALREADY_EXISTS": "alreadyExists",
+      "CREATED": "created",
+      "ERROR": "error"
+    }
+  },
+  "nested": [
+    "Adyen.Test.Cards.API.CreateTestCardRanges.RequestValues.CallAsFunction",
+    "Adyen.Test.Cards.TestCardRange.ExpiryMonth",
+    "Adyen.Test.Cards.TestCardRange.ThreeDDirectoryServerResponse",
+    "Adyen.Test.Cards.TestCardRangeCreationResult.CreationResultCode"
+  ],
+  "operations": {
+    "POST /createTestCardRanges": "createTestCardRanges.callAsFunction(_:)"
+  },
+  "types": {
+    "AvsAddress": "AvsAddress",
+    "CreateTestCardRangesResult": "CreateTestCardRangesResult",
+    "TestCardRange": "TestCardRange",
+    "TestCardRangeCreationResult": "TestCardRangeCreationResult"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "calls": {
+    "POST /confirmThirdParty": "confirmThirdParty.callAsFunction",
+    "POST /declineThirdParty": "declineThirdParty.callAsFunction",
+    "POST /payout": "payout.callAsFunction",
+    "POST /storeDetail": "storeDetail.callAsFunction",
+    "POST /storeDetailAndSubmitThirdParty": "storeDetailAndSubmitThirdParty.callAsFunction",
+    "POST /submitThirdParty": "submitThirdParty.callAsFunction"
+  },
+  "cases": {
+    "Adyen.Payout.API.Payout.RequestValues.CallAsFunction.ShopperInteraction": {
+      "ContAuth": "contAuth",
+      "Ecommerce": "ecommerce",
+      "Moto": "moto",
+      "POS": "pos"
+    },
+    "Adyen.Payout.API.StoreDetail.RequestValues.CallAsFunction.EntityType": {
+      "Company": "company",
+      "NaturalPerson": "naturalPerson"
+    },
+    "Adyen.Payout.API.StoreDetailAndSubmitThirdParty.RequestValues.CallAsFunction.EntityType": {
+      "Company": "company",
+      "NaturalPerson": "naturalPerson"
+    },
+    "Adyen.Payout.API.SubmitThirdParty.RequestValues.CallAsFunction.EntityType": {
+      "Company": "company",
+      "NaturalPerson": "naturalPerson"
+    },
+    "Adyen.Payout.PayoutResponse.ResultCode": {
+      "AuthenticationFinished": "authenticationFinished",
+      "AuthenticationNotRequired": "authenticationNotRequired",
+      "Authorised": "authorised",
+      "Cancelled": "cancelled",
+      "ChallengeShopper": "challengeShopper",
+      "Error": "error",
+      "IdentifyShopper": "identifyShopper",
+      "PartiallyAuthorised": "partiallyAuthorised",
+      "Pending": "pending",
+      "PresentToShopper": "presentToShopper",
+      "Received": "received",
+      "RedirectShopper": "redirectShopper",
+      "Refused": "refused",
+      "Success": "success"
+    },
+    "Adyen.Payout.Recurring.Contract": {
+      "EXTERNAL": "external",
+      "ONECLICK": "oneclick",
+      "ONECLICK,RECURRING": "oneclickRecurring",
+      "PAYOUT": "payout",
+      "RECURRING": "recurring"
+    },
+    "Adyen.Payout.Recurring.TokenService": {
+      "AMEXTOKENSERVICE": "amextokenservice",
+      "MCTOKENSERVICE": "mctokenservice",
+      "TOKEN_SHARING": "tokenSharing",
+      "VISATOKENSERVICE": "visatokenservice"
+    }
+  },
+  "nested": [
+    "Adyen.Payout.API.ConfirmThirdParty.RequestValues.CallAsFunction",
+    "Adyen.Payout.API.DeclineThirdParty.RequestValues.CallAsFunction",
+    "Adyen.Payout.API.Payout.RequestValues.CallAsFunction",
+    "Adyen.Payout.API.Payout.RequestValues.CallAsFunction.ShopperInteraction",
+    "Adyen.Payout.API.StoreDetail.RequestValues.CallAsFunction",
+    "Adyen.Payout.API.StoreDetail.RequestValues.CallAsFunction.EntityType",
+    "Adyen.Payout.API.StoreDetailAndSubmitThirdParty.RequestValues.CallAsFunction",
+    "Adyen.Payout.API.StoreDetailAndSubmitThirdParty.RequestValues.CallAsFunction.EntityType",
+    "Adyen.Payout.API.SubmitThirdParty.RequestValues.CallAsFunction",
+    "Adyen.Payout.API.SubmitThirdParty.RequestValues.CallAsFunction.EntityType",
+    "Adyen.Payout.PayoutResponse.ResultCode",
+    "Adyen.Payout.Recurring.Contract",
+    "Adyen.Payout.Recurring.TokenService"
+  ],
+  "operations": {
+    "POST /confirmThirdParty": "confirmThirdParty.callAsFunction(_:)",
+    "POST /declineThirdParty": "declineThirdParty.callAsFunction(_:)",
+    "POST /payout": "payout.callAsFunction(_:)",
+    "POST /storeDetail": "storeDetail.callAsFunction(_:)",
+    "POST /storeDetailAndSubmitThirdParty": "storeDetailAndSubmitThirdParty.callAsFunction(_:)",
+    "POST /submitThirdParty": "submitThirdParty.callAsFunction(_:)"
+  },
+  "types": {
+    "Address": "Address",
+    "Amount": "Amount",
+    "BankAccount": "BankAccount",
+    "Card": "Card",
+    "FraudCheckResult": "FraudCheckResult",
+    "FraudCheckResultWrapper": "FraudCheckResultWrapper",
+    "FraudResult": "FraudResult",
+    "FundSource": "FundSource",
+    "ModifyResponse": "ModifyResponse",
+    "Name": "Name",
+    "PayoutResponse": "PayoutResponse",
+    "Recurring": "Recurring",
+    "StoreDetailAndSubmitResponse": "StoreDetailAndSubmitResponse",
+    "StoreDetailResponse": "StoreDetailResponse",
+    "SubmitResponse": "SubmitResponse"
+  }
+}

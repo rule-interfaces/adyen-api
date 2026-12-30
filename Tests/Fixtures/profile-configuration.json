@@ -1,0 +1,824 @@
+{
+  "namespace": "Adyen.Configuration",
+  "module": "Adyen Configuration",
+  "paths": {
+    "/balanceAccounts/{id}": "/balanceAccounts/{balanceAccountId}",
+    "/balanceAccounts/{id}/paymentInstruments": "/balanceAccounts/{balanceAccountId}/paymentInstruments",
+    "/balanceAccounts/{id}/transactionRules": "/balanceAccounts/{balanceAccountId}/transactionRules",
+    "/balancePlatforms/{id}": "/balancePlatforms/{balancePlatformId}",
+    "/balancePlatforms/{id}/accountHolders": "/balancePlatforms/{balancePlatformId}/accountHolders",
+    "/balancePlatforms/{id}/transactionRules": "/balancePlatforms/{balancePlatformId}/transactionRules",
+    "/paymentInstruments/{id}": "/paymentInstruments/{paymentInstrumentId}",
+    "/paymentInstruments/{id}/networkTokenActivationData": "/paymentInstruments/{paymentInstrumentId}/networkTokenActivationData",
+    "/paymentInstruments/{id}/networkTokens": "/paymentInstruments/{paymentInstrumentId}/networkTokens",
+    "/paymentInstruments/{id}/reveal": "/paymentInstruments/{paymentInstrumentId}/reveal",
+    "/paymentInstruments/{id}/transactionRules": "/paymentInstruments/{paymentInstrumentId}/transactionRules",
+    "/registeredDevices/{id}": "/registeredDevices/{deviceId}",
+    "/balanceAccounts/{id}/transferLimits": "/balanceAccounts/{balanceAccountId}/transferLimits",
+    "/balanceAccounts/{id}/transferLimits/approve": "/balanceAccounts/{balanceAccountId}/transferLimits/approve",
+    "/balanceAccounts/{id}/transferLimits/current": "/balanceAccounts/{balanceAccountId}/transferLimits/current",
+    "/balanceAccounts/{id}/transferLimits/{transferLimitId}": "/balanceAccounts/{balanceAccountId}/transferLimits/{transferLimitId}",
+    "/balancePlatforms/{id}/transferLimits": "/balancePlatforms/{balancePlatformId}/transferLimits",
+    "/balancePlatforms/{id}/transferLimits/{transferLimitId}": "/balancePlatforms/{balancePlatformId}/transferLimits/{transferLimitId}"
+  },
+  "operations": {
+    "GET /accountHolders/{id}/balanceAccounts": "list",
+    "GET /accountHolders/{id}/transactionRules": "list",
+    "GET /balanceAccounts/{balanceAccountId}/sweeps": "list",
+    "GET /balanceAccounts/{balanceAccountId}/paymentInstruments": "list",
+    "GET /balanceAccounts/{balanceAccountId}/transactionRules": "list",
+    "GET /balancePlatforms/{balancePlatformId}/accountHolders": "list",
+    "GET /balancePlatforms/{balancePlatformId}/transactionRules": "list",
+    "GET /cardorders": "list",
+    "GET /cardorders/{id}/items": "list",
+    "GET /grantOffers": "list",
+    "GET /paymentInstrumentGroups/{id}/transactionRules": "list",
+    "POST /paymentInstruments/reveal": "callAsFunction",
+    "GET /paymentInstruments/{paymentInstrumentId}/networkTokens": "list",
+    "GET /paymentInstruments/{paymentInstrumentId}/transactionRules": "list",
+    "POST /pins/change": "callAsFunction",
+    "POST /pins/reveal": "callAsFunction",
+    "GET /registeredDevices": "list",
+    "POST /transferRoutes/calculate": "callAsFunction",
+    "POST /validateBankAccountIdentification": "callAsFunction",
+    "POST /balanceAccounts/{balanceAccountId}/closeSalesDay": "closeSalesDay",
+    "GET /balanceAccounts/{balanceAccountId}/payoutSchedules": "list",
+    "GET /balanceAccounts/{balanceAccountId}/payoutSchedules/{id}/executions": "list",
+    "GET /balanceAccounts/{balanceAccountId}/recurringTopUps": "list",
+    "GET /balanceAccounts/{balanceAccountId}/sweeps/{sweepId}/executions": "list",
+    "GET /balanceAccounts/{balanceAccountId}/transferLimits": "list",
+    "POST /balanceAccounts/{balanceAccountId}/transferLimits/approve": "callAsFunction",
+    "GET /balanceAccounts/{balanceAccountId}/transferLimits/current": "list",
+    "GET /balancePlatforms/{balancePlatformId}/payoutSchedules": "list",
+    "GET /balancePlatforms/{balancePlatformId}/webhooks/{webhookId}/settings": "list",
+    "GET /balancePlatforms/{balancePlatformId}/transferLimits": "list",
+    "GET /mandates": "list",
+    "POST /mandates/{mandateId}/cancel": "cancel",
+    "GET /paymentInstruments/{paymentInstrumentId}/authorisedCardUsers": "list",
+    "GET /scaAssociations": "list",
+    "POST /scaDevices/{deviceId}/scaAssociations": "createScaAssociation"
+  },
+  "steps": {
+    "/accountHolders/{id}": "accountHolder",
+    "/balanceAccounts/{balanceAccountId}": "balanceAccount",
+    "/balanceAccounts/{balanceAccountId}/sweeps/{sweepId}": "sweep",
+    "/balancePlatforms/{balancePlatformId}": "balancePlatform",
+    "/cardorders/{id}": "cardorder",
+    "/grantAccounts/{id}": "grantAccount",
+    "/grantOffers/{grantOfferId}": "grantOffer",
+    "/networkTokens/{networkTokenId}": "networkToken",
+    "/paymentInstrumentGroups/{id}": "paymentInstrumentGroup",
+    "/paymentInstruments/{paymentInstrumentId}": "paymentInstrument",
+    "/registeredDevices/{deviceId}": "registeredDevice",
+    "/transactionRules/{transactionRuleId}": "transactionRule",
+    "/balanceAccounts/{balanceAccountId}/payoutSchedules/{id}": "payoutSchedule",
+    "/balanceAccounts/{balanceAccountId}/recurringTopUps/{topUpId}": "recurringTopUp",
+    "/balanceAccounts/{balanceAccountId}/transferLimits/{transferLimitId}": "transferLimit",
+    "/balancePlatforms/{balancePlatformId}/payoutSchedules/{id}": "payoutSchedule",
+    "/balancePlatforms/{balancePlatformId}/webhooks/{webhookId}": "webhook",
+    "/balancePlatforms/{balancePlatformId}/webhooks/{webhookId}/settings/{settingId}": "setting",
+    "/balancePlatforms/{balancePlatformId}/transferLimits/{transferLimitId}": "transferLimit",
+    "/mandates/{mandateId}": "mandate",
+    "/scaDevices/{deviceId}": "scaDevice"
+  },
+  "corrections": {
+    "paths": {
+      "/balanceAccounts/{balanceAccountId}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "balanceAccountId",
+              "in": "path",
+              "description": "The unique identifier of the balance account.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "patch": {
+          "parameters": [
+            {
+              "name": "balanceAccountId",
+              "in": "path",
+              "description": "The unique identifier of the balance account.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/balanceAccounts/{balanceAccountId}/paymentInstruments": {
+        "get": {
+          "parameters": [
+            {
+              "name": "balanceAccountId",
+              "in": "path",
+              "description": "The unique identifier of the balance account.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "offset",
+              "in": "query",
+              "description": "The number of items that you want to skip.",
+              "required": false,
+              "style": "form",
+              "explode": true,
+              "schema": {
+                "type": "integer",
+                "format": "int32"
+              }
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "description": "The number of items returned per page, maximum 100 items. By default, the response returns 10 items per page.",
+              "required": false,
+              "style": "form",
+              "explode": true,
+              "schema": {
+                "type": "integer",
+                "format": "int32"
+              }
+            },
+            {
+              "name": "status",
+              "in": "query",
+              "description": "The status of the payment instruments that you want to get. By default, the response includes payment instruments with any status.",
+              "required": false,
+              "style": "form",
+              "explode": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/balanceAccounts/{balanceAccountId}/transactionRules": {
+        "get": {
+          "parameters": [
+            {
+              "name": "balanceAccountId",
+              "in": "path",
+              "description": "The unique identifier of the balance account.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/balancePlatforms/{balancePlatformId}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "balancePlatformId",
+              "in": "path",
+              "description": "The unique identifier of the balance platform.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/balancePlatforms/{balancePlatformId}/accountHolders": {
+        "get": {
+          "parameters": [
+            {
+              "name": "balancePlatformId",
+              "in": "path",
+              "description": "The unique identifier of the balance platform.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "offset",
+              "in": "query",
+              "description": "The number of items that you want to skip.",
+              "required": false,
+              "style": "form",
+              "explode": true,
+              "schema": {
+                "type": "integer",
+                "format": "int32"
+              }
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "description": "The number of items returned per page, maximum 100 items. By default, the response returns 10 items per page.",
+              "required": false,
+              "style": "form",
+              "explode": true,
+              "schema": {
+                "type": "integer",
+                "format": "int32"
+              }
+            }
+          ]
+        }
+      },
+      "/balancePlatforms/{balancePlatformId}/transactionRules": {
+        "get": {
+          "parameters": [
+            {
+              "name": "balancePlatformId",
+              "in": "path",
+              "description": "The unique identifier of the balance platform.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/grantAccounts/{id}": {
+        "get": {
+          "x-deprecated": "Use the `/grantAccounts/{id}` endpoint from the [Capital API](https://docs.adyen.com/api-explorer/capital/latest/get/grantAccounts/(id)) instead."
+        }
+      },
+      "/grantOffers": {
+        "get": {
+          "x-deprecated": "Use the `/grantOffers` endpoint from the [Capital API](https://docs.adyen.com/api-explorer/capital/latest/get/grantOffers) instead."
+        }
+      },
+      "/grantOffers/{grantOfferId}": {
+        "get": {
+          "x-deprecated": "Use the `/grantOffers/{id}` endpoint from the [Capital API](https://docs.adyen.com/api-explorer/capital/latest/get/grantOffers/(id)) instead."
+        }
+      },
+      "/paymentInstruments/{paymentInstrumentId}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "paymentInstrumentId",
+              "in": "path",
+              "description": "The unique identifier of the payment instrument.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "patch": {
+          "parameters": [
+            {
+              "name": "paymentInstrumentId",
+              "in": "path",
+              "description": "The unique identifier of the payment instrument.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/paymentInstruments/{paymentInstrumentId}/networkTokenActivationData": {
+        "get": {
+          "parameters": [
+            {
+              "name": "paymentInstrumentId",
+              "in": "path",
+              "description": "The unique identifier of the payment instrument.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "paymentInstrumentId",
+              "in": "path",
+              "description": "The unique identifier of the payment instrument.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/paymentInstruments/{paymentInstrumentId}/networkTokens": {
+        "get": {
+          "parameters": [
+            {
+              "name": "paymentInstrumentId",
+              "in": "path",
+              "description": "The unique identifier of the payment instrument.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/paymentInstruments/{paymentInstrumentId}/reveal": {
+        "get": {
+          "parameters": [
+            {
+              "name": "paymentInstrumentId",
+              "in": "path",
+              "description": "The unique identifier of the payment instrument.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/paymentInstruments/{paymentInstrumentId}/transactionRules": {
+        "get": {
+          "parameters": [
+            {
+              "name": "paymentInstrumentId",
+              "in": "path",
+              "description": "The unique identifier of the payment instrument.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/registeredDevices/{deviceId}": {
+        "delete": {
+          "parameters": [
+            {
+              "name": "deviceId",
+              "in": "path",
+              "description": "The unique identifier of the SCA device.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "paymentInstrumentId",
+              "in": "query",
+              "description": "The unique identifier of the payment instrument linked to the SCA device.",
+              "required": true,
+              "style": "form",
+              "explode": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "patch": {
+          "parameters": [
+            {
+              "name": "deviceId",
+              "in": "path",
+              "description": "The unique identifier of the SCA device. You obtain this `id` in the response of a POST&nbsp;[/registeredDevices](https://docs.adyen.com/api-explorer/balanceplatform/2/post/registeredDevices#responses-200-id) request.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/balanceAccounts/{balanceAccountId}/transferLimits": {
+        "get": {
+          "parameters": [
+            {
+              "name": "balanceAccountId",
+              "in": "path",
+              "description": "The unique identifier of the balance account.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "scope",
+              "in": "query",
+              "description": "The scope to which the transfer limit applies. Possible values:\n* **perTransaction**: you set a maximum amount for each transfer made from the balance account or balance platform.\n* **perDay**: you set a maximum total amount for all transfers made from the balance account or balance platform in a day.",
+              "required": false,
+              "style": "form",
+              "explode": true,
+              "schema": {
+                "$ref": "#/components/schemas/Scope"
+              }
+            },
+            {
+              "name": "transferType",
+              "in": "query",
+              "description": "The type of transfer to which the limit applies. Possible values:\n* **instant**: the limit applies to transfers with an **instant** priority.\n* **all**: the limit applies to all transfers, regardless of priority.",
+              "required": false,
+              "style": "form",
+              "explode": true,
+              "schema": {
+                "$ref": "#/components/schemas/TransferType"
+              }
+            },
+            {
+              "name": "status",
+              "in": "query",
+              "description": "The status of the transfer limit. Possible values:   \n* **active**: the limit is currently active.\n* **inactive**: the limit is currently inactive.\n* **pendingSCA**: the limit is pending until your user performs SCA.\n* **scheduled**: the limit is scheduled to become active at a future date.",
+              "required": false,
+              "style": "form",
+              "explode": true,
+              "schema": {
+                "$ref": "#/components/schemas/LimitStatus"
+              }
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "WWW-Authenticate",
+              "in": "header",
+              "description": "Header for authenticating through SCA",
+              "required": false,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              },
+              "example": "SCA realm=\"TransferLimit\" auth-param1=\"eyJjaGFsbGVuZ2UiOiJiVlV6ZW5wek0waFNl...\""
+            },
+            {
+              "name": "balanceAccountId",
+              "in": "path",
+              "description": "The unique identifier of the balance account.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/balanceAccounts/{balanceAccountId}/transferLimits/approve": {
+        "post": {
+          "parameters": [
+            {
+              "name": "WWW-Authenticate",
+              "in": "header",
+              "description": "Header for authenticating using SCA.",
+              "required": false,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              },
+              "example": "SCA realm=\"TransferLimit\" auth-param1=\"eyJjaGFsbGVuZ2UiOiJiVlV6ZW5wek0waFNl...\""
+            },
+            {
+              "name": "balanceAccountId",
+              "in": "path",
+              "description": "The unique identifier of the balance account.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/balanceAccounts/{balanceAccountId}/transferLimits/current": {
+        "get": {
+          "parameters": [
+            {
+              "name": "balanceAccountId",
+              "in": "path",
+              "description": "The unique identifier of the balance account.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "scope",
+              "in": "query",
+              "description": "The scope to which the transfer limit applies. Possible values:\n* **perTransaction**: you set a maximum amount for each transfer made from the balance account or balance platform.\n* **perDay**: you set a maximum total amount for all transfers made from the balance account or balance platform in a day.",
+              "required": false,
+              "style": "form",
+              "explode": true,
+              "schema": {
+                "$ref": "#/components/schemas/Scope"
+              }
+            },
+            {
+              "name": "transferType",
+              "in": "query",
+              "description": "The type of transfer to which the limit applies. Possible values:\n* **instant**: the limit applies to transfers with an **instant** priority.\n* **all**: the limit applies to all transfers, regardless of priority.",
+              "required": false,
+              "style": "form",
+              "explode": true,
+              "schema": {
+                "$ref": "#/components/schemas/TransferType"
+              }
+            }
+          ]
+        }
+      },
+      "/balanceAccounts/{balanceAccountId}/transferLimits/{transferLimitId}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "balanceAccountId",
+              "in": "path",
+              "description": "The unique identifier of the balance account.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "transferLimitId",
+              "in": "path",
+              "description": "The unique identifier of the transfer limit.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "delete": {
+          "parameters": [
+            {
+              "name": "balanceAccountId",
+              "in": "path",
+              "description": "The unique identifier of the balance account.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "transferLimitId",
+              "in": "path",
+              "description": "The unique identifier of the transfer limit.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/balancePlatforms/{balancePlatformId}/transferLimits": {
+        "get": {
+          "parameters": [
+            {
+              "name": "balancePlatformId",
+              "in": "path",
+              "description": "The unique identifier of the balance platform.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "scope",
+              "in": "query",
+              "description": "The scope to which the transfer limit applies. Possible values:\n* **perTransaction**: you set a maximum amount for each transfer made from the balance account or balance platform.\n* **perDay**: you set a maximum total amount for all transfers made from the balance account or balance platform in a day.",
+              "required": false,
+              "style": "form",
+              "explode": true,
+              "schema": {
+                "$ref": "#/components/schemas/Scope"
+              }
+            },
+            {
+              "name": "transferType",
+              "in": "query",
+              "description": "The type of transfer to which the limit applies. Possible values:\n* **instant**: the limit applies to transfers with an **instant** priority.\n* **all**: the limit applies to all transfers, regardless of priority.",
+              "required": false,
+              "style": "form",
+              "explode": true,
+              "schema": {
+                "$ref": "#/components/schemas/TransferType"
+              }
+            },
+            {
+              "name": "status",
+              "in": "query",
+              "description": "The status of the transfer limit. Possible values:   \n* **active**: the limit is currently active.\n* **inactive**: the limit is currently inactive.\n* **pendingSCA**: the limit is pending until your user performs SCA.\n* **scheduled**: the limit is scheduled to become active at a future date.",
+              "required": false,
+              "style": "form",
+              "explode": true,
+              "schema": {
+                "$ref": "#/components/schemas/LimitStatus"
+              }
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "balancePlatformId",
+              "in": "path",
+              "description": "The unique identifier of the balance platform.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/balancePlatforms/{balancePlatformId}/transferLimits/{transferLimitId}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "balancePlatformId",
+              "in": "path",
+              "description": "The unique identifier of the balance platform.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "transferLimitId",
+              "in": "path",
+              "description": "The unique identifier of the transfer limit.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "delete": {
+          "parameters": [
+            {
+              "name": "balancePlatformId",
+              "in": "path",
+              "description": "The unique identifier of the balance platform.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "transferLimitId",
+              "in": "path",
+              "description": "The unique identifier of the transfer limit.",
+              "required": true,
+              "style": "simple",
+              "explode": false,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "components": {
+      "schemas": {
+        "Authentication": {
+          "properties": {
+            "password": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "Card": {
+          "properties": {
+            "cvc": {
+              "x-sensitive": true
+            },
+            "number": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "PaymentInstrumentRevealInfo": {
+          "properties": {
+            "cvc": {
+              "x-sensitive": true
+            },
+            "pan": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "PaymentInstrumentRevealRequest": {
+          "properties": {
+            "encryptedKey": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "PaymentInstrumentRevealResponse": {
+          "properties": {
+            "encryptedData": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "PinChangeRequest": {
+          "properties": {
+            "encryptedKey": {
+              "x-sensitive": true
+            },
+            "encryptedPinBlock": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "RevealPinRequest": {
+          "properties": {
+            "encryptedKey": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "RevealPinResponse": {
+          "properties": {
+            "encryptedPinBlock": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

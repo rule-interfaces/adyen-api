@@ -1,0 +1,601 @@
+{
+  "namespace": "Adyen.Management",
+  "module": "Adyen Management",
+  "decimals": [
+    "/components/schemas/Currency/properties/percentage",
+    "/components/schemas/TerminalProductPrice/properties/value"
+  ],
+  "operations": {
+    "GET /companies": "list",
+    "GET /companies/{companyId}/androidApps": "list",
+    "GET /companies/{companyId}/androidCertificates": "list",
+    "GET /companies/{companyId}/apiCredentials": "list",
+    "GET /companies/{companyId}/apiCredentials/{apiCredentialId}/allowedOrigins": "list",
+    "POST /companies/{companyId}/apiCredentials/{apiCredentialId}/generateApiKey": "generateApiKey",
+    "POST /companies/{companyId}/apiCredentials/{apiCredentialId}/generateClientKey": "generateClientKey",
+    "GET /companies/{companyId}/billingEntities": "list",
+    "GET /companies/{companyId}/merchants": "list",
+    "GET /companies/{companyId}/shippingLocations": "list",
+    "GET /companies/{companyId}/terminalActions": "list",
+    "GET /companies/{companyId}/terminalModels": "list",
+    "GET /companies/{companyId}/terminalOrders": "list",
+    "POST /companies/{companyId}/terminalOrders/{orderId}/cancel": "cancel",
+    "GET /companies/{companyId}/terminalProducts": "list",
+    "GET /companies/{companyId}/users": "list",
+    "GET /companies/{companyId}/webhooks": "list",
+    "POST /companies/{companyId}/webhooks/{webhookId}/generateHmac": "generateHmac",
+    "POST /companies/{companyId}/webhooks/{webhookId}/test": "test",
+    "GET /me/allowedOrigins": "list",
+    "POST /me/generateClientKey": "callAsFunction",
+    "GET /merchants": "list",
+    "POST /merchants/{merchantId}/activate": "activate",
+    "GET /merchants/{merchantId}/apiCredentials": "list",
+    "GET /merchants/{merchantId}/apiCredentials/{apiCredentialId}/allowedOrigins": "list",
+    "POST /merchants/{merchantId}/apiCredentials/{apiCredentialId}/generateApiKey": "generateApiKey",
+    "POST /merchants/{merchantId}/apiCredentials/{apiCredentialId}/generateClientKey": "generateClientKey",
+    "GET /merchants/{merchantId}/billingEntities": "list",
+    "GET /merchants/{merchantId}/paymentMethodSettings": "list",
+    "POST /merchants/{merchantId}/paymentMethodSettings/{paymentMethodId}/addApplePayDomains": "addApplePayDomains",
+    "GET /merchants/{merchantId}/paymentMethodSettings/{paymentMethodId}/getApplePayDomains": "callAsFunction",
+    "GET /merchants/{merchantId}/payoutSettings": "list",
+    "GET /merchants/{merchantId}/shippingLocations": "list",
+    "GET /merchants/{merchantId}/splitConfigurations": "list",
+    "GET /merchants/{merchantId}/stores": "list",
+    "GET /merchants/{merchantId}/terminalModels": "list",
+    "GET /merchants/{merchantId}/terminalOrders": "list",
+    "POST /merchants/{merchantId}/terminalOrders/{orderId}/cancel": "cancel",
+    "GET /merchants/{merchantId}/terminalProducts": "list",
+    "GET /merchants/{merchantId}/users": "list",
+    "GET /merchants/{merchantId}/webhooks": "list",
+    "POST /merchants/{merchantId}/webhooks/{webhookId}/generateHmac": "generateHmac",
+    "POST /merchants/{merchantId}/webhooks/{webhookId}/test": "test",
+    "GET /stores": "list",
+    "GET /terminals": "list",
+    "POST /terminals/scheduleActions": "callAsFunction",
+    "POST /terminals/{terminalId}/reassign": "reassign",
+    "GET /companies/{companyId}/clientCertificates": "list",
+    "GET /companies/{companyId}/terminalThemes": "list",
+    "POST /companies/{companyId}/terminalThemes/unapply": "callAsFunction",
+    "POST /companies/{companyId}/terminalThemes/{id}/apply": "apply",
+    "POST /companies/{companyId}/terminalThemes/{id}/assets/replace": "callAsFunction",
+    "GET /merchants/{merchantId}/terminalThemes": "list",
+    "POST /merchants/{merchantId}/terminalThemes/unapply": "callAsFunction",
+    "POST /merchants/{merchantId}/terminalThemes/{id}/apply": "apply",
+    "POST /merchants/{merchantId}/terminalThemes/{id}/assets/replace": "callAsFunction",
+    "POST /stores/{storeId}/terminalThemes/unapply": "callAsFunction",
+    "POST /stores/{storeId}/terminalThemes/{id}/apply": "apply",
+    "POST /terminals/{terminalId}/terminalThemes/unapply": "callAsFunction",
+    "POST /terminals/{terminalId}/terminalThemes/{id}/apply": "apply",
+    "POST /merchants/{merchantId}/splitConfigurations/{splitConfigurationId}": "createRule",
+    "PATCH /merchants/{merchantId}/splitConfigurations/{splitConfigurationId}": "update",
+    "POST /companies/{companyId}/nonprofits": "createNonprofit"
+  },
+  "steps": {
+    "/companies/{companyId}": "company",
+    "/companies/{companyId}/androidApps/{id}": "androidApp",
+    "/companies/{companyId}/apiCredentials/{apiCredentialId}": "apiCredential",
+    "/companies/{companyId}/apiCredentials/{apiCredentialId}/allowedOrigins/{originId}": "allowedOrigin",
+    "/companies/{companyId}/terminalActions/{actionId}": "terminalAction",
+    "/companies/{companyId}/terminalOrders/{orderId}": "terminalOrder",
+    "/companies/{companyId}/users/{userId}": "user",
+    "/companies/{companyId}/webhooks/{webhookId}": "webhook",
+    "/me/allowedOrigins/{originId}": "allowedOrigin",
+    "/merchants/{merchantId}": "merchant",
+    "/merchants/{merchantId}/apiCredentials/{apiCredentialId}": "apiCredential",
+    "/merchants/{merchantId}/apiCredentials/{apiCredentialId}/allowedOrigins/{originId}": "allowedOrigin",
+    "/merchants/{merchantId}/paymentMethodSettings/{paymentMethodId}": "paymentMethodSetting",
+    "/merchants/{merchantId}/payoutSettings/{payoutSettingsId}": "payoutSetting",
+    "/merchants/{merchantId}/splitConfigurations/{splitConfigurationId}": "splitConfiguration",
+    "/merchants/{merchantId}/splitConfigurations/{splitConfigurationId}/rules/{ruleId}": "rule",
+    "/merchants/{merchantId}/stores/{reference}": "storeWithReference",
+    "/merchants/{merchantId}/stores/{storeId}": "store",
+    "/merchants/{merchantId}/terminalOrders/{orderId}": "terminalOrder",
+    "/merchants/{merchantId}/users/{userId}": "user",
+    "/merchants/{merchantId}/webhooks/{webhookId}": "webhook",
+    "/stores/{storeId}": "store",
+    "/terminals/{terminalId}": "terminal",
+    "/companies/{companyId}/campaignManagement/accountHolders/{accountHolderId}": "accountHolder",
+    "/companies/{companyId}/terminalThemes/{id}": "terminalTheme",
+    "/merchants/{merchantId}/terminalThemes/{id}": "terminalTheme",
+    "/stores/{storeId}/terminalThemes/{id}": "terminalTheme",
+    "/terminals/{terminalId}/terminalThemes/{id}": "terminalTheme",
+    "/companies/{companyId}/campaignManagement/{donationCampaignId}": "donationCampaign",
+    "/merchants/{merchantId}/splitConfigurations/{splitConfigurationId}/rules/{ruleId}/splitLogic/{splitLogicId}": "splitLogic"
+  },
+  "corrections": {
+    "paths": {
+      "/merchants": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/activate": {
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/apiCredentials": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/apiCredentials/{apiCredentialId}": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "patch": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/apiCredentials/{apiCredentialId}/allowedOrigins": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/apiCredentials/{apiCredentialId}/allowedOrigins/{originId}": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/apiCredentials/{apiCredentialId}/generateApiKey": {
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/apiCredentials/{apiCredentialId}/generateClientKey": {
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/billingEntities": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/paymentMethodSettings": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/paymentMethodSettings/{paymentMethodId}": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "patch": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/paymentMethodSettings/{paymentMethodId}/getApplePayDomains": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/payoutSettings": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/payoutSettings/{payoutSettingsId}": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "patch": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/shippingLocations": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/splitConfigurations": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/splitConfigurations/{splitConfigurationId}": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "post": {
+          "responses": {
+            "204": null
+          }
+        },
+        "delete": {
+          "responses": {
+            "204": null
+          }
+        },
+        "patch": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/splitConfigurations/{splitConfigurationId}/rules/{ruleId}": {
+        "delete": {
+          "responses": {
+            "204": null
+          }
+        },
+        "patch": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/splitConfigurations/{splitConfigurationId}/rules/{ruleId}/splitLogic/{splitLogicId}": {
+        "patch": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/stores": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/stores/{reference}/terminalLogos": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "patch": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/stores/{reference}/terminalSettings": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "patch": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/stores/{storeId}": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "patch": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/terminalLogos": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "patch": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/terminalModels": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/terminalOrders": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/terminalOrders/{orderId}": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "patch": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/terminalOrders/{orderId}/cancel": {
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/terminalProducts": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/terminalSettings": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "patch": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/users": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/users/{userId}": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "patch": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/webhooks": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/webhooks/{webhookId}": {
+        "get": {
+          "responses": {
+            "204": null
+          }
+        },
+        "patch": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/webhooks/{webhookId}/generateHmac": {
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      },
+      "/merchants/{merchantId}/webhooks/{webhookId}/test": {
+        "post": {
+          "responses": {
+            "204": null
+          }
+        }
+      }
+    },
+    "components": {
+      "schemas": {
+        "CreateApiCredentialResponse": {
+          "properties": {
+            "apiKey": {
+              "x-sensitive": true
+            },
+            "password": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "CreateCompanyApiCredentialResponse": {
+          "properties": {
+            "apiKey": {
+              "x-sensitive": true
+            },
+            "password": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "CreateCompanyWebhookRequest": {
+          "properties": {
+            "password": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "CreateMerchantWebhookRequest": {
+          "properties": {
+            "password": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "GenerateApiKeyResponse": {
+          "properties": {
+            "apiKey": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "GenerateHmacKeyResponse": {
+          "properties": {
+            "hmacKey": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "GivexInfo": {
+          "properties": {
+            "password": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "GivexResponseInfo": {
+          "properties": {
+            "password": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "Passcodes": {
+          "properties": {
+            "adminMenuPin": {
+              "x-sensitive": true
+            },
+            "refundPin": {
+              "x-sensitive": true
+            },
+            "screenLockPin": {
+              "x-sensitive": true
+            },
+            "txMenuPin": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "UpdateCompanyWebhookRequest": {
+          "properties": {
+            "password": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "UpdateMerchantWebhookRequest": {
+          "properties": {
+            "password": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "Url": {
+          "properties": {
+            "password": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

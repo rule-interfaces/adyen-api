@@ -1,0 +1,63 @@
+{
+  "calls": {
+    "POST /createPermit": "createPermit.callAsFunction",
+    "POST /disable": "disable.callAsFunction",
+    "POST /disablePermit": "disablePermit.callAsFunction",
+    "POST /listRecurringDetails": "listRecurringDetails.callAsFunction",
+    "POST /notifyShopper": "notifyShopper.callAsFunction",
+    "POST /scheduleAccountUpdater": "scheduleAccountUpdater.callAsFunction"
+  },
+  "cases": {
+    "Adyen.Recurring.RecurringContract.Contract": {
+      "EXTERNAL": "external",
+      "ONECLICK": "oneclick",
+      "ONECLICK,RECURRING": "oneclickRecurring",
+      "PAYOUT": "payout",
+      "RECURRING": "recurring"
+    },
+    "Adyen.Recurring.RecurringContract.TokenService": {
+      "AMEXTOKENSERVICE": "amextokenservice",
+      "MCTOKENSERVICE": "mctokenservice",
+      "TOKEN_SHARING": "tokenSharing",
+      "VISATOKENSERVICE": "visatokenservice"
+    }
+  },
+  "nested": [
+    "Adyen.Recurring.API.CreatePermit.RequestValues.CallAsFunction",
+    "Adyen.Recurring.API.Disable.RequestValues.CallAsFunction",
+    "Adyen.Recurring.API.DisablePermit.RequestValues.CallAsFunction",
+    "Adyen.Recurring.API.ListRecurringDetails.RequestValues.CallAsFunction",
+    "Adyen.Recurring.API.NotifyShopper.RequestValues.CallAsFunction",
+    "Adyen.Recurring.API.ScheduleAccountUpdater.RequestValues.CallAsFunction",
+    "Adyen.Recurring.RecurringContract.Contract",
+    "Adyen.Recurring.RecurringContract.TokenService"
+  ],
+  "operations": {
+    "POST /createPermit": "createPermit.callAsFunction(_:)",
+    "POST /disable": "disable.callAsFunction(_:)",
+    "POST /disablePermit": "disablePermit.callAsFunction(_:)",
+    "POST /listRecurringDetails": "listRecurringDetails.callAsFunction(_:)",
+    "POST /notifyShopper": "notifyShopper.callAsFunction(_:)",
+    "POST /scheduleAccountUpdater": "scheduleAccountUpdater.callAsFunction(_:)"
+  },
+  "types": {
+    "Address": "Address",
+    "Amount": "Amount",
+    "BankAccount": "BankAccount",
+    "Card": "Card",
+    "CreatePermitResult": "CreatePermitResult",
+    "DisablePermitResult": "DisablePermitResult",
+    "DisableResult": "DisableResult",
+    "Name": "Name",
+    "NotifyShopperResult": "NotifyShopperResult",
+    "Permit": "Permit",
+    "PermitRestriction": "PermitRestriction",
+    "PermitResult": "PermitResult",
+    "Recurring": "RecurringContract",
+    "RecurringDetail": "RecurringDetail",
+    "RecurringDetailWrapper": "RecurringDetailWrapper",
+    "RecurringDetailsResult": "RecurringDetailsResult",
+    "ScheduleAccountUpdaterResult": "ScheduleAccountUpdaterResult",
+    "TokenDetails": "TokenDetails"
+  }
+}

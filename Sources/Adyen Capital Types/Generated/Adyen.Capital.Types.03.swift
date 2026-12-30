@@ -1,0 +1,70 @@
+public import Coder
+import Coder_Macros
+public import IETF_RFC_3339
+public import JSON
+import JSON_IETF_RFC_3339
+public import JSON_Macros
+
+extension Adyen.Capital {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct CalculatedGrantOffer: Hashable, Sendable, JSON.Coded {
+        @Named("accountHolderId")
+        public var accountHolderId: String
+        public var amount: Adyen.Capital.Amount
+        @Named("contractType")
+        public var contractType: Adyen.Capital.CalculatedGrantOffer.ContractType
+        @Named("expiresAt")
+        public var expiresAt: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>
+        public var fee: Adyen.Capital.GrantOfferFee
+        public var repayment: Adyen.Capital.Repayment
+        @Named("startsAt")
+        public var startsAt: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>
+
+        public init(
+            accountHolderId: String,
+            amount: Adyen.Capital.Amount,
+            contractType: Adyen.Capital.CalculatedGrantOffer.ContractType,
+            expiresAt: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>,
+            fee: Adyen.Capital.GrantOfferFee,
+            repayment: Adyen.Capital.Repayment,
+            startsAt: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>
+        ) {
+            self.accountHolderId = accountHolderId
+            self.amount = amount
+            self.contractType = contractType
+            self.expiresAt = expiresAt
+            self.fee = fee
+            self.repayment = repayment
+            self.startsAt = startsAt
+        }
+    }
+}
+
+extension Adyen.Capital.CalculatedGrantOffer.ContractType {
+    public init(rawValue: String) {
+        self =
+            switch rawValue {
+            case "cashAdvance": .cashAdvance
+            case "loan": .loan
+            default: .other(rawValue)
+            }
+    }
+
+    public var rawValue: String { description }
+
+    public var description: String {
+        switch self {
+        case .cashAdvance: "cashAdvance"
+        case .loan: "loan"
+        case .other(let value): value
+        }
+    }
+}
+
+extension Adyen.Capital.CalculatedGrantOffer {
+    public enum ContractType: Hashable, Sendable, JSON.Coded, RawRepresentable, CustomStringConvertible {
+        case cashAdvance
+        case loan
+        case other(String)
+    }
+}

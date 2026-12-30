@@ -1,0 +1,15 @@
+{
+  "namespace": "Adyen.Webhooks.Managed.Risk",
+  "module": "Adyen Webhooks Managed Risk",
+  "records": [
+    "ManagedRiskBalanceBlockReleasedNotificationRequest",
+    "BalancePlatformNotificationResponse",
+    "ManagedRiskReserveWaiverAppliedNotificationRequest",
+    "ManagedRiskReserveWaiverRemovedNotificationRequest",
+    "ManagedRiskRollingReserveAppliedNotificationRequest",
+    "ManagedRiskRollingReserveLiftedNotificationRequest",
+    "ManagedRiskRollingReserveUpdatedNotificationRequest",
+    "ManagedRiskSettlementDelayLiftedNotificationRequest",
+    "ManagedRiskSettlementDelayNotificationRequest"
+  ]
+}

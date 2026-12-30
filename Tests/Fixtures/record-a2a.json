@@ -1,0 +1,55 @@
+{
+  "calls": {
+    "POST /ideal/profile/auth-link": "ideal.profile.authLink.create",
+    "POST /ideal/profile/authenticate": "ideal.profile.authenticate.callAsFunction",
+    "POST /ideal/profile/register": "ideal.profile.register.callAsFunction",
+    "POST /payments/cancel": "payments.cancel.callAsFunction",
+    "POST /payments/confirm": "payments.confirm.callAsFunction",
+    "POST /payments/details": "payments.details.create"
+  },
+  "cases": {
+    "Adyen.A2A.API.Payments.Details.Request.Create.Method": {
+      "ideal": "ideal"
+    },
+    "Adyen.A2A.API.Payments.Details.Request.Create.Source": {
+      "pushNotification": "pushNotification",
+      "qr": "qr",
+      "redirect": "redirect"
+    }
+  },
+  "nested": [
+    "Adyen.A2A.API.Ideal.Profile.AuthLink.Request.Create",
+    "Adyen.A2A.API.Ideal.Profile.Authenticate.RequestValues.CallAsFunction",
+    "Adyen.A2A.API.Ideal.Profile.Register.RequestValues.CallAsFunction",
+    "Adyen.A2A.API.Payments.Cancel.RequestValues.CallAsFunction",
+    "Adyen.A2A.API.Payments.Confirm.RequestValues.CallAsFunction",
+    "Adyen.A2A.API.Payments.Confirm.RequestValues.CallAsFunctionHeaders",
+    "Adyen.A2A.API.Payments.Confirm.RequestValues.CallAsFunctionHeaders.Values",
+    "Adyen.A2A.API.Payments.Details.Request.Create",
+    "Adyen.A2A.API.Payments.Details.Request.Create.Method",
+    "Adyen.A2A.API.Payments.Details.Request.Create.Source"
+  ],
+  "operations": {
+    "POST /ideal/profile/auth-link": "ideal.profile.authLink.create(_:)",
+    "POST /ideal/profile/authenticate": "ideal.profile.authenticate.callAsFunction(_:)",
+    "POST /ideal/profile/register": "ideal.profile.register.callAsFunction(_:)",
+    "POST /payments/cancel": "payments.cancel.callAsFunction(_:)",
+    "POST /payments/confirm": "payments.confirm.callAsFunction(_:_:)",
+    "POST /payments/details": "payments.details.create(_:)"
+  },
+  "types": {
+    "AccountHolder": "AccountHolder",
+    "Amount": "Amount",
+    "CancelPaymentResponse": "CancelPaymentResponse",
+    "ConfirmPaymentResponse": "ConfirmPaymentResponse",
+    "Counterparty": "Counterparty",
+    "Href": "Href",
+    "IbanAccountIdentification": "IbanAccountIdentification",
+    "IdealAuthLinkResponse": "IdealAuthLinkResponse",
+    "IdealAuthenticateResponse": "IdealAuthenticateResponse",
+    "Links": "Links",
+    "PaymentDetails": "PaymentDetails",
+    "PaymentDetailsResponse": "PaymentDetailsResponse",
+    "ProfileRegistrationResponse": "ProfileRegistrationResponse"
+  }
+}

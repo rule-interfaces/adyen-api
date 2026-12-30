@@ -1,0 +1,21 @@
+{
+  "namespace": "Adyen.Webhooks.Accounting",
+  "module": "Adyen Webhooks Accounting",
+  "records": [
+    "TransferNotificationRequest",
+    "BalancePlatformNotificationResponse"
+  ],
+  "corrections": {
+    "components": {
+      "schemas": {
+        "TransferNotificationData": {
+          "required": [
+            "category",
+            "amount",
+            "status"
+          ]
+        }
+      }
+    }
+  }
+}

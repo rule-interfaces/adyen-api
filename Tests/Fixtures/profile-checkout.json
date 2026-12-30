@@ -1,0 +1,362 @@
+{
+  "namespace": "Adyen.Checkout",
+  "module": "Adyen Checkout",
+  "headers": {
+    "Idempotency-Key": null
+  },
+  "operations": {
+    "POST /forward": "callAsFunction",
+    "POST /orders/cancel": "callAsFunction",
+    "POST /paypal/updateOrder": "callAsFunction",
+    "GET /storedPaymentMethods": "list",
+    "POST /calculateTax": "callAsFunction",
+    "POST /validateShopperId": "callAsFunction",
+    "POST /verifyShopperTaxIdentification": "callAsFunction",
+    "POST /paymentMethods": "list",
+    "POST /paymentMethods/balance": "get",
+    "POST /payments/details": "submit",
+    "POST /cardDetails": "get",
+    "POST /donationCampaigns": "list",
+    "POST /payments/{paymentPspReference}/amountUpdates": "updateAmount",
+    "POST /payments/{paymentPspReference}/cancels": "cancel",
+    "POST /payments/{paymentPspReference}/captures": "capture",
+    "POST /payments/{paymentPspReference}/refunds": "refund",
+    "POST /payments/{paymentPspReference}/reversals": "reverse"
+  },
+  "steps": {
+    "/paymentLinks/{linkId}": "paymentLink",
+    "/payments/{paymentPspReference}": "payment",
+    "/sessions/{sessionId}": "session",
+    "/storedPaymentMethods/{storedPaymentMethodId}": "storedPaymentMethod"
+  },
+  "corrections": {
+    "components": {
+      "schemas": {
+        "AchDetails": {
+          "properties": {
+            "encryptedBankAccountNumber": {
+              "x-sensitive": true
+            },
+            "encryptedBankLocationId": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "AdditionalDataWallets": {
+          "properties": {
+            "androidpay.token": {
+              "x-sensitive": true
+            },
+            "payment.token": {
+              "x-sensitive": true
+            },
+            "paywithgoogle.token": {
+              "x-sensitive": true
+            },
+            "samsungpay.token": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "AmazonPayDetails": {
+          "properties": {
+            "amazonPayToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "ApplePayDetails": {
+          "properties": {
+            "applePayToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "ApplePayDonations": {
+          "properties": {
+            "applePayToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "BlikDetails": {
+          "properties": {
+            "blikCode": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "CardDetails": {
+          "properties": {
+            "cupsecureplus.smscode": {
+              "x-sensitive": true
+            },
+            "cvc": {
+              "x-sensitive": true
+            },
+            "encryptedCard": {
+              "x-sensitive": true
+            },
+            "encryptedCardNumber": {
+              "x-sensitive": true
+            },
+            "encryptedExpiryMonth": {
+              "x-sensitive": true
+            },
+            "encryptedExpiryYear": {
+              "x-sensitive": true
+            },
+            "encryptedPassword": {
+              "x-sensitive": true
+            },
+            "encryptedSecurityCode": {
+              "x-sensitive": true
+            },
+            "number": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "CardDetailsRequest": {
+          "properties": {
+            "cardNumber": {
+              "x-sensitive": true
+            },
+            "encryptedCardNumber": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "CardDonations": {
+          "properties": {
+            "cupsecureplus.smscode": {
+              "x-sensitive": true
+            },
+            "cvc": {
+              "x-sensitive": true
+            },
+            "encryptedCard": {
+              "x-sensitive": true
+            },
+            "encryptedCardNumber": {
+              "x-sensitive": true
+            },
+            "encryptedExpiryMonth": {
+              "x-sensitive": true
+            },
+            "encryptedExpiryYear": {
+              "x-sensitive": true
+            },
+            "encryptedPassword": {
+              "x-sensitive": true
+            },
+            "encryptedSecurityCode": {
+              "x-sensitive": true
+            },
+            "number": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "CheckoutDelegatedAuthenticationAction": {
+          "properties": {
+            "authorisationToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "CheckoutForwardRequestCard": {
+          "properties": {
+            "cvc": {
+              "x-sensitive": true
+            },
+            "encryptedCardNumber": {
+              "x-sensitive": true
+            },
+            "encryptedExpiryMonth": {
+              "x-sensitive": true
+            },
+            "encryptedExpiryYear": {
+              "x-sensitive": true
+            },
+            "encryptedSecurityCode": {
+              "x-sensitive": true
+            },
+            "number": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "CheckoutThreeDS2Action": {
+          "properties": {
+            "authorisationToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "CheckoutVoucherAction": {
+          "properties": {
+            "passCreationToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "DonationPaymentRequest": {
+          "properties": {
+            "donationToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "ExternalTokenDetails": {
+          "properties": {
+            "number": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "GooglePayDetails": {
+          "properties": {
+            "googlePayToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "GooglePayDonations": {
+          "properties": {
+            "googlePayToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "KlarnaNetworkDetails": {
+          "properties": {
+            "klarnaNetworkSessionToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "OpiResponse": {
+          "properties": {
+            "transToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "PayWithGoogleDetails": {
+          "properties": {
+            "googlePayToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "PayWithGoogleDonations": {
+          "properties": {
+            "googlePayToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "PaymentCompletionDetails": {
+          "properties": {
+            "authorization_token": {
+              "x-sensitive": true
+            },
+            "billingToken": {
+              "x-sensitive": true
+            },
+            "cupsecureplus.smscode": {
+              "x-sensitive": true
+            },
+            "facilitatorAccessToken": {
+              "x-sensitive": true
+            },
+            "oneTimePasscode": {
+              "x-sensitive": true
+            },
+            "vaultToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "PaymentDetailsResponse": {
+          "properties": {
+            "donationToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "PaymentMethodToStore": {
+          "properties": {
+            "cvc": {
+              "x-sensitive": true
+            },
+            "encryptedCard": {
+              "x-sensitive": true
+            },
+            "encryptedCardNumber": {
+              "x-sensitive": true
+            },
+            "encryptedExpiryMonth": {
+              "x-sensitive": true
+            },
+            "encryptedExpiryYear": {
+              "x-sensitive": true
+            },
+            "encryptedSecurityCode": {
+              "x-sensitive": true
+            },
+            "number": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "PaymentResponse": {
+          "properties": {
+            "donationToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "ResponseAdditionalData3DSecure": {
+          "properties": {
+            "cavv": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "ResponseAdditionalDataOpi": {
+          "properties": {
+            "opi.transToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "SamsungPayDetails": {
+          "properties": {
+            "samsungPayToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "StoredPaymentMethod": {
+          "properties": {
+            "externalToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "ThreeDSecureData": {
+          "properties": {
+            "cavv": {
+              "x-sensitive": true
+            },
+            "tokenAuthenticationVerificationValue": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

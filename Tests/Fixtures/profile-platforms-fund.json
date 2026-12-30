@@ -1,0 +1,14 @@
+{
+  "namespace": "Adyen.Platforms.Fund",
+  "module": "Adyen Platforms Fund",
+  "operations": {
+    "POST /accountHolderBalance": "get",
+    "POST /accountHolderTransactionList": "list",
+    "POST /debitAccountHolder": "callAsFunction",
+    "POST /payoutAccountHolder": "callAsFunction",
+    "POST /refundFundsTransfer": "callAsFunction",
+    "POST /refundNotPaidOutTransfers": "callAsFunction",
+    "POST /setupBeneficiary": "callAsFunction",
+    "POST /transferFunds": "callAsFunction"
+  }
+}

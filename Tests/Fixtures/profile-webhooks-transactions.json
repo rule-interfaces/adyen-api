@@ -1,0 +1,8 @@
+{
+  "namespace": "Adyen.Webhooks.Transactions",
+  "module": "Adyen Webhooks Transactions",
+  "records": [
+    "TransactionNotificationRequestV4",
+    "BalancePlatformNotificationResponse"
+  ]
+}

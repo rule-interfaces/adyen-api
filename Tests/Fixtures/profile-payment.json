@@ -1,0 +1,96 @@
+{
+  "namespace": "Adyen.Payment",
+  "module": "Adyen Payment",
+  "operations": {
+    "POST /adjustAuthorisation": "callAsFunction",
+    "POST /authorise": "callAsFunction",
+    "POST /authorise3d": "callAsFunction",
+    "POST /authorise3ds2": "callAsFunction",
+    "POST /cancel": "callAsFunction",
+    "POST /cancelOrRefund": "callAsFunction",
+    "POST /capture": "callAsFunction",
+    "POST /donate": "callAsFunction",
+    "POST /getAuthenticationResult": "callAsFunction",
+    "POST /refund": "callAsFunction",
+    "POST /retrieve3ds2Result": "callAsFunction",
+    "POST /technicalCancel": "callAsFunction",
+    "POST /voidPendingRefund": "callAsFunction"
+  },
+  "corrections": {
+    "components": {
+      "schemas": {
+        "AdditionalDataWallets": {
+          "properties": {
+            "androidpay.token": {
+              "x-sensitive": true
+            },
+            "payment.token": {
+              "x-sensitive": true
+            },
+            "paywithgoogle.token": {
+              "x-sensitive": true
+            },
+            "samsungpay.token": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "Card": {
+          "properties": {
+            "cvc": {
+              "x-sensitive": true
+            },
+            "number": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "PaymentRequest3ds2": {
+          "properties": {
+            "threeDS2Token": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "ResponseAdditionalData3DSecure": {
+          "properties": {
+            "cavv": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "ResponseAdditionalDataOpi": {
+          "properties": {
+            "opi.transToken": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "SecureRemoteCommerceCheckoutData": {
+          "properties": {
+            "cvc": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "ThreeDS1Result": {
+          "properties": {
+            "cavv": {
+              "x-sensitive": true
+            }
+          }
+        },
+        "ThreeDSecureData": {
+          "properties": {
+            "cavv": {
+              "x-sensitive": true
+            },
+            "tokenAuthenticationVerificationValue": {
+              "x-sensitive": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

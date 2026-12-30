@@ -1,0 +1,14 @@
+{
+  "calls": {
+    "POST /sessions": "sessions.create"
+  },
+  "nested": [
+    "Adyen.POS.Mobile.API.Sessions.Request.Create"
+  ],
+  "operations": {
+    "POST /sessions": "sessions.create(_:)"
+  },
+  "types": {
+    "CreateSessionResponse": "CreateSessionResponse"
+  }
+}
