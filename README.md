@@ -1441,7 +1441,7 @@ let checkout = Adyen.Checkout.Path(Adyen.Checkout.API(over: client))
 let payment = try await checkout.payments.create(
     amount: .init(currency: "EUR", value: 1000),
     merchantAccount: "YourMerchantAccount",
-    paymentMethod: .idealDetails(.init(type: .ideal)),
+    paymentMethod: .idealDetails(.init()),
     reference: "order 1",
     returnUrl: "https://shop.example/return"
 )
