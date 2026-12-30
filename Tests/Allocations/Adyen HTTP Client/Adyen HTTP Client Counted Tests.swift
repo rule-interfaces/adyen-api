@@ -29,9 +29,9 @@
         }
 
         @Test
-        func `Adyen origin of host in environment`() {
+        func `Adyen origin of a live host, which writes its address and reads it`() {
             let environment = Adyen.Environment.live(prefix: "a", region: .europe)
-            Self.record("Adyen.origin(of:in:)", expected: 4) {
+            Self.record("Adyen.origin(of:in:)", expected: 5) {
                 do throws(IETF.RFC.`3986`.Error) {
                     Benchmark.consume(try Adyen.origin(of: .checkout, in: environment))
                 } catch {}
