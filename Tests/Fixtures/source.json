@@ -1,0 +1,207 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/A2APaymentsService-v1.json",
+    "file": "Tests/Fixtures/A2APaymentsService-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/AccountService-v6.json",
+    "file": "Tests/Fixtures/AccountService-v6.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BalanceControlService-v2.json",
+    "file": "Tests/Fixtures/BalanceControlService-v2.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BalancePlatformAccountingNotification-v3.json",
+    "file": "Tests/Fixtures/BalancePlatformAccountingNotification-v3.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BalancePlatformAcsNotification-v1.json",
+    "file": "Tests/Fixtures/BalancePlatformAcsNotification-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BalancePlatformBalanceNotification-v1.json",
+    "file": "Tests/Fixtures/BalancePlatformBalanceNotification-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BalancePlatformConfigurationNotification-v2.json",
+    "file": "Tests/Fixtures/BalancePlatformConfigurationNotification-v2.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BalancePlatformDisputeNotification-v1.json",
+    "file": "Tests/Fixtures/BalancePlatformDisputeNotification-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BalancePlatformGrantNotification-v1.json",
+    "file": "Tests/Fixtures/BalancePlatformGrantNotification-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BalancePlatformManagedRiskNotification-v1.json",
+    "file": "Tests/Fixtures/BalancePlatformManagedRiskNotification-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BalancePlatformNegativeBalanceCompensationWarningNotification-v1.json",
+    "file": "Tests/Fixtures/BalancePlatformNegativeBalanceCompensationWarningNotification-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BalancePlatformPaymentNotification-v1.json",
+    "file": "Tests/Fixtures/BalancePlatformPaymentNotification-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BalancePlatformRelayedAuthorisationNotification-v4.json",
+    "file": "Tests/Fixtures/BalancePlatformRelayedAuthorisationNotification-v4.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BalancePlatformReportNotification-v1.json",
+    "file": "Tests/Fixtures/BalancePlatformReportNotification-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BalancePlatformService-v2.json",
+    "file": "Tests/Fixtures/BalancePlatformService-v2.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BalancePlatformTransactionNotification-v4.json",
+    "file": "Tests/Fixtures/BalancePlatformTransactionNotification-v4.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BalancePlatformTransferNotification-v4.json",
+    "file": "Tests/Fixtures/BalancePlatformTransferNotification-v4.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/BinLookupService-v54.json",
+    "file": "Tests/Fixtures/BinLookupService-v54.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/CapitalService-v1.json",
+    "file": "Tests/Fixtures/CapitalService-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/CheckoutService-v72.json",
+    "file": "Tests/Fixtures/CheckoutService-v72.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/CloudDeviceService-v1.json",
+    "file": "Tests/Fixtures/CloudDeviceService-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/DataProtectionService-v1.json",
+    "file": "Tests/Fixtures/DataProtectionService-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/DisputeService-v30.json",
+    "file": "Tests/Fixtures/DisputeService-v30.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/DocumentCollectorService-v1.json",
+    "file": "Tests/Fixtures/DocumentCollectorService-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/ForeignExchangeService-v1.json",
+    "file": "Tests/Fixtures/ForeignExchangeService-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/ForwardApiNotification-v1.json",
+    "file": "Tests/Fixtures/ForwardApiNotification-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/FundService-v6.json",
+    "file": "Tests/Fixtures/FundService-v6.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/HopService-v6.json",
+    "file": "Tests/Fixtures/HopService-v6.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/LegalEntityService-v4.json",
+    "file": "Tests/Fixtures/LegalEntityService-v4.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/ManagementDevicesService-v1.json",
+    "file": "Tests/Fixtures/ManagementDevicesService-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/ManagementNotificationService-v3.json",
+    "file": "Tests/Fixtures/ManagementNotificationService-v3.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/ManagementService-v3.json",
+    "file": "Tests/Fixtures/ManagementService-v3.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/MarketPayNotificationService-v6.json",
+    "file": "Tests/Fixtures/MarketPayNotificationService-v6.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/NotificationConfigurationService-v6.json",
+    "file": "Tests/Fixtures/NotificationConfigurationService-v6.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/OpenBankingService-v1.json",
+    "file": "Tests/Fixtures/OpenBankingService-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/PaymentService-v68.json",
+    "file": "Tests/Fixtures/PaymentService-v68.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/PaymentsAppService-v1.json",
+    "file": "Tests/Fixtures/PaymentsAppService-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/PayoutService-v68.json",
+    "file": "Tests/Fixtures/PayoutService-v68.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/RaiseDisputesService-v4.json",
+    "file": "Tests/Fixtures/RaiseDisputesService-v4.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/RecurringService-v68.json",
+    "file": "Tests/Fixtures/RecurringService-v68.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/SessionAuthenticationService-v1.json",
+    "file": "Tests/Fixtures/SessionAuthenticationService-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/SessionService-v68.json",
+    "file": "Tests/Fixtures/SessionService-v68.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/SoftPOSConfigurationService-v3.json",
+    "file": "Tests/Fixtures/SoftPOSConfigurationService-v3.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/StoredValueService-v46.json",
+    "file": "Tests/Fixtures/StoredValueService-v46.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/TerminalAPI-v1.json",
+    "file": "Tests/Fixtures/TerminalAPI-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/TestCardService-v1.json",
+    "file": "Tests/Fixtures/TestCardService-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/TfmAPIService-v1.json",
+    "file": "Tests/Fixtures/TfmAPIService-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/TokenizationNotification-v1.json",
+    "file": "Tests/Fixtures/TokenizationNotification-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/TransferService-v4.json",
+    "file": "Tests/Fixtures/TransferService-v4.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/json/Webhooks-v1.json",
+    "file": "Tests/Fixtures/Webhooks-v1.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/main/LICENSE",
+    "file": "Tests/Fixtures/LICENSE",
+    "unchanged": true
+  }
+]

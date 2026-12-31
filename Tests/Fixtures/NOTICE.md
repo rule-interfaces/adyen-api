@@ -1,11 +1,12 @@
 # Notice
 
 The JSON files in this folder whose names end in a version, such as `CheckoutService-v72.json`, are Adyen's descriptions
-of its APIs, copied unchanged from the folder `json` of https://github.com/Adyen/adyen-openapi at commit
-`80459a281fe4e41a5d81e5ff4545196fac04a3f6` (committed 30 December 2026). They were copied on 30 December 2026.
+of its APIs, copied unchanged from the folder `json` of https://github.com/Adyen/adyen-openapi on
+`main`. The weekly update (`.github/workflows/update.yml`) copies them again, from the addresses in `source.json`, so the history
+of each file says when its copy was made. A newer version of an API has a new file name and is taken by hand.
 
 They are licensed under the MIT License, whose text stands in `LICENSE` beside them as it stands in that repository:
-Copyright (c) 2017 Adyen bv. This package is not affiliated with Adyen.
+Copyright (c) 2017 Adyen bv; the update stops when that text changes. This package is not affiliated with Adyen.
 
 ## Taken
 
