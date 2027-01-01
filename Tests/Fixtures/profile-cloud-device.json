@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/CloudDeviceService-v1.json",
   "namespace": "Adyen.Cloud.Device",
   "module": "Adyen Cloud Device",
   "also": [

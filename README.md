@@ -1453,4 +1453,4 @@ Card numbers, security codes, PINs, passwords, keys and payment tokens show as `
 
 `Adyen.Failure.refused` gives Adyen's error code, words and reference (`pspReference` or `requestId`). A 401 of the balance platform that asks for strong customer authentication gives its `WWW-Authenticate` header as `challenge`.
 
-`swift run --traits Generator "Adyen Generator" generate --description Tests/Fixtures/CheckoutService-v72.json --profile Tests/Fixtures/profile-checkout.json --record Tests/Fixtures/record-checkout.json` writes the code of one API again, and `coverage` in the place of `generate`, without `--record`, lists what is missing.
+`swift run --traits Generator "Adyen Generator" generate --description Tests/Fixtures/CheckoutService-v72.json --profile Tests/Fixtures/profile.json --record Tests/Fixtures/record.json` writes the code of one API again, and `coverage` in the place of `generate`, without `--record`, lists what is missing.

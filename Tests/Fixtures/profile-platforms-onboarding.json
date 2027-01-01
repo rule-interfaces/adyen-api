@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/HopService-v6.json",
   "namespace": "Adyen.Platforms.Onboarding",
   "module": "Adyen Platforms Onboarding",
   "operations": {

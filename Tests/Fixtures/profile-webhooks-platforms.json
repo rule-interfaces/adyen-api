@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/MarketPayNotificationService-v6.json",
   "namespace": "Adyen.Webhooks.Platforms",
   "module": "Adyen Webhooks Platforms",
   "records": [

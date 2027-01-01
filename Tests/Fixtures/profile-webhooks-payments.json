@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/BalancePlatformPaymentNotification-v1.json",
   "namespace": "Adyen.Webhooks.Payments",
   "module": "Adyen Webhooks Payments",
   "records": [

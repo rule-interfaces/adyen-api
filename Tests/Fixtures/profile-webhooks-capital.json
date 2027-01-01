@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/BalancePlatformGrantNotification-v1.json",
   "namespace": "Adyen.Webhooks.Capital",
   "module": "Adyen Webhooks Capital",
   "records": [

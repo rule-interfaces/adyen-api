@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/SessionService-v68.json",
   "namespace": "Adyen.POS.Mobile",
   "module": "Adyen POS Mobile",
   "corrections": {

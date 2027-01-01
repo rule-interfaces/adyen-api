@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/SessionAuthenticationService-v1.json",
   "namespace": "Adyen.Session.Authentication",
   "module": "Adyen Session Authentication",
   "corrections": {

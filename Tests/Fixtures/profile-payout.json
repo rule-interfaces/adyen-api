@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/PayoutService-v68.json",
   "namespace": "Adyen.Payout",
   "module": "Adyen Payout",
   "operations": {

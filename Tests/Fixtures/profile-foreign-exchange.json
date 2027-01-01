@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/ForeignExchangeService-v1.json",
   "namespace": "Adyen.Foreign.Exchange",
   "module": "Adyen Foreign Exchange",
   "decimals": [

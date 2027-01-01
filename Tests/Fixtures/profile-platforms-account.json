@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/AccountService-v6.json",
   "namespace": "Adyen.Platforms.Account",
   "module": "Adyen Platforms Account",
   "types": {

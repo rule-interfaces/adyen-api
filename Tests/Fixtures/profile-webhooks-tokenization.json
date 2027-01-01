@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/TokenizationNotification-v1.json",
   "namespace": "Adyen.Webhooks.Tokenization",
   "module": "Adyen Webhooks Tokenization",
   "records": [

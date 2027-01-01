@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/BalancePlatformNegativeBalanceCompensationWarningNotification-v1.json",
   "namespace": "Adyen.Webhooks.Negative.Balance",
   "module": "Adyen Webhooks Negative Balance",
   "records": [

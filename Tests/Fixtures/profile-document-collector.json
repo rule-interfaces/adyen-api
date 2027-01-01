@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/DocumentCollectorService-v1.json",
   "namespace": "Adyen.Document.Collector",
   "module": "Adyen Document Collector"
 }

@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/BalancePlatformDisputeNotification-v1.json",
   "namespace": "Adyen.Webhooks.Disputes",
   "module": "Adyen Webhooks Disputes",
   "records": [

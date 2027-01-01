@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/TestCardService-v1.json",
   "namespace": "Adyen.Test.Cards",
   "module": "Adyen Test Cards",
   "operations": {

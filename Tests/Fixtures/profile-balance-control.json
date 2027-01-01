@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/BalanceControlService-v2.json",
   "namespace": "Adyen.Balance.Control",
   "module": "Adyen Balance Control",
   "operations": {

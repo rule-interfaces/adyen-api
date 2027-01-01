@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/DisputeService-v30.json",
   "namespace": "Adyen.Disputes",
   "module": "Adyen Disputes",
   "operations": {

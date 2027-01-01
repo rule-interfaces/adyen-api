@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/TransferService-v4.json",
   "namespace": "Adyen.Transfers",
   "module": "Adyen Transfers",
   "paths": {

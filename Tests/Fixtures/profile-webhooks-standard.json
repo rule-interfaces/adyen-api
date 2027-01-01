@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/Webhooks-v1.json",
   "namespace": "Adyen.Webhooks.Standard",
   "module": "Adyen Webhooks Standard",
   "records": [

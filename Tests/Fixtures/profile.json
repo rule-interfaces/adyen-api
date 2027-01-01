@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/CheckoutService-v72.json",
   "namespace": "Adyen.Checkout",
   "module": "Adyen Checkout",
   "headers": {

@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/BalancePlatformReportNotification-v1.json",
   "namespace": "Adyen.Webhooks.Reports",
   "module": "Adyen Webhooks Reports",
   "records": [
