@@ -52,16 +52,15 @@ extension Adyen.Failure.Refusal: Coding {
             buffer.content = nil
             return
         }
-        var text: [UInt8] = []
+        let text: [Byte]
         do throws(JSON.Error) {
-            try Adyen.Failure.Explanation.coder.serialize(
-                .init(errorCode: code, message: reason, pspReference: reference),
-                into: &text
+            text = try Adyen.Failure.Explanation.coder.serialize(
+                .init(errorCode: code, message: reason, pspReference: reference)
             )
         } catch {
             throw .unprintable
         }
-        buffer.content = text.map(Byte.init(bitPattern:))
+        buffer.content = text
     }
 }
 
