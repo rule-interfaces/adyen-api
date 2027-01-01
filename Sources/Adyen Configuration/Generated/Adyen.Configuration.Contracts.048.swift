@@ -86,7 +86,7 @@ extension AdyenConfigurationContracts.API.ScaAssociations.Request {
 }
 
 extension AdyenConfigurationContracts.API.ScaAssociations.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var wwwAuthenticate: String
 
         public init(wwwAuthenticate: String) {
@@ -121,7 +121,7 @@ extension AdyenConfigurationContracts.API.ScaAssociations.Request {
 }
 
 extension AdyenConfigurationContracts.API.ScaAssociations.Request {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var wwwAuthenticate: String
 
         public init(wwwAuthenticate: String) {

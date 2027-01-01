@@ -131,7 +131,7 @@ extension AdyenCheckoutContracts.API.Payments {
 }
 
 extension AdyenCheckoutContracts.API.Payments.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {
@@ -446,7 +446,7 @@ extension AdyenCheckoutContracts.API.Payments.Request {
 }
 
 extension AdyenCheckoutContracts.API.Payments.Request {
-    public struct UpdateAmountHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateAmountHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {
@@ -504,7 +504,7 @@ extension AdyenCheckoutContracts.API.Payments.Request {
 }
 
 extension AdyenCheckoutContracts.API.Payments.Request {
-    public struct CancelHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CancelHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {
@@ -531,7 +531,7 @@ extension AdyenCheckoutContracts.API.Payments.Request {
 }
 
 extension AdyenCheckoutContracts.API.Payments.Request {
-    public struct CaptureHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CaptureHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {
@@ -585,7 +585,7 @@ extension AdyenCheckoutContracts.API.Payments.Request {
 }
 
 extension AdyenCheckoutContracts.API.Payments.Request {
-    public struct RefundHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RefundHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {
@@ -642,7 +642,7 @@ extension AdyenCheckoutContracts.API.Payments.Request {
 }
 
 extension AdyenCheckoutContracts.API.Payments.Request {
-    public struct ReverseHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ReverseHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {

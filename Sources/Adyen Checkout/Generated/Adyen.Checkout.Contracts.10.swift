@@ -41,7 +41,7 @@ extension AdyenCheckoutContracts.API.OriginKeys {
 }
 
 extension AdyenCheckoutContracts.API.OriginKeys.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {

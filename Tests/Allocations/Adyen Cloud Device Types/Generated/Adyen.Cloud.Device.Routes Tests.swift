@@ -17,6 +17,13 @@
                     do { Benchmark.consume(try Adyen.Cloud.Device.Indirect<Swift.Int64>.coder.parse(&events)) } catch {}
                 }
             }
+            do {
+                let coder = Adyen.Cloud.Device.Indirect<Swift.Int64>.coder
+                let value = Adyen.Cloud.Device.Indirect<Swift.Int64>(1)
+                var buffer = Adyen.Cloud.Device.Indirect<Swift.Int64>.Codec.Buffer()
+                buffer.reserveCapacity(64)
+                Self.record("Adyen.Cloud.Device.Indirect.Codec.serialize(_:into:)", expected: 0) { do { Benchmark.consume(try coder.serialize(value, into: &buffer)) } catch {} }
+            }
         }
     }
 #endif

@@ -41,7 +41,7 @@ extension AdyenCheckoutContracts.API.Paypal.UpdateOrder {
 }
 
 extension AdyenCheckoutContracts.API.Paypal.UpdateOrder.RequestValues {
-    public struct CallAsFunctionHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CallAsFunctionHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {

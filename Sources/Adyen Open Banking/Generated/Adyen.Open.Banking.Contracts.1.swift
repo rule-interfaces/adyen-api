@@ -58,7 +58,7 @@ extension AdyenOpenBankingContracts.API.AccountVerification.Reports {
 }
 
 extension AdyenOpenBankingContracts.API.AccountVerification.Reports.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var xState: [String: String]?
 
         public init(xState: [String: String]? = nil) {

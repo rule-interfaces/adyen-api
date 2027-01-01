@@ -44,7 +44,7 @@ extension AdyenConfigurationContracts.API.BalanceAccounts.TransferLimits.Approve
 }
 
 extension AdyenConfigurationContracts.API.BalanceAccounts.TransferLimits.Approve.RequestValues {
-    public struct CallAsFunctionHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CallAsFunctionHeaders: Hashable, HTTP.Header.Record {
         public var wwwAuthenticate: String?
 
         public init(wwwAuthenticate: String? = nil) {

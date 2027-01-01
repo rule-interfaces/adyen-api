@@ -110,7 +110,7 @@ extension AdyenConfigurationContracts.API.BalanceAccounts.TransferLimits.Request
 }
 
 extension AdyenConfigurationContracts.API.BalanceAccounts.TransferLimits.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var wwwAuthenticate: String?
 
         public init(wwwAuthenticate: String? = nil) {

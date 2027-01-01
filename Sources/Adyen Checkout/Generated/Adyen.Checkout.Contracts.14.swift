@@ -41,7 +41,7 @@ extension AdyenCheckoutContracts.API.Payments.Details {
 }
 
 extension AdyenCheckoutContracts.API.Payments.Details.Request {
-    public struct SubmitHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SubmitHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {

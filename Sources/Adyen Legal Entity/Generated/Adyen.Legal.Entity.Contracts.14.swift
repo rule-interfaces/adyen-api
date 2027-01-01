@@ -77,7 +77,7 @@ extension AdyenLegalEntityContracts.API.TransferInstruments {
 }
 
 extension AdyenLegalEntityContracts.API.TransferInstruments.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var xRequestedVerificationCode: String?
 
         public init(xRequestedVerificationCode: String? = nil) {
@@ -104,7 +104,7 @@ extension AdyenLegalEntityContracts.API.TransferInstruments.Request {
 }
 
 extension AdyenLegalEntityContracts.API.TransferInstruments.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var xRequestedVerificationCode: String?
 
         public init(xRequestedVerificationCode: String? = nil) {

@@ -139,7 +139,7 @@ extension AdyenTransfersContracts.API.Transfers.Request {
 }
 
 extension AdyenTransfersContracts.API.Transfers.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
         public var wwwAuthenticate: String?
 
@@ -209,7 +209,7 @@ extension AdyenTransfersContracts.API.Transfers.Request {
 }
 
 extension AdyenTransfersContracts.API.Transfers.Request {
-    public struct ReturnFundsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ReturnFundsHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {

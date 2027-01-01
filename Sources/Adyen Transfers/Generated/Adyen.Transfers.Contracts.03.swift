@@ -41,7 +41,7 @@ extension AdyenTransfersContracts.API.Transfers.Approve {
 }
 
 extension AdyenTransfersContracts.API.Transfers.Approve.RequestValues {
-    public struct CallAsFunctionHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CallAsFunctionHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
         public var wwwAuthenticate: String?
 

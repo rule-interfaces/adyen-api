@@ -41,7 +41,7 @@ extension AdyenA2AContracts.API.Payments.Confirm {
 }
 
 extension AdyenA2AContracts.API.Payments.Confirm.RequestValues {
-    public struct CallAsFunctionHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CallAsFunctionHeaders: Hashable, HTTP.Header.Record {
         public var wwwAuthenticate: String?
 
         public init(wwwAuthenticate: String? = nil) {

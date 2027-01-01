@@ -41,7 +41,7 @@ extension AdyenCheckoutContracts.API.Forward {
 }
 
 extension AdyenCheckoutContracts.API.Forward.RequestValues {
-    public struct CallAsFunctionHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CallAsFunctionHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String?
 
         public init(idempotencyKey: String? = nil) {
