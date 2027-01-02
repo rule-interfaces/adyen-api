@@ -9,18 +9,18 @@ extension Example {
     }
 
     private static func read<Value: JSON.Coded & Equatable>(_ type: Value.Type, _ text: Swift::String) throws -> Value {
-        let sent = text.utf8.map(Byte.init(bitPattern:))
+        let sent = [Byte](utf8: text)
         return try Value.coder.parse(sent.span)
     }
 
     static func roundTrips<Value: JSON.Coded & Equatable>(_ type: Value.Type, _ text: Swift::String) throws -> Bool {
         let value = try read(type, text)
-        return try read(type, Swift::String(decoding: written(value).map(\.bitPattern), as: UTF8.self)) == value
+        return try read(type, Swift::String(decoding: written(value), as: UTF8.self)) == value
     }
 
     static func keeps<Value: JSON.Coded & Equatable>(_ type: Value.Type, _ text: Swift::String) throws -> Bool {
         let value = try read(type, text)
         let given = try JSON.parse(text).serialize(keys: .sorted)
-        return try JSON.parse(Swift::String(decoding: written(value).map(\.bitPattern), as: UTF8.self)).serialize(keys: .sorted) == given
+        return try JSON.parse(Swift::String(decoding: written(value), as: UTF8.self)).serialize(keys: .sorted) == given
     }
 }

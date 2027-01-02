@@ -9,7 +9,7 @@
         @Test
         func `A choice is read from a flag`() {
             let choice = Adyen.Session.Authentication.Alternatives<Bool>(read: { _ in true }, write: { _ in JSON.null })
-            let bytes: [Byte] = "true".utf8.map(Byte.init(bitPattern:))
+            let bytes: [Byte] = [Byte](utf8: "true")
             Self.record("Adyen.Session.Authentication.Alternatives.parse(_:)", expected: 0) {
                 Self.read(choice, bytes)
             }

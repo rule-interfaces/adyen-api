@@ -53,7 +53,7 @@
             #expect(request.headers[.init(unchecked: "Idempotency-Key")].map(\.text) == ["once"])
             #expect(request.headers[.contentType].map(\.text) == ["application/json"])
             #expect(
-                try JSON.parse(Swift::String(decoding: (request.content ?? []).map(\.bitPattern), as: UTF8.self)).serialize(keys: .sorted)
+                try JSON.parse(Swift::String(decoding: request.content ?? [], as: UTF8.self)).serialize(keys: .sorted)
                     == #"{"amount":{"currency":"EUR","value":1000},"merchantAccount":"Merchant","paymentMethod":{"cvc":"737","expiryMonth":"03","expiryYear":"2030","number":"4111111111111111","type":"scheme"},"reference":"order 1","returnUrl":"https://shop.example/return"}"#
             )
         }

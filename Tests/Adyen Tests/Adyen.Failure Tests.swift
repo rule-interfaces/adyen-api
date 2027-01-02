@@ -16,7 +16,7 @@ extension `Adyen.Failure Tests` {
     static let card = Adyen.Checkout.CardDetails(cvc: "737", expiryMonth: "03", expiryYear: "2030", holderName: "John Smith", number: number, type: .scheme)
 
     static func reply(_ status: IETF.RFC.`9110`.Status, _ body: Swift::String) -> HTTP.Router.Response {
-        HTTP.Router.Response(status: status, headers: [], content: body.utf8.map(Byte.init(bitPattern:)))
+        HTTP.Router.Response(status: status, headers: [], content: [Byte](utf8: body))
     }
 
     static func shown(_ value: some Any) -> Swift::String {
@@ -105,7 +105,7 @@ extension `Adyen.Failure Tests` {
     func `a message to a terminal is sent whole, and a queued one is answered in plain text`() async throws {
         let device = Adyen.Cloud.Device.Path(
             Adyen.Cloud.Device.API(sending: { request in
-                let sent = Swift::String(decoding: (request.content ?? []).map(\.bitPattern), as: UTF8.self)
+                let sent = Swift::String(decoding: request.content ?? [], as: UTF8.self)
                 guard request.target.reference == "/v1/merchants/Merchant/devices/V400m-1/async", sent.contains(#""SaleToPOIRequest":{"#),
                     sent.contains(#""POIID":"V400m-1""#)
                 else { return HTTP.Router.Response(status: .notFound) }

@@ -18,8 +18,7 @@ extension `Adyen.API.Laws Tests` {
             return HTTP.Router.Response(
                 status: .ok,
                 headers: [],
-                content: #"{"id":"S1","username":"ws@Company.Test","clientKey":"test_key","allowedIpAddresses":[],"roles":[],"active":true,"companyName":"Test"}"#
-                    .utf8.map(Byte.init(bitPattern:))
+                content: [Byte](utf8: #"{"id":"S1","username":"ws@Company.Test","clientKey":"test_key","allowedIpAddresses":[],"roles":[],"active":true,"companyName":"Test"}"#)
             )
         })
 

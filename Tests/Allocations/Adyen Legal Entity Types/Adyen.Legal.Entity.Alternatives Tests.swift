@@ -9,7 +9,7 @@
         @Test
         func `A choice is read from a flag`() {
             let choice = Adyen.Legal.Entity.Alternatives<Bool>(read: { _ in true }, write: { _ in JSON.null })
-            let bytes: [Byte] = "true".utf8.map(Byte.init(bitPattern:))
+            let bytes: [Byte] = [Byte](utf8: "true")
             Self.record("Adyen.Legal.Entity.Alternatives.parse(_:)", expected: 0) {
                 Self.read(choice, bytes)
             }
